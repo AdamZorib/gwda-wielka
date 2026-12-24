@@ -162,7 +162,7 @@ Czasem kończyło się naprawdę źle. W styczniu 1899 roku w karczmie pokł�
 
 ### Plodder-Jett śpiewa
 
-Jesienią tego samego roku we wsi była Marie Rehsener. Zapisywała pieśni. Śpiewała jej pani Rüting, którą wszyscy nazywali Plodder-Jett, czyli Gadatliwa Henrietta. Pieśń opowiadała o młodym mężu, który nie może się doczekać śmierci starej żony. Potem bierze młodą, a ta bije go codziennie i zaczyna mu brakować starej. Dziewczęta śpiewały swoją zwrotkę, a mężczyźni przy powtórce zmieniali słowa. [40](https://www.digitale-sammlungen.de/de/view/bsb12064834?page=338)
+Jesienią 1899 roku we wsi była Marie Rehsener. Zapisywała pieśni. Śpiewała jej pani Rüting, którą wszyscy nazywali Plodder-Jett, czyli Gadatliwa Henrietta. Pieśń opowiadała o młodym mężu, który nie może się doczekać śmierci starej żony. Potem bierze młodą, a ta bije go codziennie i zaczyna mu brakować starej. Dziewczęta śpiewały swoją zwrotkę, a mężczyźni przy powtórce zmieniali słowa. [40](https://www.digitale-sammlungen.de/de/view/bsb12064834?page=338)
 
 ![Pieśń Plodder-Jett](assets/piesn1899.webp)
 
