@@ -28,7 +28,7 @@ Na przyszłość sołtysi mieli zamykać takich w dybach na dzień i noc. Gdyb
 
 Punkt dziewiąty protokołu z wizytacji kościoła, w druku z 1879 roku. Winny ma spędzić dobę w dybach. [1](https://www.digitale-sammlungen.de/de/view/bsb11382993?page=31)
 
-Protokół pokazuje też życie codzienne. Wieś miała dwóch sołtysów, 38 gospodarzy i 18 zagrodników. Pastor i nauczyciel przyjeżdżali ze Szczecinka na zmianę, co dwa tygodnie. Z każdego gospodarstwa dostawali na Boże Narodzenie kiełbasę, na zapusty chleb, a na Wielkanoc dwadzieścia jaj. Za przywiezienie pastorowi drewna chłopi dostawali beczkę piwa. [1](https://www.digitale-sammlungen.de/de/view/bsb11382993?page=31)
+Protokół pokazuje też życie codzienne. Wieś miała dwóch sołtysów, 38 gospodarzy i 18 zagrodników. Do kościoła przyjeżdżali ze Szczecinka na zmianę pastor i nauczyciel, co dwa tygodnie. Dary ze wsi należały się pastorowi. Dostawał kiełbasę na Boże Narodzenie i chleb na Nowy Rok. Na Wielkanoc każdy gospodarz dawał mu dwadzieścia jaj, a zagrodnik dziesięć. Za przywiezienie pastorowi drewna chłopi dostawali beczkę piwa. [1](https://www.digitale-sammlungen.de/de/view/bsb11382993?page=31)
 
 ### Największa wieś
 
