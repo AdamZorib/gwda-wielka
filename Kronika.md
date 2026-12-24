@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1500 · Gród, kurhany i linia na rzece
 
-Z jeziora Wielimie wypływa rzeka Gwda. Na jej zachodnim brzegu leży Gwda Wielka, na wschodnim [Gwda Mała](https://adamzorib.github.io/gwda-mala/). Do 1945 roku nazywały się Groß Küdde i Klein Küdde. Pruski opis z 1784 roku mówi wprost: rzeka „dzieli wieś na dwie części”. [79](https://maps.mapywig.org/) [15](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=270)
+Z jeziora Wielimie wypływa rzeka Gwda. Na jej zachodnim brzegu leży Gwda Wielka, na wschodnim [Gwda Mała](https://adamzorib.github.io/gwda-mala/). Do 1945 roku nazywały się Groß Küdde i Klein Küdde. Pruski opis z 1784 roku mówi wprost: rzeka „dzieli wieś na dwie części”. [77](https://maps.mapywig.org/) [15](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=270)
 
 ### Przed pierwszym zapisem
 
@@ -62,11 +62,11 @@ Relacja z kwietnia 1760 roku. W szóstym wierszu nazwa wsi. [9](https://www.d
 
 Fryderyk Wielki chciał mieć więcej łąk. Kazał pogłębić koryto Gwdy i spuścić część wody z jeziora Wielimie. Prace miały ruszyć w 1778 roku. Młyn wodny we wsi stał na drodze, więc go rozebrano. Nowy zbudowano na dopływie, przy strumieniu z jeziora Dołgie. [16](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=278) [4](https://www.digitale-sammlungen.de/de/view/bsb10014449?page=209)
 
-Do 1782 roku woda opadła o sześć stóp, prawie dwa metry. Na suchym brzegu wysiano już zboże. [16](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=278) [4](https://www.digitale-sammlungen.de/de/view/bsb10014449?page=209) W 1851 roku ktoś wpadł na jeszcze śmielszy pomysł. Założono spółkę, która chciała wydobywać sól spod jeziora. [28](https://www.digitale-sammlungen.de/de/view/bsb10705297?page=188) O soli nikt więcej nie napisał. Został za to rybacki przesąd: jezioro co roku żąda ofiary, a w sieci złapała się raz wodna panna. Rybacy ją wypuścili. [38](https://www.digitale-sammlungen.de/de/view/bsb11670655?page=188) Ile ziemi zyskano, autorzy podają różnie. Prosty jak kreska przekop widać na każdej późniejszej mapie.
+Do 1782 roku woda opadła o sześć stóp, prawie dwa metry. Na suchym brzegu wysiano już zboże. [16](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=278) [4](https://www.digitale-sammlungen.de/de/view/bsb10014449?page=209) W 1851 roku ktoś wpadł na jeszcze śmielszy pomysł. Założono spółkę, która chciała wydobywać sól spod jeziora. [26](https://www.digitale-sammlungen.de/de/view/bsb10705297?page=188) O soli nikt więcej nie napisał. Został za to rybacki przesąd: jezioro co roku żąda ofiary, a w sieci złapała się raz wodna panna. Rybacy ją wypuścili. [36](https://www.digitale-sammlungen.de/de/view/bsb11670655?page=188) Ile ziemi zyskano, autorzy podają różnie. Prosty jak kreska przekop widać na każdej późniejszej mapie.
 
 ![Dwie wsie nad jedną rzeką](assets/mapa1888.webp)
 
-U góry po lewej jezioro. Rzeka płynie prostym przekopem między Gr. Küdde i Kl. Küdde. [64](https://commons.wikimedia.org/wiki/File:(Composite_of)_Sheet_159._Neustettin._Karte_des_Deutschen_Reiches._(IA_dr_composite-of-sheet-159-neustettin-karte-des-deutschen-reiches-5820159c).jpg)
+U góry po lewej jezioro. Rzeka płynie prostym przekopem między Gr. Küdde i Kl. Küdde. [62](https://commons.wikimedia.org/wiki/File:(Composite_of)_Sheet_159._Neustettin._Karte_des_Deutschen_Reiches._(IA_dr_composite-of-sheet-159-neustettin-karte-des-deutschen-reiches-5820159c).jpg)
 
 ### Wieś w 1784 roku
 
@@ -78,49 +78,61 @@ Pod numerem 9 Groß Küdde, pod numerem 10 Klein Küdde. Autor wylicza sołtysó
 
 ### Pięćdziesiąt talarów za wełnę
 
-7 kwietnia 1790 roku w rodzinie sołtysa urodził się Carl Gottlieb Rehsener. [22](https://www.digitale-sammlungen.de/de/view/bsb11266682?page=883) [78](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) Był najstarszy z jedenaściorga dzieci. O ojcu napisał, że nie krzyczał i nie karał. Chodził do szkoły we wsi, potem w Szczecinku. Raz zimą poszedł z kolegami na tańce do Chojnic: sześć mil, nocą, przez zaspy. [77](https://archive.org/details/1950052204) Chciał studiować w Królewcu. Ojciec sprzedał wełnę i dał mu pięćdziesiąt talarów. Matka płakała i prosiła, żeby przy wszystkim, co robi, pytał siebie: „czy to jest słuszne?”. [77](https://archive.org/details/1950052204)
+7 kwietnia 1790 roku w rodzinie sołtysa urodził się Carl Gottlieb Rehsener. [20](https://www.digitale-sammlungen.de/de/view/bsb11266682?page=883) [76](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) Był najstarszy z jedenaściorga dzieci. O ojcu napisał, że nie krzyczał i nie karał. Chodził do szkoły we wsi, potem w Szczecinku. Raz zimą poszedł z kolegami na tańce do Chojnic: sześć mil, nocą, przez zaspy. [75](https://archive.org/details/1950052204) Chciał studiować w Królewcu. Ojciec sprzedał wełnę i dał mu pięćdziesiąt talarów. Matka płakała i prosiła, żeby przy wszystkim, co robi, pytał siebie: „czy to jest słuszne?”. [75](https://archive.org/details/1950052204)
 
-Ojciec zaprzągł konie i pojechali razem. W Elblągu zostawili wóz i popłynęli Zalewem Wiślanym w czasie sztormu. Rano pogoda się uspokoiła. Wieczorem nad wodą stanęła tęcza, a w niej wieże Królewca. Pieniądze szybko się skończyły i student głodował. Zaczął więc rysować portrety i dawać lekcje. Wkrótce sam posyłał pieniądze ojcu do Gwdy. [77](https://archive.org/details/1950052204) Rehsener został pastorem w Kłajpedzie. Spisał wspomnienia i narysował swoją wieś widzianą z ogrodu rodziców. Wydano je w 1977 roku. [21](https://www.digitale-sammlungen.de/de/view/bsb00054686?page=732) Książki jeszcze nie czytaliśmy.
+Ojciec zaprzągł konie i pojechali razem. W Elblągu zostawili wóz i popłynęli Zalewem Wiślanym w czasie sztormu. Rano pogoda się uspokoiła. Wieczorem nad wodą stanęła tęcza, a w niej wieże Królewca. Pieniądze szybko się skończyły i student głodował. Zaczął więc rysować portrety i dawać lekcje. Wkrótce sam posyłał pieniądze ojcu do Gwdy. [75](https://archive.org/details/1950052204) Rehsener został pastorem w Kłajpedzie. Spisał wspomnienia i narysował swoją wieś widzianą z ogrodu rodziców. Wydano je w 1977 roku. [19](https://www.digitale-sammlungen.de/de/view/bsb00054686?page=732) Książki jeszcze nie czytaliśmy.
 
 ### Król przejazdem
 
-19 grudnia 1809 roku przez wieś przejechali Fryderyk Wilhelm III i królowa Luiza. Wracali do Berlina po wojnie z Napoleonem. [17](https://www.digitale-sammlungen.de/de/view/bsb11735924?page=215) Zimą 1813 roku w chatach kwaterowali żołnierze, a w lutym panował już tyfus. [19](https://www.digitale-sammlungen.de/de/view/bsb11971078?page=121) [18](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=162)
+19 grudnia 1809 roku przez wieś przejechali Fryderyk Wilhelm III i królowa Luiza. Wracali do Berlina po wojnie z Napoleonem. [17](https://www.digitale-sammlungen.de/de/view/bsb11735924?page=215)
+
+### Nieproszeni goście
+
+Wieczorem 19 stycznia 1813 roku do obu Gwd wszedł francuski generał Haxo. Prowadził podobno ponad tysiąc ludzi, najpewniej z armii, która wracała z Rosji. W [Czarnem](https://adamzorib.github.io/czarne/miasto/) odmówiono mu noclegu. We wsiach stał już pruski batalion majora von Borcka. [80](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75)
+
+Major próbował pozbyć się Francuzów, ale generał nie ustępował. W końcu podzielono się wsiami. Francuzi dostali jedną stronę obu wsi, Prusacy zostali po drugiej. Borckowi chodziło o tyfus, który szedł za wielką armią. Rano kazał wyczyścić i wywietrzyć domy po gościach. Mimo to po kilku dniach zachorowali i jego żołnierze, i mieszkańcy. [80](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75)
+
+![Połowa wsi dla Francuzów](assets/haxo1813.webp)
+
+Pruska książka z 1843 roku o nocy z 19 na 20 stycznia. [80](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75)
+
+W połowie lutego przechodził tędy następny pruski oddział. Do Gwd nie wszedł, „z powodu panującej tam choroby”. [80](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75)
 
 ### Łódź w lodzie
 
-2 stycznia 1840 roku Carl Fuhlbrügge i pani Wachtmann płynęli łodzią przez jezioro. Woda zaczęła zamarzać i łódź utknęła. Uratowali ich rybak Engfer i robotnik Kube ze Szczecinka. W lutym urząd w Koszalinie pochwalił obu w gazecie. [25](https://www.digitale-sammlungen.de/de/view/bsb10795750?page=121)
+2 stycznia 1840 roku Carl Fuhlbrügge i pani Wachtmann płynęli łodzią przez jezioro. Woda zaczęła zamarzać i łódź utknęła. Uratowali ich rybak Engfer i robotnik Kube ze Szczecinka. W lutym urząd w Koszalinie pochwalił obu w gazecie. [23](https://www.digitale-sammlungen.de/de/view/bsb10795750?page=121)
 
 ![Pochwała za ratunek](assets/ratunek1840.webp)
 
-Rejencja w Koszalinie chwali rybaka Engfera i robotnika Kubego. [25](https://www.digitale-sammlungen.de/de/view/bsb10795750?page=121)
+Rejencja w Koszalinie chwali rybaka Engfera i robotnika Kubego. [23](https://www.digitale-sammlungen.de/de/view/bsb10795750?page=121)
 
 ### Żyto olbrzymie
 
-W 1846 roku dzierżawca Zimmermann ogłosił, że ma na sprzedaż „zamorskie żyto olbrzymie”. Z dziesięciu korców wysianych miało mu zostać na sprzedaż aż 150. Pod ogłoszeniem podpisał się właściciel ziemi. Zapewnił, że to wszystko prawda, i że potwierdza to „z przyjemnością”. [26](https://www.digitale-sammlungen.de/de/view/bsb10795756?page=494)
+W 1846 roku dzierżawca Zimmermann ogłosił, że ma na sprzedaż „zamorskie żyto olbrzymie”. Z dziesięciu korców wysianych miało mu zostać na sprzedaż aż 150. Pod ogłoszeniem podpisał się właściciel ziemi. Zapewnił, że to wszystko prawda, i że potwierdza to „z przyjemnością”. [24](https://www.digitale-sammlungen.de/de/view/bsb10795756?page=494)
 
 ![Żyto olbrzymie zza morza](assets/zyto1846.webp)
 
-Dzierżawca Zimmermann ogłasza cudowną odmianę. Pod spodem właściciel potwierdza, że to prawda. [26](https://www.digitale-sammlungen.de/de/view/bsb10795756?page=494)
+Dzierżawca Zimmermann ogłasza cudowną odmianę. Pod spodem właściciel potwierdza, że to prawda. [24](https://www.digitale-sammlungen.de/de/view/bsb10795756?page=494)
 
 ### Romowie
 
-We wsi mieszkały też rodziny romskie. Znamy kilka osób, niestety głównie z dzienników policji: sześćdziesięciotrzyletniego muzykanta Caspera Großhansa z rodziną oraz Josepha Franza, który był handlarzem, muzykantem i akrobatą. [27](https://www.digitale-sammlungen.de/de/view/bsb10767135?page=368) W 1878 roku urzędnik pocztowy zanotował, że „kilka rodzin cygańskich osiedliło się w miejscowości”. [36](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=174)
+We wsi mieszkały też rodziny romskie. Znamy kilka osób, niestety głównie z dzienników policji: sześćdziesięciotrzyletniego muzykanta Caspera Großhansa z rodziną oraz Josepha Franza, który był handlarzem, muzykantem i akrobatą. [25](https://www.digitale-sammlungen.de/de/view/bsb10767135?page=368) W 1878 roku urzędnik pocztowy zanotował, że „kilka rodzin cygańskich osiedliło się w miejscowości”. [34](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=174)
 
 ### 14 października 1860 roku
 
-Wieczorem wybuchł pożar. Z około dziewięćdziesięciu zagród spłonęło co najmniej sześćdziesiąt, a z nimi kościół. Gazeta dodała, że ta „i tak biedna wieś” przez całą wiosnę i lato chorowała na tyfus. [30](https://www.digitale-sammlungen.de/de/view/bsb10487697?page=251) Dla pogorzelców zbierano pieniądze po domach. Zebrano 1568 talarów. [31](https://www.digitale-sammlungen.de/de/view/bsb10001667?page=186)
+Wieczorem wybuchł pożar. Z około dziewięćdziesięciu zagród spłonęło co najmniej sześćdziesiąt, a z nimi kościół. Gazeta dodała, że ta „i tak biedna wieś” przez całą wiosnę i lato chorowała na tyfus. [28](https://www.digitale-sammlungen.de/de/view/bsb10487697?page=251) Dla pogorzelców zbierano pieniądze po domach. Zebrano 1568 talarów. [29](https://www.digitale-sammlungen.de/de/view/bsb10001667?page=186)
 
 ![Wiadomość z 15 października](assets/pozar1860.webp)
 
-„Wieś Groß Küdde wczoraj wieczorem w większej części spłonęła”. [30](https://www.digitale-sammlungen.de/de/view/bsb10487697?page=251)
+„Wieś Groß Küdde wczoraj wieczorem w większej części spłonęła”. [28](https://www.digitale-sammlungen.de/de/view/bsb10487697?page=251)
 
 ### Kościół z kamieni
 
-Nowy kościół budowano długo. 15 sierpnia 1866 roku robotnik Raffin nosił wapno na wieżę. Położył deskę poza rusztowaniem i mimo ostrzeżeń na nią wszedł. Deska się przechyliła. [56](https://archive.org/details/jbc.bj.uj.edu.pl.0369_NDIGCZAS042923_103045767) Pięć dni później do wsi przyszła cholera. Zachorowało 39 osób, 16 zmarło. [33](https://www.digitale-sammlungen.de/de/view/bsb11873940?page=83)
+Nowy kościół budowano długo. 15 sierpnia 1866 roku robotnik Raffin nosił wapno na wieżę. Położył deskę poza rusztowaniem i mimo ostrzeżeń na nią wszedł. Deska się przechyliła. [54](https://archive.org/details/jbc.bj.uj.edu.pl.0369_NDIGCZAS042923_103045767) Pięć dni później do wsi przyszła cholera. Zachorowało 39 osób, 16 zmarło. [31](https://www.digitale-sammlungen.de/de/view/bsb11873940?page=83)
 
 ![Kościół świętego Stanisława](assets/kosciol.webp)
 
-Dół z polnych kamieni, góra z cegły. Fot. WieKo, 10 marca 2022, Wikimedia Commons, CC BY-SA 4.0. [71](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_parafialny_%C5%9Bw._Stanis%C5%82awa_Biskupa_M%C4%99czennika_w_Gwdzie_Wielkiej2.jpg)
+Dół z polnych kamieni, góra z cegły. Fot. WieKo, 10 marca 2022, Wikimedia Commons, CC BY-SA 4.0. [69](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_parafialny_%C5%9Bw._Stanis%C5%82awa_Biskupa_M%C4%99czennika_w_Gwdzie_Wielkiej2.jpg)
 
 ## 1871–1918 · Pieczęć, pieśń i noga od stołka
 
@@ -132,97 +144,97 @@ Około 1876 roku pług wyciągnął z ziemi żelazny tłok z miedzianą płyt
 
 Początek artykułu Alexandra Treichla o żelaznym tłoku znalezionym koło wsi. [10](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=93)
 
-Te same słowa wyrył Rembrandt. Na rycinie „Faust” z około 1652 roku uczony patrzy na świetlisty krąg z napisami ALGAR, ALGASTNA i AMRTET. [65](https://commons.wikimedia.org/wiki/File:A_Scholar_in_His_Study_('Faust')_MET_DP814791.jpg) [12](https://www.digitale-sammlungen.de/de/view/bsb11875215?page=279) Trzy pieczęcie z takim napisem opisano też w kolekcji z 1846 roku. [13](https://www.digitale-sammlungen.de/de/view/bsb11254394?page=7) Było to więc popularne zaklęcie ochronne, a tłokiem odciskano pewnie amulety. Kto je zgubił pod Gwdą i kiedy, nie wiadomo.
+Te same słowa wyrył Rembrandt. Na rycinie „Faust” z około 1652 roku uczony patrzy na świetlisty krąg z napisami ALGAR, ALGASTNA i AMRTET. [63](https://commons.wikimedia.org/wiki/File:A_Scholar_in_His_Study_('Faust')_MET_DP814791.jpg) [12](https://www.digitale-sammlungen.de/de/view/bsb11875215?page=279) Trzy pieczęcie z takim napisem opisano też w kolekcji z 1846 roku. [13](https://www.digitale-sammlungen.de/de/view/bsb11254394?page=7) Było to więc popularne zaklęcie ochronne, a tłokiem odciskano pewnie amulety. Kto je zgubił pod Gwdą i kiedy, nie wiadomo.
 
 ![Świetlisty krąg Rembrandta](assets/faust1652.webp)
 
-Fragment ryciny „Faust”. Słowa ALGAR, ALGASTNA i AMRTET to prawie to samo, co na pieczęci znalezionej koło Gwdy. The Metropolitan Museum of Art, domena publiczna. [65](https://commons.wikimedia.org/wiki/File:A_Scholar_in_His_Study_('Faust')_MET_DP814791.jpg)
+Fragment ryciny „Faust”. Słowa ALGAR, ALGASTNA i AMRTET to prawie to samo, co na pieczęci znalezionej koło Gwdy. The Metropolitan Museum of Art, domena publiczna. [63](https://commons.wikimedia.org/wiki/File:A_Scholar_in_His_Study_('Faust')_MET_DP814791.jpg)
 
 ### „Ut de Tschüdd”
 
-Mieszkańcy mówili po dolnoniemiecku i wtrącali wszędzie „sch”. Sąsiedzi śmiali się, że „w Tschüdd raki łażą po dachach”. [37](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=34) Śmiali się jednak ostrożnie. W 1886 roku badacz okolicy Zechlin zapisał, że ludność obu wsi „nie cieszy się dobrą opinią”. Każdą bójkę na jarmarku w Szczecinku przypisywano ludziom „ut de Tschüdd”. [55](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=25)
+Mieszkańcy mówili po dolnoniemiecku i wtrącali wszędzie „sch”. Sąsiedzi śmiali się, że „w Tschüdd raki łażą po dachach”. [35](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=34) Śmiali się jednak ostrożnie. W 1886 roku badacz okolicy Zechlin zapisał, że ludność obu wsi „nie cieszy się dobrą opinią”. Każdą bójkę na jarmarku w Szczecinku przypisywano ludziom „ut de Tschüdd”. [53](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=25)
 
-Opowiadano nawet, że prokurator poprosił sąd o uniewinnienie jednego z nich, oskarżonego o ciężkie pobicie. Powód? „Bo nie zatłukł przeciwnika od razu na śmierć”. [55](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=25) To anegdota, nie akta sądowe.
+Opowiadano nawet, że prokurator poprosił sąd o uniewinnienie jednego z nich, oskarżonego o ciężkie pobicie. Powód? „Bo nie zatłukł przeciwnika od razu na śmierć”. [53](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=25) To anegdota, nie akta sądowe.
 
 ### Styczeń 1899 roku
 
-Czasem kończyło się naprawdę źle. W styczniu 1899 roku w karczmie pokłócili się robotnicy Wachtmann, Krakow i Hübner. Wachtmann pierwszy wyjął nóż. Dostał w głowę nogą od stołka i wkrótce zmarł. [63](https://archive.org/details/jbc.bj.uj.edu.pl.0031_NDIGCZAS042923_110126281)
+Czasem kończyło się naprawdę źle. W styczniu 1899 roku w karczmie pokłócili się robotnicy Wachtmann, Krakow i Hübner. Wachtmann pierwszy wyjął nóż. Dostał w głowę nogą od stołka i wkrótce zmarł. [61](https://archive.org/details/jbc.bj.uj.edu.pl.0031_NDIGCZAS042923_110126281)
 
 ### Plodder-Jett śpiewa
 
-Jesienią tego samego roku we wsi była Marie Rehsener. Zapisywała pieśni. Śpiewała jej pani Rüting, którą wszyscy nazywali Plodder-Jett, czyli Gadatliwa Henrietta. Pieśń opowiadała o młodym mężu, który nie może się doczekać śmierci starej żony. Potem bierze młodą, a ta bije go codziennie i zaczyna mu brakować starej. Dziewczęta śpiewały swoją zwrotkę, a mężczyźni przy powtórce zmieniali słowa. [42](https://www.digitale-sammlungen.de/de/view/bsb12064834?page=338)
+Jesienią tego samego roku we wsi była Marie Rehsener. Zapisywała pieśni. Śpiewała jej pani Rüting, którą wszyscy nazywali Plodder-Jett, czyli Gadatliwa Henrietta. Pieśń opowiadała o młodym mężu, który nie może się doczekać śmierci starej żony. Potem bierze młodą, a ta bije go codziennie i zaczyna mu brakować starej. Dziewczęta śpiewały swoją zwrotkę, a mężczyźni przy powtórce zmieniali słowa. [40](https://www.digitale-sammlungen.de/de/view/bsb12064834?page=338)
 
 ![Pieśń Plodder-Jett](assets/piesn1899.webp)
 
-Zapis pieśni z prządek. Pod tytułem jest przezwisko i nazwisko śpiewaczki. [42](https://www.digitale-sammlungen.de/de/view/bsb12064834?page=338)
+Zapis pieśni z prządek. Pod tytułem jest przezwisko i nazwisko śpiewaczki. [40](https://www.digitale-sammlungen.de/de/view/bsb12064834?page=338)
 
 ### Krowa i balon
 
-W drugi dzień Zielonych Świąt 1900 roku rozszalała krowa wbiegła w tłum wychodzący z kościoła. Ciężko zraniła starszą kobietę. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0135_NDIGCZAS042923_110231673) Rok później, w czerwcu, na polu pod wsią wylądował wojskowy balon z Berlina. Leciał osiem godzin. W koszu było czterech ludzi. [60](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_137_163709) [61](https://archive.org/details/jbc.bj.uj.edu.pl.0136_NDIGCZAS042923_110127180)
+W drugi dzień Zielonych Świąt 1900 roku rozszalała krowa wbiegła w tłum wychodzący z kościoła. Ciężko zraniła starszą kobietę. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0135_NDIGCZAS042923_110231673) Rok później, w czerwcu, na polu pod wsią wylądował wojskowy balon z Berlina. Leciał osiem godzin. W koszu było czterech ludzi. [58](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_137_163709) [59](https://archive.org/details/jbc.bj.uj.edu.pl.0136_NDIGCZAS042923_110127180)
 
 ### Dzieci i ogień
 
-Ogień wracał. We wrześniu 1890 roku mały pastuch piekł w polu ziemniaki. Wiatr rzucił płomień na sukienkę bawiącej się obok pięciolatki. Dziewczynka zmarła tego samego dnia. [73](https://archive.org/details/jbc.bj.uj.edu.pl.0422_NDIGCZAS042923_110225954) W maju 1910 roku chłopiec bawił się zapałkami i uszkodził albo zniszczył sześć zagród. [62](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_117_165230)
+Ogień wracał. We wrześniu 1890 roku mały pastuch piekł w polu ziemniaki. Wiatr rzucił płomień na sukienkę bawiącej się obok pięciolatki. Dziewczynka zmarła tego samego dnia. [71](https://archive.org/details/jbc.bj.uj.edu.pl.0422_NDIGCZAS042923_110225954) W maju 1910 roku chłopiec bawił się zapałkami i uszkodził albo zniszczył sześć zagród. [60](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_117_165230)
 
 ### Czy to była dżuma?
 
-W maju 1913 roku gazety podały, że lekarz ze Szczecinka rozpoznał dżumę u żony robotnika Kaczmarka, która przyjechała z Królestwa Polskiego. Wprowadzono środki ostrożności. [43](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_108_168354) Potwierdzenia nie znaleźliśmy. W lipcu tego samego roku groziła zawaleniem wieża kościoła. Dzwony musiały milczeć. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_175_168421)
+W maju 1913 roku gazety podały, że lekarz ze Szczecinka rozpoznał dżumę u żony robotnika Kaczmarka, która przyjechała z Królestwa Polskiego. Wprowadzono środki ostrożności. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_108_168354) Potwierdzenia nie znaleźliśmy. W lipcu tego samego roku groziła zawaleniem wieża kościoła. Dzwony musiały milczeć. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_175_168421)
 
 ## 1918–1945 · Gimnastycy, sieci i ostatnia niedziela
 
 ### Sala u Fürstenberga
 
-W 1925 roku Gwda Wielka miała 1259 mieszkańców. [76](https://web.archive.org/web/20190827172641/http://gemeinde.gross-kuedde.kreis-neustettin.de/) Pięć lat wcześniej kierownik szkoły Kruggel założył towarzystwo gimnastyczne. Ćwiczono w sali przy gospodzie Paula Fürstenberga. Należało do niego około stu pięćdziesięciu osób. Trzy razy zdobyli sztandar przechodni. Około 1935 roku działał też klub mandolinistów. [75](https://neustettin.aicoo.de/kuedde/)
+W 1925 roku Gwda Wielka miała 1259 mieszkańców. [74](https://web.archive.org/web/20190827172641/http://gemeinde.gross-kuedde.kreis-neustettin.de/) Pięć lat wcześniej kierownik szkoły Kruggel założył towarzystwo gimnastyczne. Ćwiczono w sali przy gospodzie Paula Fürstenberga. Należało do niego około stu pięćdziesięciu osób. Trzy razy zdobyli sztandar przechodni. Około 1935 roku działał też klub mandolinistów. [73](https://neustettin.aicoo.de/kuedde/)
 
-Wieś żyła z jeziora. Bracia Dorow mieli fabrykę sieci, a Ernst Stropahl dzierżawił połowy. Ryby trafiły nawet do herbu. [75](https://neustettin.aicoo.de/kuedde/) O tych latach wiemy głównie od dawnych mieszkańców, którzy prowadzą własną stronę.
+Wieś żyła z jeziora. Bracia Dorow mieli fabrykę sieci, a Ernst Stropahl dzierżawił połowy. Ryby trafiły nawet do herbu. [73](https://neustettin.aicoo.de/kuedde/) O tych latach wiemy głównie od dawnych mieszkańców, którzy prowadzą własną stronę.
 
 ### Niedziela, 25 lutego 1945 roku
 
-W niedzielę wieczorem spadły pierwsze bomby. Burmistrz ogłosił ucieczkę i zabiły dzwony. Ruszyło osiemdziesiąt wozów. Pierwsza kolumna, Emila Schulza, zdążyła przejść przez most na Dziwnie w nocy z 4 na 5 marca. Potem prawie tydzień czekała na prom. Drugą, piekarza Barnikowa, dogonił front. [75](https://neustettin.aicoo.de/kuedde/)
+W niedzielę wieczorem spadły pierwsze bomby. Burmistrz ogłosił ucieczkę i zabiły dzwony. Ruszyło osiemdziesiąt wozów. Pierwsza kolumna, Emila Schulza, zdążyła przejść przez most na Dziwnie w nocy z 4 na 5 marca. Potem prawie tydzień czekała na prom. Drugą, piekarza Barnikowa, dogonił front. [73](https://neustettin.aicoo.de/kuedde/)
 
-Pastora Ericha Lübkego zastrzelili 4 marca radzieccy żołnierze. [75](https://neustettin.aicoo.de/kuedde/) W marcu do obu wsi wróciło około 1200 osób. Ich domy zajęli Rosjanie. [75](https://neustettin.aicoo.de/kuedde/) Wieś zajęto 27 albo 28 lutego. Źródła podają obie daty. [75](https://neustettin.aicoo.de/kuedde/) [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327)
+Pastora Ericha Lübkego zastrzelili 4 marca radzieccy żołnierze. [73](https://neustettin.aicoo.de/kuedde/) W marcu do obu wsi wróciło około 1200 osób. Ich domy zajęli Rosjanie. [73](https://neustettin.aicoo.de/kuedde/) Wieś zajęto 27 albo 28 lutego. Źródła podają obie daty. [73](https://neustettin.aicoo.de/kuedde/) [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327)
 
 ## Od 1945 · Granaty w jeziorze, szczupaki i strażaczki
 
 ### Granaty w jeziorze
 
-18 czerwca 1945 roku polski rybak Sokowski złożył skargę. Łodzie na Wielimiu obrzucono granatami, trzy wybuchły tuż obok. [46](https://polona.pl/preview/27d3dc4b-9836-45e7-97d5-62b74b4dfc8b) Skargę znamy tylko z fragmentu, więc nie wiemy, kto rzucał.
+18 czerwca 1945 roku polski rybak Sokowski złożył skargę. Łodzie na Wielimiu obrzucono granatami, trzy wybuchły tuż obok. [44](https://polona.pl/preview/27d3dc4b-9836-45e7-97d5-62b74b4dfc8b) Skargę znamy tylko z fragmentu, więc nie wiemy, kto rzucał.
 
-Przez pierwsze miesiące wsią rządziło radzieckie dowództwo. Na początku 1946 roku mieszkało tu, najpewniej w obu wsiach razem, 656 osób, w tym 352 Niemców. Obok siebie żyli więc ci, którzy przyjechali, i ci, którzy czekali na wyjazd. Do końca 1947 roku transportami wyjechały z obu wsi 194 osoby. W jednym z nich, 7 sierpnia 1947 roku, jechało 1467 ludzi z różnych miejsc. Zamiast czterdziestu dziewięciu wagonów podstawiono trzydzieści pięć. [75](https://neustettin.aicoo.de/kuedde/) Po 1947 roku osiedlono tu także Ukraińców. [47](https://polona.pl/preview/d7b03980-c3f0-4b55-855e-8209dd6a295f)
+Przez pierwsze miesiące wsią rządziło radzieckie dowództwo. Na początku 1946 roku mieszkało tu, najpewniej w obu wsiach razem, 656 osób, w tym 352 Niemców. Obok siebie żyli więc ci, którzy przyjechali, i ci, którzy czekali na wyjazd. Do końca 1947 roku transportami wyjechały z obu wsi 194 osoby. W jednym z nich, 7 sierpnia 1947 roku, jechało 1467 ludzi z różnych miejsc. Zamiast czterdziestu dziewięciu wagonów podstawiono trzydzieści pięć. [73](https://neustettin.aicoo.de/kuedde/) Po 1947 roku osiedlono tu także Ukraińców. [45](https://polona.pl/preview/d7b03980-c3f0-4b55-855e-8209dd6a295f)
 
 ### Jak to odmienić?
 
-W 1947 roku urząd musiał ustalić, jak mówić o ludziach i rzeczach z Gwdy Wielkiej. Zdecydował: wielkogwdziański. [69](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038538_106406081) Rok później dziennikarz „Odry” narzekał, że na imieniu tej rzeki „potyka się i kołowacieje nasz język, a cóż dopiero cudzoziemca”. [66](https://archive.org/details/pbc.gda.pl.Nr_045_82423)
+W 1947 roku urząd musiał ustalić, jak mówić o ludziach i rzeczach z Gwdy Wielkiej. Zdecydował: wielkogwdziański. [67](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038538_106406081) Rok później dziennikarz „Odry” narzekał, że na imieniu tej rzeki „potyka się i kołowacieje nasz język, a cóż dopiero cudzoziemca”. [64](https://archive.org/details/pbc.gda.pl.Nr_045_82423)
 
 ### Czterdzieści pięć aparatów
 
-Zimą 1949 roku wyremontowano wylęgarnię ryb. Dostała 45 specjalnych aparatów. Zaczęto od szczupaka. [67](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS093431_1949_005) [68](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS093431_1949_002) W roku szkolnym 1949/50 czterech nauczycieli uczyło 211 dzieci. [75](https://neustettin.aicoo.de/kuedde/)
+Zimą 1949 roku wyremontowano wylęgarnię ryb. Dostała 45 specjalnych aparatów. Zaczęto od szczupaka. [65](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS093431_1949_005) [66](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS093431_1949_002) W roku szkolnym 1949/50 czterech nauczycieli uczyło 211 dzieci. [73](https://neustettin.aicoo.de/kuedde/)
 
 ### Strażacy w spódnicach
 
-28 kwietnia 1968 roku nad jeziorem odbyły się pierwsze wojewódzkie zawody kobiecych drużyn strażackich. Przyjechało jedenaście zespołów. Wygrało Zalesie. Dziewczętom z Bruśna „pompa nie zassała”. Drużyna z Dębska przyjechała, ale z winy organizatorów mogła tylko patrzeć. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68776)
+28 kwietnia 1968 roku nad jeziorem odbyły się pierwsze wojewódzkie zawody kobiecych drużyn strażackich. Przyjechało jedenaście zespołów. Wygrało Zalesie. Dziewczętom z Bruśna „pompa nie zassała”. Drużyna z Dębska przyjechała, ale z winy organizatorów mogła tylko patrzeć. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68776)
 
-Wieś miała wtedy silny klub sportowy LZS Wielim: piłkarzy, siatkarzy, lekkoatletów i pingpongistów. Stadion mieszkańcy zbudowali sami, w czynie społecznym. W 1967 roku klub dostał Odznakę Tysiąclecia, jako trzeci w województwie. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66405)
+Wieś miała wtedy silny klub sportowy LZS Wielim: piłkarzy, siatkarzy, lekkoatletów i pingpongistów. Stadion mieszkańcy zbudowali sami, w czynie społecznym. W 1967 roku klub dostał Odznakę Tysiąclecia, jako trzeci w województwie. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66405)
 
 ### Pierwsza karteczka
 
-Latem 1968 roku Paweł, syn robotnika z Gwdy Wielkiej, zdawał na studia. Opisał to potem w liście do gazety. „Wszyscy czekamy w napięciu”. W sali leżały karteczki z pytaniami. „Powoli odchylam pierwszą z nich. Wielka ulga”. O jego sukcesie, dodał dziennikarz, „cała Gwda Wielka wie”. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686) O tym samym lecie w Gwdzie Małej piszemy w [jej kronice](https://adamzorib.github.io/gwda-mala/).
+Latem 1968 roku Paweł, syn robotnika z Gwdy Wielkiej, zdawał na studia. Opisał to potem w liście do gazety. „Wszyscy czekamy w napięciu”. W sali leżały karteczki z pytaniami. „Powoli odchylam pierwszą z nich. Wielka ulga”. O jego sukcesie, dodał dziennikarz, „cała Gwda Wielka wie”. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686) O tym samym lecie w Gwdzie Małej piszemy w [jej kronice](https://adamzorib.github.io/gwda-mala/).
 
 ### Cisza, woda i las
 
-W 1972 roku gazeta polecała Gwdę Wielką na wakacje: „cisza, woda i las”. Łóżko kosztowało 25–27 złotych za noc. We wsi były dwa dobrze zaopatrzone sklepy. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71966) Mniej przyjemnie miały dzieci. W 1985 roku szkoła miała najtrudniejsze warunki w całej gminie, a uczniów było ponad 170. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3418) Rok później przyznano dwa miliony złotych na remont. [70](https://archive.org/details/jbc.bj.uj.edu.pl.0019_NDIGCZAS038527_106176026)
+W 1972 roku gazeta polecała Gwdę Wielką na wakacje: „cisza, woda i las”. Łóżko kosztowało 25–27 złotych za noc. We wsi były dwa dobrze zaopatrzone sklepy. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71966) Mniej przyjemnie miały dzieci. W 1985 roku szkoła miała najtrudniejsze warunki w całej gminie, a uczniów było ponad 170. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3418) Rok później przyznano dwa miliony złotych na remont. [68](https://archive.org/details/jbc.bj.uj.edu.pl.0019_NDIGCZAS038527_106176026)
 
 ### Dziś
 
-W 2021 roku w Gwdzie Wielkiej mieszkały 702 osoby, połowa tego, co pod koniec dziewiętnastego wieku. [74](https://www.citypopulation.de/en/poland/localities/zachodniopomorskie/szczecinek_gm_w_/0312194__gwda_wielka/) Dawni mieszkańcy i ich dzieci przez lata spotykali się w Scharbeutz nad Bałtykiem. Od 2018 roku stoi tam model kościoła z Gwdy. [75](https://neustettin.aicoo.de/kuedde/) Prawdziwy stoi na miejscu. Tak samo jak rzeka, od której wszystko się zaczęło.
+W 2021 roku w Gwdzie Wielkiej mieszkały 702 osoby, połowa tego, co pod koniec dziewiętnastego wieku. [72](https://www.citypopulation.de/en/poland/localities/zachodniopomorskie/szczecinek_gm_w_/0312194__gwda_wielka/) Dawni mieszkańcy i ich dzieci przez lata spotykali się w Scharbeutz nad Bałtykiem. Od 2018 roku stoi tam model kościoła z Gwdy. [73](https://neustettin.aicoo.de/kuedde/) Prawdziwy stoi na miejscu. Tak samo jak rzeka, od której wszystko się zaczęło.
 
 ![Zakręt z bocianem](assets/bocian.webp)
 
-Dom przy głównej drodze, a obok na słupie bocianie gniazdo. Fot. Mdzidek, 8 lipca 2014, Wikimedia Commons, CC BY-SA 3.0. [80](https://commons.wikimedia.org/wiki/File:Gwda_Wielka-bocianie_gniazdo_2.jpg)
+Dom przy głównej drodze, a obok na słupie bocianie gniazdo. Fot. Mdzidek, 8 lipca 2014, Wikimedia Commons, CC BY-SA 3.0. [78](https://commons.wikimedia.org/wiki/File:Gwda_Wielka-bocianie_gniazdo_2.jpg)
 
 ![Gwda](assets/rzeka.webp)
 
-Rzeka w Gwdzie Wielkiej. Fot. geo573, Wikimedia Commons, CC BY 3.0. [72](https://commons.wikimedia.org/wiki/File:Rzeka_Gwda_w_miejscowosci_Gwda_Wielka_-_panoramio.jpg)
+Rzeka w Gwdzie Wielkiej. Fot. geo573, Wikimedia Commons, CC BY 3.0. [70](https://commons.wikimedia.org/wiki/File:Rzeka_Gwda_w_miejscowosci_Gwda_Wielka_-_panoramio.jpg)
 
 ## Kalendarium
 
@@ -242,63 +254,65 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1784** — 60 domów, 35 gospodarzy. [15](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=270)
 
-**7 IV 1790** — Rodzi się Carl Gottlieb Rehsener. [22](https://www.digitale-sammlungen.de/de/view/bsb11266682?page=883)
+**7 IV 1790** — Rodzi się Carl Gottlieb Rehsener. [20](https://www.digitale-sammlungen.de/de/view/bsb11266682?page=883)
 
 **19 XII 1809** — Przejazd króla i królowej Luizy. [17](https://www.digitale-sammlungen.de/de/view/bsb11735924?page=215)
 
-**12 VII 1833** — Włamanie do kasy kościelnej. [24](https://www.digitale-sammlungen.de/de/view/bsb10530560?page=735) [23](https://www.digitale-sammlungen.de/de/view/bsb10795745?page=121)
+**19 I 1813** — Francuzi i Prusacy dzielą się wsiami. [80](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75)
 
-**2 I 1840** — Ratunek na zamarzającym jeziorze. [25](https://www.digitale-sammlungen.de/de/view/bsb10795750?page=121)
+**12 VII 1833** — Włamanie do kasy kościelnej. [22](https://www.digitale-sammlungen.de/de/view/bsb10530560?page=735) [21](https://www.digitale-sammlungen.de/de/view/bsb10795745?page=121)
 
-**VIII 1846** — Ogłoszenie o życie olbrzymim. [26](https://www.digitale-sammlungen.de/de/view/bsb10795756?page=494)
+**2 I 1840** — Ratunek na zamarzającym jeziorze. [23](https://www.digitale-sammlungen.de/de/view/bsb10795750?page=121)
 
-**14 X 1860** — Pożar co najmniej 60 zagród i kościoła. [30](https://www.digitale-sammlungen.de/de/view/bsb10487697?page=251)
+**VIII 1846** — Ogłoszenie o życie olbrzymim. [24](https://www.digitale-sammlungen.de/de/view/bsb10795756?page=494)
 
-**15 VIII 1866** — Wypadek robotnika Raffina na budowie wieży. [56](https://archive.org/details/jbc.bj.uj.edu.pl.0369_NDIGCZAS042923_103045767)
+**14 X 1860** — Pożar co najmniej 60 zagród i kościoła. [28](https://www.digitale-sammlungen.de/de/view/bsb10487697?page=251)
 
-**20 VIII–30 IX 1866** — Cholera, 16 zmarłych. [33](https://www.digitale-sammlungen.de/de/view/bsb11873940?page=83)
+**15 VIII 1866** — Wypadek robotnika Raffina na budowie wieży. [54](https://archive.org/details/jbc.bj.uj.edu.pl.0369_NDIGCZAS042923_103045767)
 
-**1 I 1867** — Poczta we wsi. [32](https://www.digitale-sammlungen.de/de/view/bsb10001672?page=446)
+**20 VIII–30 IX 1866** — Cholera, 16 zmarłych. [31](https://www.digitale-sammlungen.de/de/view/bsb11873940?page=83)
+
+**1 I 1867** — Poczta we wsi. [30](https://www.digitale-sammlungen.de/de/view/bsb10001672?page=446)
 
 **ok. 1876** — Pług wydobywa zagadkową pieczęć. [10](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=93)
 
-**12 X 1878** — Telegraf z telefonem. [35](https://www.digitale-sammlungen.de/de/view/bsb11364478?page=424)
+**12 X 1878** — Telegraf z telefonem. [33](https://www.digitale-sammlungen.de/de/view/bsb11364478?page=424)
 
-**6 IX 1890** — Śmierć dziecka przy ognisku. [73](https://archive.org/details/jbc.bj.uj.edu.pl.0422_NDIGCZAS042923_110225954)
+**6 IX 1890** — Śmierć dziecka przy ognisku. [71](https://archive.org/details/jbc.bj.uj.edu.pl.0422_NDIGCZAS042923_110225954)
 
-**1892** — Powstaje osobna parafia. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0250_NDIGCZAS042923_110229518)
+**1892** — Powstaje osobna parafia. [55](https://archive.org/details/jbc.bj.uj.edu.pl.0250_NDIGCZAS042923_110229518)
 
-**I 1899** — Śmiertelna bójka w karczmie. [63](https://archive.org/details/jbc.bj.uj.edu.pl.0031_NDIGCZAS042923_110126281)
+**I 1899** — Śmiertelna bójka w karczmie. [61](https://archive.org/details/jbc.bj.uj.edu.pl.0031_NDIGCZAS042923_110126281)
 
-**jesień 1899** — Marie Rehsener zapisuje pieśń Plodder-Jett. [42](https://www.digitale-sammlungen.de/de/view/bsb12064834?page=338)
+**jesień 1899** — Marie Rehsener zapisuje pieśń Plodder-Jett. [40](https://www.digitale-sammlungen.de/de/view/bsb12064834?page=338)
 
-**4 VI 1900** — Krowa w tłumie pod kościołem. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0135_NDIGCZAS042923_110231673)
+**4 VI 1900** — Krowa w tłumie pod kościołem. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0135_NDIGCZAS042923_110231673)
 
-**VI 1901** — Ląduje balon z Berlina. [61](https://archive.org/details/jbc.bj.uj.edu.pl.0136_NDIGCZAS042923_110127180)
+**VI 1901** — Ląduje balon z Berlina. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0136_NDIGCZAS042923_110127180)
 
-**14 V 1910** — Pożar sześciu zagród. [62](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_117_165230)
+**14 V 1910** — Pożar sześciu zagród. [60](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_117_165230)
 
-**V 1913** — Podejrzenie dżumy. [43](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_108_168354)
+**V 1913** — Podejrzenie dżumy. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_108_168354)
 
-**25 II 1945** — Ucieczka mieszkańców. [75](https://neustettin.aicoo.de/kuedde/)
+**25 II 1945** — Ucieczka mieszkańców. [73](https://neustettin.aicoo.de/kuedde/)
 
-**4 III 1945** — Śmierć pastora Lübkego. [75](https://neustettin.aicoo.de/kuedde/)
+**4 III 1945** — Śmierć pastora Lübkego. [73](https://neustettin.aicoo.de/kuedde/)
 
-**18 VI 1945** — Skarga rybaka Sokowskiego. [46](https://polona.pl/preview/27d3dc4b-9836-45e7-97d5-62b74b4dfc8b)
+**18 VI 1945** — Skarga rybaka Sokowskiego. [44](https://polona.pl/preview/27d3dc4b-9836-45e7-97d5-62b74b4dfc8b)
 
-**1947** — Urząd ustala przymiotnik „wielkogwdziański”. [69](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038538_106406081)
+**1947** — Urząd ustala przymiotnik „wielkogwdziański”. [67](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038538_106406081)
 
-**1949** — Wylęgarnia ryb. [67](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS093431_1949_005)
+**1949** — Wylęgarnia ryb. [65](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS093431_1949_005)
 
-**I 1967** — Odznaka Tysiąclecia dla LZS Wielim. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66405)
+**I 1967** — Odznaka Tysiąclecia dla LZS Wielim. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66405)
 
-**28 IV 1968** — Zawody kobiecych drużyn strażackich. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68776)
+**28 IV 1968** — Zawody kobiecych drużyn strażackich. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68776)
 
-**VII 1968** — Syn robotnika z Gwdy Wielkiej dostaje się na studia. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686)
+**VII 1968** — Syn robotnika z Gwdy Wielkiej dostaje się na studia. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686)
 
-**VII 1985** — Regaty na jeziorze. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3499)
+**VII 1985** — Regaty na jeziorze. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3499)
 
-**10 V 2018** — Model kościoła staje w Scharbeutz. [75](https://neustettin.aicoo.de/kuedde/)
+**10 V 2018** — Model kościoła staje w Scharbeutz. [73](https://neustettin.aicoo.de/kuedde/)
 
 ## Liczby, nazwy, osoby
 
@@ -308,20 +322,24 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| 1822 | 596 | Bez podania liczby domów. [20](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=35) |
-| 1866 | 1420 | Liczba podana przy opisie cholery. [33](https://www.digitale-sammlungen.de/de/view/bsb11873940?page=83) |
-| 1867 | 1315 | Spis powszechny. [81](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) |
-| 1871 | 1327 | 144 domy. 1315 ewangelików, 2 katolików, 10 Żydów. [81](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) |
-| 1885 | 1363 | 159 domów. 14 mieszkańców wyznania żydowskiego. [39](https://www.digitale-sammlungen.de/de/view/bsb11480936?page=123) |
-| 1895 | 1344 | 176 domów. [40](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126) |
-| 1925 | 1259 | 196 domów i 275 gospodarstw domowych. [76](https://web.archive.org/web/20190827172641/http://gemeinde.gross-kuedde.kreis-neustettin.de/) |
-| 1939 | 1134 | Według strony dawnych mieszkańców. [75](https://neustettin.aicoo.de/kuedde/) |
-| pocz. 1946 | 656 | W tym 352 Niemców. Może dotyczyć obu wsi razem. [75](https://neustettin.aicoo.de/kuedde/) |
-| 1948 | 872 | Według tej samej strony. [75](https://neustettin.aicoo.de/kuedde/) |
-| 2011 | 775 | Spis powszechny. [74](https://www.citypopulation.de/en/poland/localities/zachodniopomorskie/szczecinek_gm_w_/0312194__gwda_wielka/) |
-| 2021 | 702 | 352 mężczyzn i 350 kobiet. [74](https://www.citypopulation.de/en/poland/localities/zachodniopomorskie/szczecinek_gm_w_/0312194__gwda_wielka/) |
+| 1822 | 596 | Bez podania liczby domów. [18](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=35) |
+| 1866 | 1420 | Liczba podana przy opisie cholery. [31](https://www.digitale-sammlungen.de/de/view/bsb11873940?page=83) |
+| 1867 | 1315 | Spis powszechny. [79](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) |
+| 1871 | 1327 | 144 domy. 1315 ewangelików, 2 katolików, 10 Żydów. [79](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) |
+| 1885 | 1363 | 159 domów. 14 mieszkańców wyznania żydowskiego. [37](https://www.digitale-sammlungen.de/de/view/bsb11480936?page=123) |
+| 1895 | 1344 | 176 domów. [38](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126) |
+| 1925 | 1259 | 196 domów i 275 gospodarstw domowych. [74](https://web.archive.org/web/20190827172641/http://gemeinde.gross-kuedde.kreis-neustettin.de/) |
+| 1939 | 1134 | Według strony dawnych mieszkańców. [73](https://neustettin.aicoo.de/kuedde/) |
+| pocz. 1946 | 656 | W tym 352 Niemców. Może dotyczyć obu wsi razem. [73](https://neustettin.aicoo.de/kuedde/) |
+| 1948 | 872 | Według tej samej strony. [73](https://neustettin.aicoo.de/kuedde/) |
+| 2011 | 775 | Spis powszechny. [72](https://www.citypopulation.de/en/poland/localities/zachodniopomorskie/szczecinek_gm_w_/0312194__gwda_wielka/) |
+| 2021 | 702 | 352 mężczyzn i 350 kobiet. [72](https://www.citypopulation.de/en/poland/localities/zachodniopomorskie/szczecinek_gm_w_/0312194__gwda_wielka/) |
 
 ### Imiona i nazwiska
+
+**Haxo** — francuski generał, nocował tu w 1813 roku
+
+**von Borck** — major, dowódca pruskiego batalionu w 1813 roku
 
 **Simon i Georg Hintze** — chłopi, trzymali ziemię plebańską w 1570 roku
 
@@ -367,9 +385,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 W niemieckich wykazach szukaj zestawu *Groß Küdde, Kreis Neustettin*. Bywa też *Gr. Küdde*, *Kudde*, a w starszych pismach *Kuddou*. To dawny powiat szczecinecki, nie człuchowski.
 
-Księgi kościelne zaczynały się w 1685 i 1695 roku. [14](https://www.digitale-sammlungen.de/de/view/bsb11575572?page=246) Urząd stanu cywilnego działał od 1874 roku. Prowadził go nauczyciel Wobser, także dla Gwdy Małej i Dołgiego. [34](https://www.digitale-sammlungen.de/de/view/bsb11176761?page=68) Dawni mieszkańcy wydali kilkutomową książkę o obu wsiach i prowadzą stronę internetową. [75](https://neustettin.aicoo.de/kuedde/)
+Księgi kościelne zaczynały się w 1685 i 1695 roku. [14](https://www.digitale-sammlungen.de/de/view/bsb11575572?page=246) Urząd stanu cywilnego działał od 1874 roku. Prowadził go nauczyciel Wobser, także dla Gwdy Małej i Dołgiego. [32](https://www.digitale-sammlungen.de/de/view/bsb11176761?page=68) Dawni mieszkańcy wydali kilkutomową książkę o obu wsiach i prowadzą stronę internetową. [73](https://neustettin.aicoo.de/kuedde/)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [82](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [81](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -381,19 +399,19 @@ Dotknij punktu na mapie, aby poznać jego związek z Gwdą Wielką. Możesz prz
 
 ### Gwda Wielka (Groß Küdde)
 
-Wieś na zachodnim brzegu rzeki. Największa w spisie wsi książęcych z 1628 roku. [2](https://www.digitale-sammlungen.de/de/view/bsb10013369?page=302) [79](https://maps.mapywig.org/)
+Wieś na zachodnim brzegu rzeki. Największa w spisie wsi książęcych z 1628 roku. [2](https://www.digitale-sammlungen.de/de/view/bsb10013369?page=302) [77](https://maps.mapywig.org/)
 
 ### Gwda Mała (Klein Küdde)
 
-Wieś po drugiej stronie rzeki. Ma własną kronikę. [79](https://maps.mapywig.org/)
+Wieś po drugiej stronie rzeki. Ma własną kronikę. [77](https://maps.mapywig.org/)
 
 ### Jezioro Wielimie (Vilmsee)
 
-W osiemnastym wieku obniżono je o około dwa metry. W 1968 roku nad brzegiem ścigały się strażaczki. [16](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=278) [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68776)
+W osiemnastym wieku obniżono je o około dwa metry. W 1968 roku nad brzegiem ścigały się strażaczki. [16](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=278) [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68776)
 
 ### Szczecinek (Neustettin)
 
-Miasto, do którego jeździło się na jarmark. Ludzie „ut de Tschüdd” mieli tam złą opinię. [55](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=25)
+Miasto, do którego jeździło się na jarmark. Ludzie „ut de Tschüdd” mieli tam złą opinię. [53](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=25)
 
 ### Dołgie (Dolgen)
 
@@ -401,15 +419,15 @@ Wieś dworska nad jeziorem Dołgie. W 1570 roku miała pomagać przy kościele
 
 ### Grodzisko nad jeziorem (Schloß B.)
 
-Mapa z 1936 roku zaznacza tu Górę Zamkową. Nazwa wskazuje na dawny gród. [79](https://maps.mapywig.org/)
+Mapa z 1936 roku zaznacza tu Górę Zamkową. Nazwa wskazuje na dawny gród. [77](https://maps.mapywig.org/)
 
 ### Horngut (Horngut)
 
-Od 1867 roku listy do Horngutu roznoszono z poczty w Gwdzie Wielkiej. [32](https://www.digitale-sammlungen.de/de/view/bsb10001672?page=446)
+Od 1867 roku listy do Horngutu roznoszono z poczty w Gwdzie Wielkiej. [30](https://www.digitale-sammlungen.de/de/view/bsb10001672?page=446)
 
 ### Dobra Sabinskich (Eichfelde)
 
-Nazwę Eichfelde nadano w 1883 roku. Siedem lat później rodzina ogłosiła sprzedaż. [41](https://www.digitale-sammlungen.de/de/view/bsb11481049?page=98) [58](https://archive.org/details/jbc.bj.uj.edu.pl.0365_NDIGCZAS042923_110225784)
+Nazwę Eichfelde nadano w 1883 roku. Siedem lat później rodzina ogłosiła sprzedaż. [39](https://www.digitale-sammlungen.de/de/view/bsb11481049?page=98) [56](https://archive.org/details/jbc.bj.uj.edu.pl.0365_NDIGCZAS042923_110225784)
 
 **Kroniki okolicy** [Gwda Mała](https://adamzorib.github.io/gwda-mala/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Sokole](https://adamzorib.github.io/sokole/) · [Kijno](https://adamzorib.github.io/kijno/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -419,47 +437,47 @@ Mapa pokazuje wieś w 1936 roku. Zaczynamy tam, gdzie rzeka wypływa z jezior
 
 ### Wypływ Gwdy (Abfluss der Küddow)
 
-Rzeka opuszcza jezioro prostym przekopem. To ślad prac z czasów Fryderyka Wielkiego. [79](https://maps.mapywig.org/) [16](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=278)
+Rzeka opuszcza jezioro prostym przekopem. To ślad prac z czasów Fryderyka Wielkiego. [77](https://maps.mapywig.org/) [16](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=278)
 
 ### Strzelnica w Winnicy (Weingarten)
 
-Zalesione wzgórze nazywało się Winnica. Mapa pokazuje na nim tory strzeleckie. [79](https://maps.mapywig.org/)
+Zalesione wzgórze nazywało się Winnica. Mapa pokazuje na nim tory strzeleckie. [77](https://maps.mapywig.org/)
 
 ### Górny most (Brücke)
 
-Most na przekopie, bliżej jeziora. [79](https://maps.mapywig.org/)
+Most na przekopie, bliżej jeziora. [77](https://maps.mapywig.org/)
 
 ### Młyn (Mühle)
 
-Stoi na dopływie z jeziora Dołgie. Przeniesiono go tu, gdy obniżano jezioro. [79](https://maps.mapywig.org/) [16](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=278)
+Stoi na dopływie z jeziora Dołgie. Przeniesiono go tu, gdy obniżano jezioro. [77](https://maps.mapywig.org/) [16](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=278)
 
 ### Kościół (Kirche)
 
-Z polnych kamieni i cegły, zbudowany po pożarze z 1860 roku. [71](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_parafialny_%C5%9Bw._Stanis%C5%82awa_Biskupa_M%C4%99czennika_w_Gwdzie_Wielkiej2.jpg) [56](https://archive.org/details/jbc.bj.uj.edu.pl.0369_NDIGCZAS042923_103045767)
+Z polnych kamieni i cegły, zbudowany po pożarze z 1860 roku. [69](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_parafialny_%C5%9Bw._Stanis%C5%82awa_Biskupa_M%C4%99czennika_w_Gwdzie_Wielkiej2.jpg) [54](https://archive.org/details/jbc.bj.uj.edu.pl.0369_NDIGCZAS042923_103045767)
 
 ### Cmentarz (Friedhof)
 
-Duży cmentarz przy dawnej drodze do Szczecinka, zwanej Stadtweg. [79](https://maps.mapywig.org/)
+Duży cmentarz przy dawnej drodze do Szczecinka, zwanej Stadtweg. [77](https://maps.mapywig.org/)
 
 ### Rozstaje (Dorfmitte)
 
-Środek wsi. Tu od głównej ulicy odchodzą drogi na południe. [79](https://maps.mapywig.org/)
+Środek wsi. Tu od głównej ulicy odchodzą drogi na południe. [77](https://maps.mapywig.org/)
 
 ### Dolny most (Küddowbrücke)
 
-Za nim zaczyna się Gwda Mała. [79](https://maps.mapywig.org/)
+Za nim zaczyna się Gwda Mała. [77](https://maps.mapywig.org/)
 
 ## Groß Küdde im Kreis Neustettin
 
 Gwda Wielka, bis 1945 Groß Küdde, liegt am Ausfluss der Küddow aus dem Vilmsee, heute Gemeinde Szczecinek (Neustettin). Bei der Kirchenvisitation am 11. Juni 1570 klagte man, Bauern und Knechte täten „unter der Predigt bungen, Kegel schießen“. 1628 hatte das Dorf 82 Hufen. [1](https://www.digitale-sammlungen.de/de/view/bsb11382993?page=31) [2](https://www.digitale-sammlungen.de/de/view/bsb10013369?page=302)
 
-Unter Friedrich dem Großen wurde der See gesenkt, die Mühle im Dorf musste weichen. Am 14. Oktober 1860 brannten mindestens 60 von etwa 90 Gehöften und die Kirche ab. Der Neubau aus Feldsteinen und Ziegeln steht noch. [16](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=278) [30](https://www.digitale-sammlungen.de/de/view/bsb10487697?page=251) [71](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_parafialny_%C5%9Bw._Stanis%C5%82awa_Biskupa_M%C4%99czennika_w_Gwdzie_Wielkiej2.jpg)
+Unter Friedrich dem Großen wurde der See gesenkt, die Mühle im Dorf musste weichen. Am 14. Oktober 1860 brannten mindestens 60 von etwa 90 Gehöften und die Kirche ab. Der Neubau aus Feldsteinen und Ziegeln steht noch. [16](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=278) [28](https://www.digitale-sammlungen.de/de/view/bsb10487697?page=251) [69](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_parafialny_%C5%9Bw._Stanis%C5%82awa_Biskupa_M%C4%99czennika_w_Gwdzie_Wielkiej2.jpg)
 
-Um 1876 wurde bei Küdde ein Petschaft mit den Worten „Algar, algastna, amertet“ gefunden. Dieselbe Formel steht auf Rembrandts Radierung „Faust“. [10](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=93) [65](https://commons.wikimedia.org/wiki/File:A_Scholar_in_His_Study_('Faust')_MET_DP814791.jpg)
+Um 1876 wurde bei Küdde ein Petschaft mit den Worten „Algar, algastna, amertet“ gefunden. Dieselbe Formel steht auf Rembrandts Radierung „Faust“. [10](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=93) [63](https://commons.wikimedia.org/wiki/File:A_Scholar_in_His_Study_('Faust')_MET_DP814791.jpg)
 
-Einwohner: 1363 im Jahr 1885, 1344 im Jahr 1895, 1259 im Jahr 1925. Am 25. Februar 1945 verließen zwei Trecks das Dorf. [39](https://www.digitale-sammlungen.de/de/view/bsb11480936?page=123) [40](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126) [76](https://web.archive.org/web/20190827172641/http://gemeinde.gross-kuedde.kreis-neustettin.de/) [75](https://neustettin.aicoo.de/kuedde/)
+Einwohner: 1363 im Jahr 1885, 1344 im Jahr 1895, 1259 im Jahr 1925. Am 25. Februar 1945 verließen zwei Trecks das Dorf. [37](https://www.digitale-sammlungen.de/de/view/bsb11480936?page=123) [38](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126) [74](https://web.archive.org/web/20190827172641/http://gemeinde.gross-kuedde.kreis-neustettin.de/) [73](https://neustettin.aicoo.de/kuedde/)
 
-Zur Familienforschung: Kirchenbücher ab 1685 und 1695, Standesamt seit 1874. Die ehemaligen Bewohner betreiben eine eigene Internetseite. [14](https://www.digitale-sammlungen.de/de/view/bsb11575572?page=246) [34](https://www.digitale-sammlungen.de/de/view/bsb11176761?page=68) [75](https://neustettin.aicoo.de/kuedde/)
+Zur Familienforschung: Kirchenbücher ab 1685 und 1695, Standesamt seit 1874. Die ehemaligen Bewohner betreiben eine eigene Internetseite. [14](https://www.digitale-sammlungen.de/de/view/bsb11575572?page=246) [32](https://www.digitale-sammlungen.de/de/view/bsb11176761?page=68) [73](https://neustettin.aicoo.de/kuedde/)
 
 ## Źródła i opracowania
 
@@ -516,199 +534,196 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 17. [Pommersche Lebens- und Landesbilder, 1887](https://www.digitale-sammlungen.de/de/view/bsb11735924?page=215) · DE  
    s. 203: wjazd króla Fryderyka Wilhelma III i królowej Luizy „über Groß-Küdde” do Neustettin, 19 XII 1809 — Tekst rozpoznany maszynowo · XII 2026
 
-18. [Beiträge zur Geschichte des Jahres 1813](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=162) · DE  
-   s. 146: 17 II 1813 wsi nie można zająć na kwatery z powodu choroby — Tekst rozpoznany maszynowo · XII 2026
-
-19. [Stammliste, 1859](https://www.digitale-sammlungen.de/de/view/bsb11971078?page=121) · DE  
-   s. 121 skanu: kwatery piechoty 21 I 1813 w Groß i Klein Küdde — Tekst rozpoznany maszynowo · XII 2026
-
-20. [Mützell, Neues topographisch-statistisches Wörterbuch des Preußischen Staats, 1822](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=35) · DE  
+18. [Mützell, Neues topographisch-statistisches Wörterbuch des Preußischen Staats, 1822](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=35) · DE  
    s. 35 skanu: Groß Küdde, 596 mieszkańców — Tekst rozpoznany maszynowo · XII 2026
 
-21. [Zeitschrift für Ostforschung, 1977](https://www.digitale-sammlungen.de/de/view/bsb00054686?page=732) · DE  
+19. [Zeitschrift für Ostforschung, 1977](https://www.digitale-sammlungen.de/de/view/bsb00054686?page=732) · DE  
    s. 732 skanu: recenzja wspomnień C. G. Rehsenera, dzieciństwo w Groß Küdde — Tekst rozpoznany maszynowo · XII 2026
 
-22. [F. A. Brockhaus, Vollständiges Verzeichniss, 1872–75](https://www.digitale-sammlungen.de/de/view/bsb11266682?page=883) · DE  
+20. [F. A. Brockhaus, Vollständiges Verzeichniss, 1872–75](https://www.digitale-sammlungen.de/de/view/bsb11266682?page=883) · DE  
    s. 883 skanu: Karl Gottlieb Rehsener, ur. w Gr. Küdde 7 IV 1790, zm. w Memel 26 XII 1862 — Tekst rozpoznany maszynowo · XII 2026
 
-23. [Amts-Blatt der Königlichen Preußischen Regierung zu Köslin, 1835](https://www.digitale-sammlungen.de/de/view/bsb10795745?page=121) · DE  
+21. [Amts-Blatt der Königlichen Preußischen Regierung zu Köslin, 1835](https://www.digitale-sammlungen.de/de/view/bsb10795745?page=121) · DE  
    s. 121 skanu: ogłoszenie o zaginionym papierze kasy kościelnej w Groß Küdde, papier państwowy nr 26192 — Tekst rozpoznany maszynowo · XII 2026
 
-24. [Allgemeiner Anzeiger und Nationalzeitung der Deutschen, 17 X 1840](https://www.digitale-sammlungen.de/de/view/bsb10530560?page=735) · DE  
+22. [Allgemeiner Anzeiger und Nationalzeitung der Deutschen, 17 X 1840](https://www.digitale-sammlungen.de/de/view/bsb10530560?page=735) · DE  
    s. 735 skanu: dalsze wezwanie w sprawie skradzionego papieru; posiadacz podaje, że spłonął — Tekst rozpoznany maszynowo · XII 2026
 
-25. [Amts-Blatt der Königlichen Preußischen Regierung zu Köslin, 1840, nr 43](https://www.digitale-sammlungen.de/de/view/bsb10795750?page=121) · DE  
+23. [Amts-Blatt der Königlichen Preußischen Regierung zu Köslin, 1840, nr 43](https://www.digitale-sammlungen.de/de/view/bsb10795750?page=121) · DE  
    pochwała dla rybaka Engfera i wyrobnika Kube za uratowanie dwojga mieszkańców Groß Küdde z zamarzniętej łodzi, 2 I 1840 — Odczyt ze skanu · XII 2026
 
-26. [Amts-Blatt der Königlichen Preußischen Regierung zu Köslin, 1846, ogłoszenie nr 1198](https://www.digitale-sammlungen.de/de/view/bsb10795756?page=494) · DE  
+24. [Amts-Blatt der Königlichen Preußischen Regierung zu Köslin, 1846, ogłoszenie nr 1198](https://www.digitale-sammlungen.de/de/view/bsb10795756?page=494) · DE  
    dzierżawca Zimmermann z Groß Küdde oferuje „zamorskie żyto olbrzymie” — Odczyt ze skanu · XII 2026
 
-27. [Policyjny dziennik poszukiwanych, 1855](https://www.digitale-sammlungen.de/de/view/bsb10767135?page=368) · DE  
+25. [Policyjny dziennik poszukiwanych, 1855](https://www.digitale-sammlungen.de/de/view/bsb10767135?page=368) · DE  
    s. 326, 368, 550 skanu: muzykant Casper Großhans, lat 63, i handlarz, muzykant i ekwilibrysta Joseph Franz z Groß Küdde — Tekst rozpoznany maszynowo · XII 2026
 
-28. [Berg- und hüttenmännische Zeitung, 1851](https://www.digitale-sammlungen.de/de/view/bsb10705297?page=188) · DE  
+26. [Berg- und hüttenmännische Zeitung, 1851](https://www.digitale-sammlungen.de/de/view/bsb10705297?page=188) · DE  
    s. 188 skanu: spółka do wydobycia „Salzlager in dem Vilm-See”, 12 IV 1851 — Tekst rozpoznany maszynowo · XII 2026
 
-29. [Königlich Preußischer Staats-Anzeiger, 1859](https://www.digitale-sammlungen.de/de/view/bsb10486476?page=451) · DE  
+27. [Königlich Preußischer Staats-Anzeiger, 1859](https://www.digitale-sammlungen.de/de/view/bsb10486476?page=451) · DE  
    s. 451 skanu: wyrobnik Wachtmann z Groß Küdde otrzymał medal za ratowanie na wstążce — Tekst rozpoznany maszynowo · XII 2026
 
-30. [Magdeburgische Zeitung, 20 X 1860](https://www.digitale-sammlungen.de/de/view/bsb10487697?page=251) · DE  
+28. [Magdeburgische Zeitung, 20 X 1860](https://www.digitale-sammlungen.de/de/view/bsb10487697?page=251) · DE  
    pożar Groß Küdde 14 X 1860: spłonęło co najmniej 60 z ok. 90 zagród i kościół — Odczyt ze skanu · XII 2026
 
-31. [Amts-Blatt der Königlichen Preußischen Regierung zu Köslin, 1861](https://www.digitale-sammlungen.de/de/view/bsb10001667?page=186) · DE  
+29. [Amts-Blatt der Königlichen Preußischen Regierung zu Köslin, 1861](https://www.digitale-sammlungen.de/de/view/bsb10001667?page=186) · DE  
    s. 186 skanu: kolekta domowa na pogorzelców z Groß Küdde przyniosła 1568 talarów 17 sgr 6 fen. — Tekst rozpoznany maszynowo · XII 2026
 
-32. [Amts-Blatt der Königlichen Preußischen Regierung zu Köslin, 1866, ogłoszenie nr 476](https://www.digitale-sammlungen.de/de/view/bsb10001672?page=446) · DE  
+30. [Amts-Blatt der Königlichen Preußischen Regierung zu Köslin, 1866, ogłoszenie nr 476](https://www.digitale-sammlungen.de/de/view/bsb10001672?page=446) · DE  
    ekspedycja pocztowa 2. klasy w Groß Küdde od 1 I 1867, okręg doręczeń z Klein Küdde — Odczyt ze skanu · XII 2026
 
-33. [Roth, Zeitschrift für Hygiene, 1893](https://www.digitale-sammlungen.de/de/view/bsb11873940?page=83) · DE  
+31. [Roth, Zeitschrift für Hygiene, 1893](https://www.digitale-sammlungen.de/de/view/bsb11873940?page=83) · DE  
    s. 53: cholera w Groß Küdde 20 VIII – 30 IX 1866, 39 chorych, 16 zmarłych na 1420 mieszkańców — Tekst rozpoznany maszynowo · XII 2026
 
-34. [Amts-Blatt der Königlichen Preußischen Regierung zu Köslin, 1874](https://www.digitale-sammlungen.de/de/view/bsb11176761?page=68) · DE  
+32. [Amts-Blatt der Königlichen Preußischen Regierung zu Köslin, 1874](https://www.digitale-sammlungen.de/de/view/bsb11176761?page=68) · DE  
    s. 68 i 330 skanu: okręg urzędu stanu cywilnego Küdde (Groß Küdde, Klein Küdde, Dolgen), urzędnik – nauczyciel Wobser — Tekst rozpoznany maszynowo · XII 2026
 
-35. [Dziennik urzędowy poczty, 1878](https://www.digitale-sammlungen.de/de/view/bsb11364478?page=424) · DE  
+33. [Dziennik urzędowy poczty, 1878](https://www.digitale-sammlungen.de/de/view/bsb11364478?page=424) · DE  
    s. 424 skanu: urząd telegraficzny z obsługą telefoniczną w Groß Küdde, 12 X 1878 — Tekst rozpoznany maszynowo · XII 2026
 
-36. [Das Reichs-Postgebiet, 1878](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=174) · DE  
+34. [Das Reichs-Postgebiet, 1878](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=174) · DE  
    s. 174 skanu: Groß Küdde, 765 mieszkańców, rolnictwo, rybołówstwo, wapienniki i cegielnie, osiadłe rodziny cygańskie — Tekst rozpoznany maszynowo · XII 2026
 
-37. [Baltische Studien, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=34) · DE  
+35. [Baltische Studien, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=34) · DE  
    s. 34–35 skanu: o gwarze Hasenfier, Zamborst i Küdde z przysłowiem o rakach — Odczyt ze skanu · XII 2026
 
-38. [U. Jahn, Volkssagen aus Pommern und Rügen, 1886](https://www.digitale-sammlungen.de/de/view/bsb11670655?page=188) · DE  
+36. [U. Jahn, Volkssagen aus Pommern und Rügen, 1886](https://www.digitale-sammlungen.de/de/view/bsb11670655?page=188) · DE  
    nr 192: jezioro Vilm żąda co roku ofiary; „Wasserjungfer” złowiona przez rybaków — Tekst rozpoznany maszynowo · XII 2026
 
-39. [Gemeindelexikon für die Provinz Pommern (spis z 1 XII 1885), 1888](https://www.digitale-sammlungen.de/de/view/bsb11480936?page=123) · DE  
+37. [Gemeindelexikon für die Provinz Pommern (spis z 1 XII 1885), 1888](https://www.digitale-sammlungen.de/de/view/bsb11480936?page=123) · DE  
    s. 106–109: Groß Küdde nr 39, Klein Küdde nr 52 (strony obrazów 122–125) — Odczyt ze skanu · XII 2026
 
-40. [Gemeindelexikon für die Provinz Pommern (spis z 2 XII 1895), 1898](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126) · DE  
+38. [Gemeindelexikon für die Provinz Pommern (spis z 2 XII 1895), 1898](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126) · DE  
    s. 110–111: Groß Küdde nr 37, Klein Küdde nr 50 — Odczyt ze skanu · XII 2026
 
-41. [Amts-Blatt der Königlichen Preußischen Regierung zu Köslin, 1883](https://www.digitale-sammlungen.de/de/view/bsb11481049?page=98) · DE  
+39. [Amts-Blatt der Königlichen Preußischen Regierung zu Köslin, 1883](https://www.digitale-sammlungen.de/de/view/bsb11481049?page=98) · DE  
    s. 98 skanu: posiadłość rodzeństwa Sabinskich w Groß Küdde otrzymuje nazwę Eichfelde — Tekst rozpoznany maszynowo · XII 2026
 
-42. [M. Rehsener, Der Tod von Basel, Zeitschrift des Vereins für Volkskunde, 1900](https://www.digitale-sammlungen.de/de/view/bsb12064834?page=338) · DE  
+40. [M. Rehsener, Der Tod von Basel, Zeitschrift des Vereins für Volkskunde, 1900](https://www.digitale-sammlungen.de/de/view/bsb12064834?page=338) · DE  
    s. 326–327: „Spinnstubenlied aus Gross-Küdde” zapisana jesienią 1899 od „Plodder-Jett”, pani Rüting — Odczyt ze skanu · XII 2026
 
-43. [Die Presse (Toruń), 1913, nr 108](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_108_168354) · DE  
+41. [Die Presse (Toruń), 1913, nr 108](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_108_168354) · DE  
    wiadomość z Hammerstein, 7 V 1913: dżuma dymienicza stwierdzona w Groß Küdde u robotnicy Kaczmarek z Królestwa — Tekst rozpoznany maszynowo · XII 2026
 
-44. [Die Presse (Toruń), 1913, nr 175](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_175_168421) · DE  
+42. [Die Presse (Toruń), 1913, nr 175](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_175_168421) · DE  
    wieża kościoła w Groß Küdde grozi zawaleniem, dzwony milczą — Tekst rozpoznany maszynowo · XII 2026
 
-45. [„Głos Pomorza”, 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327) · PL  
+43. [„Głos Pomorza”, 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327) · PL  
    przebieg walk o Szczecinek 26–28 II 1945: 5. Dywizja Kawalerii Gwardii przedarła się koło Gwdy Wielkiej i obeszła Wielimie — Tekst rozpoznany maszynowo · XII 2026
 
-46. [Słupskie Studia Historyczne nr 9, 2001](https://polona.pl/preview/27d3dc4b-9836-45e7-97d5-62b74b4dfc8b) · PL  
+44. [Słupskie Studia Historyczne nr 9, 2001](https://polona.pl/preview/27d3dc4b-9836-45e7-97d5-62b74b4dfc8b) · PL  
    s. 360–361: meldunki z powiatu szczecineckiego z czerwca 1945 (rybacy na Wielimiu, zajęcie mieszkania rybaka, protokół mieszkańców Gwdy Wielkiej) — Tekst rozpoznany maszynowo · XII 2026
 
-47. [Słupskie Studia Historyczne nr 19, 2013](https://polona.pl/preview/d7b03980-c3f0-4b55-855e-8209dd6a295f) · PL  
+45. [Słupskie Studia Historyczne nr 19, 2013](https://polona.pl/preview/d7b03980-c3f0-4b55-855e-8209dd6a295f) · PL  
    s. 241: Ukraińcy w Gwdzie Wielkiej i Gwdzie Małej — Tekst rozpoznany maszynowo · XII 2026
 
-48. [„Głos Koszaliński”, V 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68776) · PL  
+46. [„Głos Koszaliński”, V 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68776) · PL  
    pierwsze wojewódzkie zawody żeńskich drużyn OSP nad Wielimiem w Gwdzie Wielkiej, 28 IV 1968 — Tekst rozpoznany maszynowo · XII 2026
 
-49. [„Głos Koszaliński”, IV 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68769) · PL  
+47. [„Głos Koszaliński”, IV 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68769) · PL  
    zapowiedź „zawodów strażaków w spódnicach” 28 IV 1968 w Gwdzie Wielkiej — Tekst rozpoznany maszynowo · XII 2026
 
-50. [„Głos Koszaliński”, I 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66405) · PL  
+48. [„Głos Koszaliński”, I 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66405) · PL  
    zbiorowa Odznaka Tysiąclecia dla LZS Wielim, stadion w czynie społecznym — Tekst rozpoznany maszynowo · XII 2026
 
-51. [„Głos Koszaliński”, nr 210, VIII/IX 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686) · PL  
+49. [„Głos Koszaliński”, nr 210, VIII/IX 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686) · PL  
    reportaż o świeżo przyjętych studentach, chłopak z Gwdy Małej i chłopak z Gwdy Wielkiej — Tekst rozpoznany maszynowo · XII 2026
 
-52. [„Głos Koszaliński”, nr 227, VIII 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71966) · PL  
+50. [„Głos Koszaliński”, nr 227, VIII 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71966) · PL  
    „Zapraszamy do Gwdy Wielkiej”: opis letniska nad Wielimiem — Tekst rozpoznany maszynowo · XII 2026
 
-53. [„Głos Pomorza”, nr 133, VI 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3418) · PL  
+51. [„Głos Pomorza”, nr 133, VI 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3418) · PL  
    szkoła w Gwdzie Wielkiej o najtrudniejszych warunkach w gminie, ponad 170 uczniów, pomoc z Gwdy Małej — Tekst rozpoznany maszynowo · XII 2026
 
-54. [„Głos Pomorza”, nr 165, VII 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3499) · PL  
+52. [„Głos Pomorza”, nr 165, VII 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3499) · PL  
    regaty LOK na Wielimiu, start w Gwdzie Wielkiej, specjalne autobusy — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Zechlin, Der Neustettiner Kreis, Baltische Studien, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=25) · DE  
+53. [Zechlin, Der Neustettiner Kreis, Baltische Studien, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=25) · DE  
    s. 19: opis obu wsi, zła sława „ut de Tschüdd”, anegdota o prokuratorze, wapienniki, sielawy w jeziorze Dolgen — Tekst rozpoznany maszynowo · XII 2026
 
-56. [Stettiner Zeitung, 24 VIII 1866 (wyd. wieczorne)](https://archive.org/details/jbc.bj.uj.edu.pl.0369_NDIGCZAS042923_103045767) · DE  
+54. [Stettiner Zeitung, 24 VIII 1866 (wyd. wieczorne)](https://archive.org/details/jbc.bj.uj.edu.pl.0369_NDIGCZAS042923_103045767) · DE  
    wypadek przy budowie kościoła w Gr. Küdde — Tekst rozpoznany maszynowo · XII 2026
 
-57. [Stettiner Zeitung, 31 V 1892](https://archive.org/details/jbc.bj.uj.edu.pl.0250_NDIGCZAS042923_110229518) · DE  
+55. [Stettiner Zeitung, 31 V 1892](https://archive.org/details/jbc.bj.uj.edu.pl.0250_NDIGCZAS042923_110229518) · DE  
    wikariusz Rühle mianowany pastorem nowo założonej parafii Küdde — Tekst rozpoznany maszynowo · XII 2026
 
-58. [Stettiner Zeitung, 8 VIII 1890](https://archive.org/details/jbc.bj.uj.edu.pl.0365_NDIGCZAS042923_110225784) · DE  
+56. [Stettiner Zeitung, 8 VIII 1890](https://archive.org/details/jbc.bj.uj.edu.pl.0365_NDIGCZAS042923_110225784) · DE  
    ogłoszenie rodzeństwa Sabinskich: dobra Eichfelde, 817 mórg, cegielnia, torfowisko, żwir, 45 000 talarów — Tekst rozpoznany maszynowo · XII 2026
 
-59. [Stettiner Zeitung, nr 131, 8 VI 1900](https://archive.org/details/jbc.bj.uj.edu.pl.0135_NDIGCZAS042923_110231673) · DE  
+57. [Stettiner Zeitung, nr 131, 8 VI 1900](https://archive.org/details/jbc.bj.uj.edu.pl.0135_NDIGCZAS042923_110231673) · DE  
    w drugie święto Zielonych Świąt rozjuszona krowa wpadła w tłum wychodzący z kościoła w Groß Küdde — Tekst rozpoznany maszynowo · XII 2026
 
-60. [Thorner Presse, 1901, nr 137](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_137_163709) · DE  
+58. [Thorner Presse, 1901, nr 137](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_137_163709) · DE  
    balon z czterema ludźmi Oddziału Lotniczego przeleciał nisko nad Neustettin i wylądował w Vierfeld pod Gr. Küdde; lot z Berlina ok. 8 godzin — Tekst rozpoznany maszynowo · XII 2026
 
-61. [Stettiner Zeitung, nr 135, 12 VI 1901](https://archive.org/details/jbc.bj.uj.edu.pl.0136_NDIGCZAS042923_110127180) · DE  
+59. [Stettiner Zeitung, nr 135, 12 VI 1901](https://archive.org/details/jbc.bj.uj.edu.pl.0136_NDIGCZAS042923_110127180) · DE  
    o tym samym lądowaniu balonu — Tekst rozpoznany maszynowo · XII 2026
 
-62. [Die Presse (Toruń), 1910, nr 117](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_117_165230) · DE  
+60. [Die Presse (Toruń), 1910, nr 117](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_117_165230) · DE  
    pożar w Groß Küdde, sześć zagród — Tekst rozpoznany maszynowo · XII 2026
 
-63. [Stettiner Zeitung, nr 30, 18 I 1899](https://archive.org/details/jbc.bj.uj.edu.pl.0031_NDIGCZAS042923_110126281) · DE  
+61. [Stettiner Zeitung, nr 30, 18 I 1899](https://archive.org/details/jbc.bj.uj.edu.pl.0031_NDIGCZAS042923_110126281) · DE  
    krwawa bójka w karczmie w Gr. Küdde — Tekst rozpoznany maszynowo · XII 2026
 
-64. [Karte des Deutschen Reiches 1:100 000, ark. 159 Neustettin](https://commons.wikimedia.org/wiki/File:(Composite_of)_Sheet_159._Neustettin._Karte_des_Deutschen_Reiches._(IA_dr_composite-of-sheet-159-neustettin-karte-des-deutschen-reiches-5820159c).jpg) · MAPA  
+62. [Karte des Deutschen Reiches 1:100 000, ark. 159 Neustettin](https://commons.wikimedia.org/wiki/File:(Composite_of)_Sheet_159._Neustettin._Karte_des_Deutschen_Reiches._(IA_dr_composite-of-sheet-159-neustettin-karte-des-deutschen-reiches-5820159c).jpg) · MAPA  
    obie wsie, przekop Gwdy, młyn na Dolgenfließ, dworzec, Eichfelde i Lindenhöhe (stan po 1888) — Odczyt ze skanu · XII 2026
 
-65. [Rembrandt, Uczony w pracowni („Faust”), ok. 1652, akwaforta, Metropolitan Museum of Art](https://commons.wikimedia.org/wiki/File:A_Scholar_in_His_Study_('Faust')_MET_DP814791.jpg) · DE  
+63. [Rembrandt, Uczony w pracowni („Faust”), ok. 1652, akwaforta, Metropolitan Museum of Art](https://commons.wikimedia.org/wiki/File:A_Scholar_in_His_Study_('Faust')_MET_DP814791.jpg) · DE  
    krąg z napisem ALGAR ALGASTNA AMRTET, ADAM TE DAGERAM, INRI; domena publiczna (CC0) — Odczyt ze skanu · XII 2026
 
-66. [J. Rogala, „Rzecz o Ziemi Bytowskiej”, „Odra”, nr 45, 7 XI 1948](https://archive.org/details/pbc.gda.pl.Nr_045_82423) · PL  
+64. [J. Rogala, „Rzecz o Ziemi Bytowskiej”, „Odra”, nr 45, 7 XI 1948](https://archive.org/details/pbc.gda.pl.Nr_045_82423) · PL  
    przejazd przez Gwdę Wielką i Małą, o łamaniu języka na nazwie — Tekst rozpoznany maszynowo · XII 2026
 
-67. [„Przegląd Rybacki”, 1949, nr 5](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS093431_1949_005) · PL  
+65. [„Przegląd Rybacki”, 1949, nr 5](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS093431_1949_005) · PL  
    s. 213: wylęgarnia ryb w Gwdzie Wielkiej przystosowana do 45 aparatów kalifornijskich, dotacje — Tekst rozpoznany maszynowo · XII 2026
 
-68. [„Przegląd Rybacki”, 1949, nr 2](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS093431_1949_002) · PL  
+66. [„Przegląd Rybacki”, 1949, nr 2](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS093431_1949_002) · PL  
    remont wylęgarni w Gwdzie Wielkiej, ikra szczupaka od rybaków za zwrotem 25% wylęgu — Tekst rozpoznany maszynowo · XII 2026
 
-69. [Szczeciński Dziennik Wojewódzki, nr 2, 30 I 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038538_106406081) · PL  
+67. [Szczeciński Dziennik Wojewódzki, nr 2, 30 I 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038538_106406081) · PL  
    urzędowa odmiana nazw: Gwda Wielka, przymiotnik „wielkogwdziański” — Tekst rozpoznany maszynowo · XII 2026
 
-70. [Dziennik Urzędowy Województwa Koszalińskiego, nr 18, 31 XII 1986](https://archive.org/details/jbc.bj.uj.edu.pl.0019_NDIGCZAS038527_106176026) · PL  
+68. [Dziennik Urzędowy Województwa Koszalińskiego, nr 18, 31 XII 1986](https://archive.org/details/jbc.bj.uj.edu.pl.0019_NDIGCZAS038527_106176026) · PL  
    2 000 000 zł na remont kapitalny szkoły w Gwdzie Wielkiej — Tekst rozpoznany maszynowo · XII 2026
 
-71. [Kościół parafialny św. Stanisława w Gwdzie Wielkiej, fot. WieKo, 10 III 2022, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_parafialny_%C5%9Bw._Stanis%C5%82awa_Biskupa_M%C4%99czennika_w_Gwdzie_Wielkiej2.jpg) · PL  
+69. [Kościół parafialny św. Stanisława w Gwdzie Wielkiej, fot. WieKo, 10 III 2022, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_parafialny_%C5%9Bw._Stanis%C5%82awa_Biskupa_M%C4%99czennika_w_Gwdzie_Wielkiej2.jpg) · PL  
    fasada: dół z kamienia polnego, ceglany szczyt i wieża — Sprawdzono ze źródłem · XII 2026
 
-72. [Rzeka Gwda w Gwdzie Wielkiej, fot. geo573, CC BY 3.0](https://commons.wikimedia.org/wiki/File:Rzeka_Gwda_w_miejscowosci_Gwda_Wielka_-_panoramio.jpg) · PL  
+70. [Rzeka Gwda w Gwdzie Wielkiej, fot. geo573, CC BY 3.0](https://commons.wikimedia.org/wiki/File:Rzeka_Gwda_w_miejscowosci_Gwda_Wielka_-_panoramio.jpg) · PL  
    Gwda między obiema wsiami — Sprawdzono ze źródłem · XII 2026
 
-73. [Stettiner Zeitung, nr 422, 10 IX 1890 (wyd. wieczorne)](https://archive.org/details/jbc.bj.uj.edu.pl.0422_NDIGCZAS042923_110225954) · DE  
+71. [Stettiner Zeitung, nr 422, 10 IX 1890 (wyd. wieczorne)](https://archive.org/details/jbc.bj.uj.edu.pl.0422_NDIGCZAS042923_110225954) · DE  
    wypadek w Groß Küdde: ogień pastuszka na polu i śmierć pięcioletniej dziewczynki — Tekst rozpoznany maszynowo · XII 2026
 
-74. [Gwda Wielka, wyniki spisów GUS 2011 i 2021 (zestawienie City Population)](https://www.citypopulation.de/en/poland/localities/zachodniopomorskie/szczecinek_gm_w_/0312194__gwda_wielka/) · PL  
+72. [Gwda Wielka, wyniki spisów GUS 2011 i 2021 (zestawienie City Population)](https://www.citypopulation.de/en/poland/localities/zachodniopomorskie/szczecinek_gm_w_/0312194__gwda_wielka/) · PL  
    775 mieszkańców w 2011 r., 702 w 2021 r. (352 mężczyzn, 350 kobiet) — Opracowanie wtórne · odczyt XII 2026
 
-75. [Groß und Klein Küdde, strona dawnych mieszkańców (red. K. Wendlandt; teksty m.in. K. Kruszewskiego)](https://neustettin.aicoo.de/kuedde/) · DE  
+73. [Groß und Klein Küdde, strona dawnych mieszkańców (red. K. Wendlandt; teksty m.in. K. Kruszewskiego)](https://neustettin.aicoo.de/kuedde/) · DE  
    kronika wsi, szkoła, kościół, turnerzy, ucieczka 1945, wysiedlenia 1946–1947, dzieje po 1945, zjazdy w Scharbeutz — Opracowanie wtórne · odczyt XII 2026
 
-76. [Die Gemeinde Groß Küdde im ehemaligen Kreis Neustettin (Informationssystem Pommern)](https://web.archive.org/web/20190827172641/http://gemeinde.gross-kuedde.kreis-neustettin.de/) · DE  
+74. [Die Gemeinde Groß Küdde im ehemaligen Kreis Neustettin (Informationssystem Pommern)](https://web.archive.org/web/20190827172641/http://gemeinde.gross-kuedde.kreis-neustettin.de/) · DE  
    dane spisu z 1925 r., 30,9 km², przysiółki Eichfelde, Lindenhöhe, Waldarbeitergehöft — Opracowanie wtórne · odczyt XII 2026
 
-77. [P. Brock, Von Pommern bis Memel, Das Ostpreußenblatt, nr 46, 12 XI 1977](https://archive.org/details/1950052204) · DE  
+75. [P. Brock, Von Pommern bis Memel, Das Ostpreußenblatt, nr 46, 12 XI 1977](https://archive.org/details/1950052204) · DE  
    s. 12: omówienie wspomnień Rehsenera, wyjazd z Groß Küdde, rysunek „Groß-Küdde: Von Rehseners Garten aus gesehen” (plik preussen-allgemein-e1977_11_12_46) — Tekst rozpoznany maszynowo · XII 2026
 
-78. [Die Abiturienten des Königlichen Fürstin-Hedwig-Gymnasiums von 1793 bis 1906, Neustettin 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) · DE  
+76. [Die Abiturienten des Königlichen Fürstin-Hedwig-Gymnasiums von 1793 bis 1906, Neustettin 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) · DE  
    wpisy Rehsenera (matura 1812) i braci Lorentz z Groß Küdde (nr 39 i 64) — Tekst rozpoznany maszynowo · XII 2026
 
-79. [Mapa 1:25 000, arkusz 2266 Neustettin, 1936](https://maps.mapywig.org/) · MAPA  
+77. [Mapa 1:25 000, arkusz 2266 Neustettin, 1936](https://maps.mapywig.org/) · MAPA  
    Obie wsie, przekop Gwdy, jezioro Wielimie, kościół, cmentarze, dworzec. — Odczyt ze skanu · XII 2026
 
-80. [Wikimedia Commons: Gwda Wielka, bocianie gniazdo 2](https://commons.wikimedia.org/wiki/File:Gwda_Wielka-bocianie_gniazdo_2.jpg) · PL  
+78. [Wikimedia Commons: Gwda Wielka, bocianie gniazdo 2](https://commons.wikimedia.org/wiki/File:Gwda_Wielka-bocianie_gniazdo_2.jpg) · PL  
    Zdjęcie z 8 lipca 2014, autor Mdzidek, CC BY-SA 3.0. — Sprawdzono ze źródłem · XII 2026
 
-81. [Die Gemeinden und Gutsbezirke der Provinz Pommern, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) · DE  
+79. [Die Gemeinden und Gutsbezirke der Provinz Pommern, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) · DE  
    S. 98–99, nr 60 „Küdde (Gross)”: 1327 osób, 144 domy, 876 urodzonych na miejscu; w 1867 roku 1315 osób. — Odczyt ze skanu · XII 2026
 
-82. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+80. [K. von Prittwitz, Beiträge zur Geschichte des Jahres 1813, t. 1, Poczdam 1843](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75) · DE  
+   S. 59–60: generał Haxo i major v. Borck w Groß i Klein Küdde, 19 i 20 I 1813, tyfus w obu wsiach. S. 146: 17 II 1813 obu wsi nie można zająć na kwatery z powodu choroby. — Odczyt ze skanu · XII 2026
+
+81. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
