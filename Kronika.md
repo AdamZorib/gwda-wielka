@@ -399,7 +399,7 @@ Od 1867 roku listy do Horngutu roznoszono z poczty w Gwdzie Wielkiej. [30](ht
 
 Nazwę Eichfelde nadano w 1883 roku. Siedem lat później rodzina ogłosiła sprzedaż. [38](https://www.digitale-sammlungen.de/de/view/bsb11481049?page=98) [52](https://archive.org/details/jbc.bj.uj.edu.pl.0365_NDIGCZAS042923_110225784)
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+**Kroniki okolicy** [Gwda Mała](https://adamzorib.github.io/gwda-mala/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Sokole](https://adamzorib.github.io/sokole/) · [Kijno](https://adamzorib.github.io/kijno/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Gwdzie Wielkiej z mapy
 
