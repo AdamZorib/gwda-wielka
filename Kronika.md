@@ -329,6 +329,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1885 | 1363 | 159 domów. 14 mieszkańców wyznania żydowskiego. [37](https://www.digitale-sammlungen.de/de/view/bsb11480936?page=123) |
 | 1895 | 1344 | 176 domów. [38](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126) |
 | 1925 | 1259 | 196 domów i 275 gospodarstw domowych. [74](https://web.archive.org/web/20190827172641/http://gemeinde.gross-kuedde.kreis-neustettin.de/) |
+| 1933 | 1174 | Spis powszechny. Cała gmina. [81](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
 | 1939 | 1134 | Według strony dawnych mieszkańców. [73](https://neustettin.aicoo.de/kuedde/) |
 | pocz. 1946 | 656 | W tym 352 Niemców. Może dotyczyć obu wsi razem. [73](https://neustettin.aicoo.de/kuedde/) |
 | 1948 | 872 | Według tej samej strony. [73](https://neustettin.aicoo.de/kuedde/) |
@@ -387,7 +388,7 @@ W niemieckich wykazach szukaj zestawu *Groß Küdde, Kreis Neustettin*. Bywa te
 
 Księgi kościelne zaczynały się w 1685 i 1695 roku. [14](https://www.digitale-sammlungen.de/de/view/bsb11575572?page=246) Urząd stanu cywilnego działał od 1874 roku. Prowadził go nauczyciel Wobser, także dla Gwdy Małej i Dołgiego. [32](https://www.digitale-sammlungen.de/de/view/bsb11176761?page=68) Dawni mieszkańcy wydali kilkutomową książkę o obu wsiach i prowadzą stronę internetową. [73](https://neustettin.aicoo.de/kuedde/)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [81](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [82](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -723,7 +724,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 80. [K. von Prittwitz, Beiträge zur Geschichte des Jahres 1813, t. 1, Poczdam 1843](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75) · DE  
    S. 59–60: generał Haxo i major v. Borck w Groß i Klein Küdde, 19 i 20 I 1813, tyfus w obu wsiach. S. 146: 17 II 1813 obu wsi nie można zająć na kwatery z powodu choroby. — Odczyt ze skanu · XII 2026
 
-81. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+81. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) · DE  
+   Mieszkańcy gminy Groß Küdde: 1925: 1266, 1933: 1174, 1939: 1136. — Sprawdzono ze źródłem · XII 2026
+
+82. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
