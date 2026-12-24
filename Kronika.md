@@ -333,6 +333,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1939 | 1134 | Według strony dawnych mieszkańców. [73](https://neustettin.aicoo.de/kuedde/) |
 | pocz. 1946 | 656 | W tym 352 Niemców. Może dotyczyć obu wsi razem. [73](https://neustettin.aicoo.de/kuedde/) |
 | 1948 | 872 | Według tej samej strony. [73](https://neustettin.aicoo.de/kuedde/) |
+| 2002 | 730 | Spis powszechny. [82](https://www.polskawliczbach.pl/wies_Gwda_Wielka) |
 | 2011 | 775 | Spis powszechny. [72](https://www.citypopulation.de/en/poland/localities/zachodniopomorskie/szczecinek_gm_w_/0312194__gwda_wielka/) |
 | 2021 | 702 | 352 mężczyzn i 350 kobiet. [72](https://www.citypopulation.de/en/poland/localities/zachodniopomorskie/szczecinek_gm_w_/0312194__gwda_wielka/) |
 
@@ -388,7 +389,7 @@ W niemieckich wykazach szukaj zestawu *Groß Küdde, Kreis Neustettin*. Bywa te
 
 Księgi kościelne zaczynały się w 1685 i 1695 roku. [14](https://www.digitale-sammlungen.de/de/view/bsb11575572?page=246) Urząd stanu cywilnego działał od 1874 roku. Prowadził go nauczyciel Wobser, także dla Gwdy Małej i Dołgiego. [32](https://www.digitale-sammlungen.de/de/view/bsb11176761?page=68) Dawni mieszkańcy wydali kilkutomową książkę o obu wsiach i prowadzą stronę internetową. [73](https://neustettin.aicoo.de/kuedde/)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [82](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [83](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -727,7 +728,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 81. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) · DE  
    Mieszkańcy gminy Groß Küdde: 1925: 1266, 1933: 1174, 1939: 1136. — Sprawdzono ze źródłem · XII 2026
 
-82. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+82. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Gwda_Wielka) · PL  
+   Mieszkańcy w spisach powszechnych: 730 w 2002 roku i 702 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
+
+83. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
