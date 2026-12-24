@@ -310,6 +310,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1822 | 596 | Bez podania liczby domów. [20](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=35) |
 | 1866 | 1420 | Liczba podana przy opisie cholery. [33](https://www.digitale-sammlungen.de/de/view/bsb11873940?page=83) |
+| 1867 | 1315 | Spis powszechny. [81](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) |
+| 1871 | 1327 | 144 domy. 1315 ewangelików, 2 katolików, 10 Żydów. [81](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) |
 | 1885 | 1363 | 159 domów. 14 mieszkańców wyznania żydowskiego. [39](https://www.digitale-sammlungen.de/de/view/bsb11480936?page=123) |
 | 1895 | 1344 | 176 domów. [40](https://www.digitale-sammlungen.de/de/view/bsb11865513?page=126) |
 | 1925 | 1259 | 196 domów i 275 gospodarstw domowych. [76](https://web.archive.org/web/20190827172641/http://gemeinde.gross-kuedde.kreis-neustettin.de/) |
@@ -367,7 +369,7 @@ W niemieckich wykazach szukaj zestawu *Groß Küdde, Kreis Neustettin*. Bywa te
 
 Księgi kościelne zaczynały się w 1685 i 1695 roku. [14](https://www.digitale-sammlungen.de/de/view/bsb11575572?page=246) Urząd stanu cywilnego działał od 1874 roku. Prowadził go nauczyciel Wobser, także dla Gwdy Małej i Dołgiego. [34](https://www.digitale-sammlungen.de/de/view/bsb11176761?page=68) Dawni mieszkańcy wydali kilkutomową książkę o obu wsiach i prowadzą stronę internetową. [75](https://neustettin.aicoo.de/kuedde/)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [81](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [82](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -703,7 +705,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 80. [Wikimedia Commons: Gwda Wielka, bocianie gniazdo 2](https://commons.wikimedia.org/wiki/File:Gwda_Wielka-bocianie_gniazdo_2.jpg) · PL  
    Zdjęcie z 8 lipca 2014, autor Mdzidek, CC BY-SA 3.0. — Sprawdzono ze źródłem · XII 2026
 
-81. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+81. [Die Gemeinden und Gutsbezirke der Provinz Pommern, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182548?page=108) · DE  
+   S. 98–99, nr 60 „Küdde (Gross)”: 1327 osób, 144 domy, 876 urodzonych na miejscu; w 1867 roku 1315 osób. — Odczyt ze skanu · XII 2026
+
+82. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
