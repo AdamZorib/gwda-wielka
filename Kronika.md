@@ -226,7 +226,7 @@ W 1972 roku gazeta polecała Gwdę Wielką na wakacje: „cisza, woda i las�
 
 ### Dziś
 
-W 2021 roku w Gwdzie Wielkiej mieszkały 702 osoby, połowa tego, co pod koniec dziewiętnastego wieku. [72](https://www.citypopulation.de/en/poland/localities/zachodniopomorskie/szczecinek_gm_w_/0312194__gwda_wielka/) Dawni mieszkańcy i ich dzieci przez lata spotykali się w Scharbeutz nad Bałtykiem. Od 2018 roku stoi tam model kościoła z Gwdy. [73](https://neustettin.aicoo.de/kuedde/) Prawdziwy stoi na miejscu. Tak samo jak rzeka, od której wszystko się zaczęło.
+W 2021 roku w Gwdzie Wielkiej mieszkały 702 osoby, połowa tego, co pod koniec dziewiętnastego wieku. [72](https://www.citypopulation.de/en/poland/localities/zachodniopomorskie/szczecinek_gm_w_/0312194__gwda_wielka/) Dawni mieszkańcy i ich dzieci przez lata spotykali się w Scharbeutz nad Bałtykiem. Od 2018 roku stoi tam model kościoła z Gwdy. [73](https://neustettin.aicoo.de/kuedde/) Prawdziwy stoi na miejscu.
 
 ![Zakręt z bocianem](assets/bocian.webp)
 
