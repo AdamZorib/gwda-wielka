@@ -100,6 +100,22 @@ Pruska książka z 1843 roku o nocy z 19 na 20 stycznia. [80](https://www.di
 
 W połowie lutego przechodził tędy następny pruski oddział. Do Gwd nie wszedł, „z powodu panującej tam choroby”. [80](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75)
 
+### Po nic do Warszawy
+
+Zimą na początku 1827 roku wielu ludzi spod Szczecinka chciało przenieść się do Polski. Liczyli, że dostaną tam ziemię i pieniądze. Wsie wysłały swoich, żeby to sprawdzili. Z Gwdy Wielkiej wybrali się Klagge i Orthmann. [92](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=125)
+
+W Warszawie usłyszeli, że ziemia się znajdzie, ale ponad sto kilometrów za miastem, nieuprawiana i tylko dla tych, którzy mają własne pieniądze. Zasiłku nie będzie. Wrócili i żałowali „pieniędzy i czasu”, które stracili na tę „bezużyteczną” podróż. Innym z powiatu zabrakło pieniędzy na powrót i musiał im pomóc pruski konsul. [92](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=125)
+
+![Wrócili z niczym](assets/wyprawa-do-warszawy-1827.webp)
+
+Urzędowa lista ludzi, którzy byli w Polsce i wrócili. Pod numerem 15 stoją Klagge i Orthmann z Groß Küdde. [92](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=125)
+
+Urząd w Koszalinie ogłosił nazwiska tych, o których powrocie już wiedział. Ogłoszenie ma datę 3 marca 1827 roku. Kto nie wierzył, mógł pójść do Klaggego i zapytać. Paszportów na takie wyprawy już nie dawano. [92](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=125)
+
+### Włamanie do kościoła
+
+12 lipca 1833 roku ktoś włamał się do kasy kościoła w Gwdzie Wielkiej. Zginął wtedy najpewniej papier wartościowy na 25 talarów, numer 26192. Jeszcze siedem lat później szukano go przez gazetę, na jednej liście z papierami, które się spaliły albo zostały skradzione gdzie indziej. [21](https://www.digitale-sammlungen.de/de/view/bsb10795745?page=121) [22](https://www.digitale-sammlungen.de/de/view/bsb10530560?page=735) Czy złapano złodzieja, nie wiemy.
+
 ### Łódź w lodzie
 
 2 stycznia 1840 roku Carl Fuhlbrügge i pani Wachtmann płynęli łodzią przez jezioro. Woda zaczęła zamarzać i łódź utknęła. Uratowali ich rybak Engfer i robotnik Kube ze Szczecinka. W lutym urząd w Koszalinie pochwalił obu w gazecie. [23](https://www.digitale-sammlungen.de/de/view/bsb10795750?page=121)
@@ -116,9 +132,27 @@ W 1846 roku dzierżawca Zimmermann ogłosił, że ma na sprzedaż „zamorskie
 
 Dzierżawca Zimmermann ogłasza cudowną odmianę. Pod spodem właściciel potwierdza, że to prawda. [24](https://www.digitale-sammlungen.de/de/view/bsb10795756?page=494)
 
+### Chłopiec, który uciekał
+
+Johann Mindach ze Słupska nie słyszał i nie mówił. Miał jasne włosy i tylko jedno oko. Utrzymywał go zakład dla ubogich w Szczecinku. Zakład oddał go pod opiekę do rodziny w mieście. 26 marca 1851 roku chłopiec odszedł. Miał około piętnastu lat. [90](https://www.digitale-sammlungen.de/de/view/bsb10795760?page=346)
+
+Znaleziono go aż w Stralsundzie nad morzem. Przyjęto go tam do szkoły dla głuchoniemych. Stamtąd też uciekł i doszedł do Güstrow w Meklemburgii. [91](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1394) Jak szedł przez obcy kraj, nie mogąc nikogo zapytać o drogę, nie wiemy.
+
+Potem mieszkał u opiekunów w Gwdzie Wielkiej. 8 grudnia 1852 roku odszedł po cichu i stąd. Zakład ogłosił, że chłopiec jest silny i dość żywy i że łatwo go rozpoznać. Kto go spotka, ma go odprowadzić do Szczecinka. [91](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1394) Czy ktoś go spotkał, nie wiemy.
+
+![Szukają Johanna](assets/gluchoniemy-chlopiec-1852.webp)
+
+Ogłoszenie zakładu dla ubogich w Szczecinku. W trzecim wierszu: „in Gr. Küdde”. [91](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1394)
+
 ### Romowie
 
 We wsi mieszkały też rodziny romskie. Znamy kilka osób, niestety głównie z dzienników policji: sześćdziesięciotrzyletniego muzykanta Caspera Großhansa z rodziną oraz Josepha Franza, który był handlarzem, muzykantem i akrobatą. [25](https://www.digitale-sammlungen.de/de/view/bsb10767135?page=368) W 1878 roku urzędnik pocztowy zanotował, że „kilka rodzin cygańskich osiedliło się w miejscowości”. [34](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=174)
+
+### Rozjemca Zell
+
+Na kłótnie we wsi był rozjemca Zell. W 1855 roku trafiło do niego 148 spraw i w 80 z nich ludzie się pogodzili. W czerwcu 1856 roku sąd w Koszalinie pochwalił go za to w urzędowej gazecie. [93](https://www.digitale-sammlungen.de/de/view/bsb10795765?page=776)
+
+W marcu tego samego roku na drodze we wsi znaleziono wieczorem martwego siedmioletniego syna krawca Klaggego. Przypuszczano, że zabiło go drewno budowlane, które spadło z przejeżdżającego wozu. [95](https://archive.org/details/jbc.bj.uj.edu.pl.0184_NDIGCZAS042923_102911888)
 
 ### 14 października 1860 roku
 
@@ -130,11 +164,13 @@ Wieczorem wybuchł pożar. Z około dziewięćdziesięciu zagród spłonęło c
 
 ### Kościół z kamieni
 
-Nowy kościół budowano długo. 15 sierpnia 1866 roku robotnik Raffin nosił wapno na wieżę. Położył deskę poza rusztowaniem i mimo ostrzeżeń na nią wszedł. Deska się przechyliła. [54](https://archive.org/details/jbc.bj.uj.edu.pl.0369_NDIGCZAS042923_103045767) Pięć dni później do wsi przyszła cholera. Zachorowało 39 osób, 16 zmarło. [31](https://www.digitale-sammlungen.de/de/view/bsb11873940?page=83)
+Nowy kościół budowano długo. 15 sierpnia 1866 roku robotnik Raffin nosił wapno na wieżę. Położył deskę poza rusztowaniem i mimo ostrzeżeń na nią wszedł. Deska się przechyliła i Raffin spadł z wysokości około 26 metrów. Wkrótce potem zmarł. [54](https://archive.org/details/jbc.bj.uj.edu.pl.0369_NDIGCZAS042923_103045767) Pięć dni później do wsi przyszła cholera. Zachorowało 39 osób, 16 zmarło. [31](https://www.digitale-sammlungen.de/de/view/bsb11873940?page=83)
 
 ![Kościół świętego Stanisława](assets/kosciol.webp)
 
 Dół z polnych kamieni, góra z cegły. Fot. WieKo, 10 marca 2022, Wikimedia Commons, CC BY-SA 4.0. [69](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_parafialny_%C5%9Bw._Stanis%C5%82awa_Biskupa_M%C4%99czennika_w_Gwdzie_Wielkiej2.jpg)
+
+Pod koniec października 1869 roku w nocy znowu się paliło. Na wybudowaniu gospodarz Kantz stracił wszystkie budynki i wszystkie zwierzęta. [96](https://archive.org/details/jbc.bj.uj.edu.pl.0344_NDIGCZAS042923_106545007)
 
 ## 1871–1918 · Pieczęć, pieśń i noga od stołka
 
@@ -157,6 +193,12 @@ Fragment ryciny „Faust”. Słowa ALGAR, ALGASTNA i AMRTET to prawie to samo,
 Mieszkańcy mówili po dolnoniemiecku i wtrącali wszędzie „sch”. Sąsiedzi śmiali się, że „w Tschüdd raki łażą po dachach”. [35](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=34) Śmiali się jednak ostrożnie. W 1886 roku badacz okolicy Zechlin zapisał, że ludność obu wsi „nie cieszy się dobrą opinią”. Każdą bójkę na jarmarku w Szczecinku przypisywano ludziom „ut de Tschüdd”. [53](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=25)
 
 Opowiadano nawet, że prokurator poprosił sąd o uniewinnienie jednego z nich, oskarżonego o ciężkie pobicie. Powód? „Bo nie zatłukł przeciwnika od razu na śmierć”. [53](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=25) To anegdota, nie akta sądowe.
+
+### Dom na wspólnym podwórku
+
+We wrześniu 1889 roku ktoś kupił na przymusowej licytacji małą zagrodę numer 94 w Gwdzie Wielkiej. Już w listopadzie sprzedał ją dalej za 3600 marek. Wtedy okazało się, że dom stoi w dużej części na podwórku, które należało po połowie do numeru 94 i do sąsiedniego numeru 95. Mapa mówiła jedno, a księgi podatkowe drugie. [94](https://www.digitale-sammlungen.de/de/view/bsb11866198?page=559)
+
+Kupujący chcieli się wycofać. Sprzedający żądali pieniędzy. Spór dwa razy doszedł aż do Sądu Rzeszy, najwyższego sądu w Niemczech. 30 października 1897 roku sąd zdecydował, że umowa obowiązuje obie strony. Jedni mają załatwić papiery i oddać cały dom, a drudzy za niego zapłacić. [94](https://www.digitale-sammlungen.de/de/view/bsb11866198?page=559) Od sprzedaży minęło osiem lat. Kto przez ten czas w domu mieszkał, wyrok nie mówi. Nazwiska zastąpiono w nim literami.
 
 ### Styczeń 1899 roku
 
@@ -224,9 +266,15 @@ Zimą 1949 roku wyremontowano wylęgarnię ryb. Dostała 45 specjalnych aparat�
 
 Wieś miała wtedy silny klub sportowy LZS Wielim: piłkarzy, siatkarzy, lekkoatletów i pingpongistów. Stadion mieszkańcy zbudowali sami, w czynie społecznym. W 1967 roku klub dostał Odznakę Tysiąclecia, jako trzeci w województwie. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66405)
 
+W 1971 roku piłkarze awansowali do klasy okręgowej i grali z drużynami z Koszalina, Słupska i Kołobrzegu. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71100) Pingpongiści najpóźniej w styczniu 1970 roku występowali już pod szyldem Szczecinka, bo klub połączono z tamtejszym. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70204)
+
 ### Pierwsza karteczka
 
 Latem 1968 roku Paweł, syn robotnika z Gwdy Wielkiej, zdawał na studia. Opisał to potem w liście do gazety. „Wszyscy czekamy w napięciu”. W sali leżały karteczki z pytaniami. „Powoli odchylam pierwszą z nich. Wielka ulga”. O jego sukcesie, dodał dziennikarz, „cała Gwda Wielka wie”. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686) O tym samym lecie w Gwdzie Małej piszemy w [jej kronice](https://adamzorib.github.io/gwda-mala/).
+
+### Winne iskry
+
+1 sierpnia 1969 roku wzdłuż torów między [Drzonowem](https://adamzorib.github.io/drzonowo/) a Gwdą Wielką wybuchło 18 pożarów, a następnego dnia 23. „Winowajcy? Iskry”, napisała gazeta. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69985) W tym samym artykule spierano się o siatki, które miały zatrzymywać iskry w kominach parowozów.
 
 ### Cisza, woda i las
 
@@ -278,15 +326,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **19 I 1813** — Francuzi i Prusacy dzielą się wsiami. [80](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=75)
 
+**3 III 1827** — Klagge i Orthmann na liście tych, którzy wrócili z Polski. [92](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=125)
+
 **12 VII 1833** — Włamanie do kasy kościelnej. [22](https://www.digitale-sammlungen.de/de/view/bsb10530560?page=735) [21](https://www.digitale-sammlungen.de/de/view/bsb10795745?page=121)
 
 **2 I 1840** — Ratunek na zamarzającym jeziorze. [23](https://www.digitale-sammlungen.de/de/view/bsb10795750?page=121)
 
 **VIII 1846** — Ogłoszenie o życie olbrzymim. [24](https://www.digitale-sammlungen.de/de/view/bsb10795756?page=494)
 
+**8 XII 1852** — Johann Mindach ucieka z Gwdy Wielkiej. [91](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1394)
+
+**23 VI 1856** — Sąd chwali rozjemcę Zella. [93](https://www.digitale-sammlungen.de/de/view/bsb10795765?page=776)
+
 **14 X 1860** — Pożar co najmniej 60 zagród i kościoła. [28](https://www.digitale-sammlungen.de/de/view/bsb10487697?page=251)
 
-**15 VIII 1866** — Wypadek robotnika Raffina na budowie wieży. [54](https://archive.org/details/jbc.bj.uj.edu.pl.0369_NDIGCZAS042923_103045767)
+**15 VIII 1866** — Robotnik Raffin ginie na budowie wieży. [54](https://archive.org/details/jbc.bj.uj.edu.pl.0369_NDIGCZAS042923_103045767)
 
 **20 VIII–30 IX 1866** — Cholera, 16 zmarłych. [31](https://www.digitale-sammlungen.de/de/view/bsb11873940?page=83)
 
@@ -299,6 +353,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **6 IX 1890** — Śmierć dziecka przy ognisku. [71](https://archive.org/details/jbc.bj.uj.edu.pl.0422_NDIGCZAS042923_110225954)
 
 **1892** — Powstaje osobna parafia. [55](https://archive.org/details/jbc.bj.uj.edu.pl.0250_NDIGCZAS042923_110229518)
+
+**30 X 1897** — Sąd Rzeszy rozstrzyga spór o dom numer 94. [94](https://www.digitale-sammlungen.de/de/view/bsb11866198?page=559)
 
 **I 1899** — Śmiertelna bójka w karczmie. [61](https://archive.org/details/jbc.bj.uj.edu.pl.0031_NDIGCZAS042923_110126281)
 
@@ -327,6 +383,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **28 IV 1968** — Zawody kobiecych drużyn strażackich. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68776)
 
 **VII 1968** — Syn robotnika z Gwdy Wielkiej dostaje się na studia. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686)
+
+**1–2 VIII 1969** — 41 pożarów wzdłuż torów w dwa dni. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69985)
 
 **VII 1985** — Regaty na jeziorze. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3499)
 
@@ -361,6 +419,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **von Borck** — major, dowódca pruskiego batalionu w 1813 roku
 
+**Klagge i Orthmann** — wysłani na zwiady do Warszawy, 1827 rok
+
 **Simon i Georg Hintze** — chłopi, trzymali ziemię plebańską w 1570 roku
 
 **von Wussow** — pruski kapitan, zginął w 1760 roku
@@ -374,6 +434,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Zimmermann** — dzierżawca, sprzedawca żyta
 
 **Sabinski** — właściciel dóbr sołeckich
+
+**Johann Mindach** — głuchoniemy chłopiec ze Słupska, uciekł w 1852 roku
 
 **Casper Großhans** — muzykant
 
@@ -567,7 +629,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 121 skanu: ogłoszenie o zaginionym papierze kasy kościelnej w Groß Küdde, papier państwowy nr 26192 — Tekst rozpoznany maszynowo · XII 2026
 
 22. [Allgemeiner Anzeiger und Nationalzeitung der Deutschen, 17 X 1840](https://www.digitale-sammlungen.de/de/view/bsb10530560?page=735) · DE  
-   s. 735 skanu: dalsze wezwanie w sprawie skradzionego papieru; posiadacz podaje, że spłonął — Tekst rozpoznany maszynowo · XII 2026
+   s. 735 skanu: dalsze wezwanie w sprawie skradzionego papieru; kościół w Groß-Küdde stracił go najpewniej przy włamaniu 12 VII 1833 — Tekst rozpoznany maszynowo · XII 2026
 
 23. [Amts-Blatt der Königlichen Preußischen Regierung zu Köslin, 1840, nr 43](https://www.digitale-sammlungen.de/de/view/bsb10795750?page=121) · DE  
    pochwała dla rybaka Engfera i wyrobnika Kube za uratowanie dwojga mieszkańców Groß Küdde z zamarzniętej łodzi, 2 I 1840 — Odczyt ze skanu · XII 2026
@@ -663,7 +725,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 19: opis obu wsi, zła sława „ut de Tschüdd”, anegdota o prokuratorze, wapienniki, sielawy w jeziorze Dolgen — Tekst rozpoznany maszynowo · XII 2026
 
 54. [Stettiner Zeitung, 24 VIII 1866 (wyd. wieczorne)](https://archive.org/details/jbc.bj.uj.edu.pl.0369_NDIGCZAS042923_103045767) · DE  
-   wypadek przy budowie kościoła w Gr. Küdde — Tekst rozpoznany maszynowo · XII 2026
+   S. 2: wypadek robotnika Raffina przy budowie kościoła w Gr. Küdde, upadek z 84 stóp. — Odczyt ze skanu · XII 2026
 
 55. [Stettiner Zeitung, 31 V 1892](https://archive.org/details/jbc.bj.uj.edu.pl.0250_NDIGCZAS042923_110229518) · DE  
    wikariusz Rühle mianowany pastorem nowo założonej parafii Küdde — Tekst rozpoznany maszynowo · XII 2026
@@ -769,6 +831,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 89. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n13) · DE  
    S. 12: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+90. [Amtsblatt der Königlichen Regierung zu Köslin, dodatek z ogłoszeniami, 1851](https://www.digitale-sammlungen.de/de/view/bsb10795760?page=346) · DE  
+   S. 244, nr 782: ucieczka głuchoniemego chłopca Johanna Mindacha ze Szczecinka 26 III 1851, opis wyglądu. — Odczyt ze skanu · XII 2026
+
+91. [Amtsblatt der Königlichen Regierung zu Köslin, dodatek z ogłoszeniami, 1852](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1394) · DE  
+   S. 892, nr 2823: Mindach, 17 lat, uciekł z opieki w Gr. Küdde 8 XII 1852; wcześniej Stralsund i Güstrow. — Odczyt ze skanu · XII 2026
+
+92. [Amtsblatt der Königlichen Regierung zu Köslin, 1827](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=125) · DE  
+   S. 59–62: ostrzeżenie przed wyjazdem do Polski, III 1827; na liście delegatów „Klagge und Orthmann zu Groß Küdde”. — Odczyt ze skanu · XII 2026
+
+93. [Amtsblatt der Königlichen Regierung zu Köslin, 1856](https://www.digitale-sammlungen.de/de/view/bsb10795765?page=776) · DE  
+   S. 312, nr 23: rozjemca Zell z Groß Küdde pogodził strony w 80 sprawach na 148; pochwała sądu z 23 VI 1856. — Odczyt ze skanu · XII 2026
+
+94. [Beiträge zur Erläuterung des Deutschen Rechts, 1898](https://www.digitale-sammlungen.de/de/view/bsb11866198?page=559) · DE  
+   S. 523–526: wyrok Sądu Rzeszy z 30 X 1897 w sporze o zagrodę nr 94 w Groß Küdde. — Tekst rozpoznany maszynowo · XII 2026
+
+95. [Stettiner Zeitung, nr 185, 21 IV 1856](https://archive.org/details/jbc.bj.uj.edu.pl.0184_NDIGCZAS042923_102911888) · DE  
+   Siedmioletni syn krawca Klaggego zginął 10 III 1856 na drodze we wsi, najpewniej od belki, która spadła z wozu. — Tekst rozpoznany maszynowo · XII 2026
+
+96. [Stettiner Zeitung, nr 404, 28 X 1869](https://archive.org/details/jbc.bj.uj.edu.pl.0344_NDIGCZAS042923_106545007) · DE  
+   Spłonęły wszystkie budynki i bydło gospodarza Kantza na wybudowaniu pod Gr. Küdde. — Tekst rozpoznany maszynowo · XII 2026
+
+97. [Głos Słupski, nr 206 (5249), VIII 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69985) · PL  
+   Pożary lasów wzdłuż linii kolejowej Drzonowo–Gwda Wielka: 1 VIII 1969 osiemnaście, następnego dnia 23. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+98. [Głos Koszaliński, nr 28 (5421), 28 I 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70204) · PL  
+   LKS Wielim Szczecinek powstał z połączenia klubów z Gwdy Wielkiej i szczecineckiego POM. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+99. [Głos Słupski, nr 224 (5980), VIII 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71100) · PL  
+   Skład klasy okręgowej: Wielim Gwda Wielka obok klubów z Koszalina, Słupska i Kołobrzegu. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
