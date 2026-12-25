@@ -82,6 +82,8 @@ Pod numerem 9 Groß Küdde, pod numerem 10 Klein Küdde. Autor wylicza sołtysó
 
 Ojciec zaprzągł konie i pojechali razem. W Elblągu zostawili wóz i popłynęli Zalewem Wiślanym w czasie sztormu. Rano pogoda się uspokoiła. Wieczorem nad wodą stanęła tęcza, a w niej wieże Królewca. Pieniądze szybko się skończyły i student głodował. Zaczął więc rysować portrety i dawać lekcje. Wkrótce sam posyłał pieniądze ojcu do Gwdy. [75](https://archive.org/details/1950052204) Rehsener został pastorem w Kłajpedzie. Spisał wspomnienia i narysował swoją wieś widzianą z ogrodu rodziców. Wydano je w 1977 roku. [19](https://www.digitale-sammlungen.de/de/view/bsb00054686?page=732) Książki jeszcze nie czytaliśmy.
 
+Do tej samej szkoły w Szczecinku chodzili dwaj synowie nauczyciela z Gwdy, Daniel i Karl Lorentz. Karl dwa razy przerywał naukę, bo nie miał pieniędzy. Zarabiał jako nauczyciel domowy i wracał. Maturę zdał w 1830 roku. [88](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n10) [89](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n13)
+
 ### Król przejazdem
 
 19 grudnia 1809 roku przez wieś przejechali Fryderyk Wilhelm III i królowa Luiza. Wracali do Berlina po wojnie z Napoleonem. [17](https://www.digitale-sammlungen.de/de/view/bsb11735924?page=215)
@@ -761,6 +763,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [Lista produktów tradycyjnych, „Paszteciki gwdowskie”, Ministerstwo Rolnictwa i Rozwoju Wsi](https://www.gov.pl/web/rolnictwo/paszteciki-gwdowskie) · PL  
    Wpis z 6 IX 2016. — Sprawdzono ze źródłem · XII 2026
+
+88. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n10) · DE  
+   S. 9: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+89. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n13) · DE  
+   S. 12: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
