@@ -188,6 +188,12 @@ W 1925 roku Gwda Wielka miała 1259 mieszkańców. [74](https://web.archive.or
 
 Wieś żyła z jeziora. Bracia Dorow mieli fabrykę sieci, a Ernst Stropahl dzierżawił połowy. Ryby trafiły nawet do herbu. [73](https://neustettin.aicoo.de/kuedde/) O tych latach wiemy głównie od dawnych mieszkańców, którzy prowadzą własną stronę.
 
+### Beton między jeziorami
+
+W 1935 roku między jeziorami Dołgie i Wielimie powstał pas betonowych umocnień. W spisie zabytków gminy jest tu dwadzieścia jeden takich budowli: trzynaście schronów, sześć pierścieniowych stanowisk i dwa miejsca dowodzenia. Pierwsza jest pięćdziesiąt metrów od brzegu Dołgiego, ostatnia sto osiemdziesiąt metrów od Wielimia. [85](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/GEZ-BIP-2020_02.pdf)
+
+Był to odcinek Wału Pomorskiego. Tak nazywano długą linię umocnień, którą Niemcy budowali od 1930 roku w pobliżu granicy z Polską. [84](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf) Czy ktoś się tu bronił w lutym 1945 roku, źródła, które mamy, nie mówią.
+
 ### Niedziela, 25 lutego 1945 roku
 
 W niedzielę wieczorem spadły pierwsze bomby. Burmistrz ogłosił ucieczkę i zabiły dzwony. Ruszyło osiemdziesiąt wozów. Pierwsza kolumna, Emila Schulza, zdążyła przejść przez most na Dziwnie w nocy z 4 na 5 marca. Potem prawie tydzień czekała na prom. Drugą, piekarza Barnikowa, dogonił front. [73](https://neustettin.aicoo.de/kuedde/)
@@ -212,7 +218,7 @@ Zimą 1949 roku wyremontowano wylęgarnię ryb. Dostała 45 specjalnych aparat�
 
 ### Strażacy w spódnicach
 
-28 kwietnia 1968 roku nad jeziorem odbyły się pierwsze wojewódzkie zawody kobiecych drużyn strażackich. Przyjechało jedenaście zespołów. Wygrało Zalesie. Dziewczętom z Bruśna „pompa nie zassała”. Drużyna z Dębska przyjechała, ale z winy organizatorów mogła tylko patrzeć. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68776)
+28 kwietnia 1968 roku nad jeziorem odbyły się pierwsze wojewódzkie zawody kobiecych drużyn strażackich. Przyjechało jedenaście zespołów. Wygrało Zalesie i miało pojechać na następne zawody, do Wrocławia. Dziewczętom z Bruśna „pompa nie zassała”. Drużyna z Dębska przyjechała, ale z winy organizatorów mogła tylko patrzeć. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68776)
 
 Wieś miała wtedy silny klub sportowy LZS Wielim: piłkarzy, siatkarzy, lekkoatletów i pingpongistów. Stadion mieszkańcy zbudowali sami, w czynie społecznym. W 1967 roku klub dostał Odznakę Tysiąclecia, jako trzeci w województwie. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66405)
 
@@ -223,6 +229,14 @@ Latem 1968 roku Paweł, syn robotnika z Gwdy Wielkiej, zdawał na studia. Opis
 ### Cisza, woda i las
 
 W 1972 roku gazeta polecała Gwdę Wielką na wakacje: „cisza, woda i las”. Łóżko kosztowało 25–27 złotych za noc. We wsi były dwa dobrze zaopatrzone sklepy. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71966) Mniej przyjemnie miały dzieci. W 1985 roku szkoła miała najtrudniejsze warunki w całej gminie, a uczniów było ponad 170. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3418) Rok później przyznano dwa miliony złotych na remont. [68](https://archive.org/details/jbc.bj.uj.edu.pl.0019_NDIGCZAS038527_106176026)
+
+### Nikogo obcego przy piecu
+
+W 1945 roku do Żółtnicy, też w powiecie szczecineckim, przyjechała rodzina z „Ostrowa Świętokrzyskiego”, najpewniej z Ostrowca. Kobiety same piekły chleb, według przepisu z pierwszej wojny światowej. „Chleb piekła babcia, a potem mama”. Matki uczyły córki, a rodzina podawała przepis sąsiadom. Tak chleb trafił najpewniej do Gwdy Wielkiej. Piecze się go tam od 1954 roku. [86](https://www.gov.pl/web/rolnictwo/chleb-gwdowski)
+
+Mieszkańcy opowiedzieli badaczom, czego trzeba było pilnować. Chleb wkładała do pieca gospodyni. Dopóki trwała praca, w izbie nie powinien być nikt obcy. Przed burzą ciasto zarabiano później, bo w czasie burzy szybciej rosło. Zanim ukrojono pierwszą kromkę, kreślono znak krzyża. [86](https://www.gov.pl/web/rolnictwo/chleb-gwdowski)
+
+Jeszcze w latach sześćdziesiątych ciasto wyrabiano w drewnianej niecce, a piece opalano drewnem. [86](https://www.gov.pl/web/rolnictwo/chleb-gwdowski) Jeden stary piec chlebowy przy ulicy Szczecineckiej jest w spisie zabytków gminy. [85](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/GEZ-BIP-2020_02.pdf) 5 września 2013 roku chleb gwdowski trafił na polską listę produktów tradycyjnych. Trzy lata później dołączyły do niego paszteciki z kapustą i grzybami. [86](https://www.gov.pl/web/rolnictwo/chleb-gwdowski) [87](https://www.gov.pl/web/rolnictwo/paszteciki-gwdowskie)
 
 ### Dziś
 
@@ -235,6 +249,8 @@ Dom przy głównej drodze, a obok na słupie bocianie gniazdo. Fot. Mdzidek, 8 
 ![Gwda](assets/rzeka.webp)
 
 Rzeka w Gwdzie Wielkiej. Fot. geo573, Wikimedia Commons, CC BY 3.0. [70](https://commons.wikimedia.org/wiki/File:Rzeka_Gwda_w_miejscowosci_Gwda_Wielka_-_panoramio.jpg)
+
+Kościół z kamieni jest od 2007 roku w rejestrze zabytków. W gminnym spisie są też dawny dom pastora, stara szkoła i wieża przy remizie, na dole z cegły, u góry z desek. [84](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf) [85](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/GEZ-BIP-2020_02.pdf)
 
 ## Kalendarium
 
@@ -733,6 +749,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 83. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+84. [Gminny program opieki nad zabytkami gminy Szczecinek na lata 2024–2027](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf) · PL  
+   Wykaz zabytków gminy z datami powstania i adresami. — Sprawdzono ze źródłem · XII 2026
+
+85. [Gminna ewidencja zabytków gminy Szczecinek, karty adresowe](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/GEZ-BIP-2020_02.pdf) · PL  
+   Po jednej karcie na zabytek: zdjęcie, położenie, data powstania. Większość kart z 2014 roku. — Sprawdzono ze źródłem · XII 2026
+
+86. [Lista produktów tradycyjnych, „Chleb gwdowski”, Ministerstwo Rolnictwa i Rozwoju Wsi](https://www.gov.pl/web/rolnictwo/chleb-gwdowski) · PL  
+   Wpis z 5 IX 2013. Opis pieczenia i zwyczajów na podstawie rozmów z mieszkańcami Gwdy Wielkiej. — Sprawdzono ze źródłem · XII 2026
+
+87. [Lista produktów tradycyjnych, „Paszteciki gwdowskie”, Ministerstwo Rolnictwa i Rozwoju Wsi](https://www.gov.pl/web/rolnictwo/paszteciki-gwdowskie) · PL  
+   Wpis z 6 IX 2016. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
