@@ -30,6 +30,8 @@ Punkt dziewiąty protokołu z wizytacji kościoła, w druku z 1879 roku. Win
 
 Protokół pokazuje też życie codzienne. Wieś miała dwóch sołtysów, 38 gospodarzy i 18 zagrodników. Do kościoła przyjeżdżali ze Szczecinka na zmianę pastor i nauczyciel, co dwa tygodnie. Dary ze wsi należały się pastorowi. Dostawał kiełbasę na Boże Narodzenie i chleb na Nowy Rok. Na Wielkanoc każdy gospodarz dawał mu dwadzieścia jaj, a zagrodnik dziesięć. Za przywiezienie pastorowi drewna chłopi dostawali beczkę piwa. [1](https://www.digitale-sammlungen.de/de/view/bsb11382993?page=31)
 
+W latach 1594–1596 pastorem w Küdde był Jacob Matthaei. To pierwszy tutejszy duchowny, którego znamy z nazwiska. [3](https://www.digitale-sammlungen.de/de/view/bsb12075515?page=499)
+
 ### Największa wieś
 
 W 1628 roku urzędnicy księcia pomorskiego policzyli ziemię. Gwda Wielka miała 82 [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka), najwięcej ze wszystkich wsi na tej stronie spisu. Było tu dwóch karczmarzy, kowal i pasterz. [2](https://www.digitale-sammlungen.de/de/view/bsb10013369?page=302)
@@ -176,6 +178,8 @@ Dół z polnych kamieni, góra z cegły. Fot. WieKo, 10 marca 2022, Wikimedia 
 
 Pod koniec października 1869 roku w nocy znowu się paliło. Na wybudowaniu gospodarz Kantz stracił wszystkie budynki i wszystkie zwierzęta. [96](https://archive.org/details/jbc.bj.uj.edu.pl.0344_NDIGCZAS042923_106545007)
 
+Od 1 stycznia 1867 roku działała we wsi poczta. Roznosiła listy także w Gwdzie Małej. [30](https://www.digitale-sammlungen.de/de/view/bsb10001672?page=446) W październiku 1878 roku otwarto też urząd telegraficzny z telefonem. [33](https://www.digitale-sammlungen.de/de/view/bsb11364478?page=424) W maju 1892 roku gazeta podała, że wikariusz Rühle został pastorem nowej parafii Küdde. [55](https://archive.org/details/jbc.bj.uj.edu.pl.0250_NDIGCZAS042923_110229518)
+
 ### Trzej chętni na kolej
 
 Zimą z 1869 na 1870 rok zbierano podpisy pod udziałami w kolei z Węgorzyna do Chojnic. Z Gwdy Wielkiej zapisali się trzej ludzie. Gospodarz C. Zell z wybudowania na 200 talarów, gospodarz M. Wenzel na 400, a C. Sabinski, porucznik w stanie spoczynku, na 600. [101](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=55) W [Gwdzie Małej](https://adamzorib.github.io/gwda-mala/#akcje1870) znalazł się jeden chętny.
@@ -316,7 +320,7 @@ Był to odcinek Wału Pomorskiego. Tak nazywano długą linię umocnień, któr�
 
 W niedzielę wieczorem spadły pierwsze bomby. Burmistrz ogłosił ucieczkę i zabiły dzwony. Ruszyło osiemdziesiąt wozów. Pierwsza kolumna, Emila Schulza, zdążyła przejść przez most na Dziwnie w nocy z 4 na 5 marca. Potem prawie tydzień czekała na prom. Drugą, piekarza Barnikowa, dogonił front. [73](https://neustettin.aicoo.de/kuedde/)
 
-Pastora Ericha Lübkego zastrzelili 4 marca radzieccy żołnierze. [73](https://neustettin.aicoo.de/kuedde/) W marcu do obu wsi wróciło około 1200 osób. Ich domy zajęli Rosjanie. [73](https://neustettin.aicoo.de/kuedde/) Wieś zajęto 27 albo 28 lutego. Źródła podają obie daty. [73](https://neustettin.aicoo.de/kuedde/) [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327)
+Pastora Ericha Lübkego zastrzelili 4 marca radzieccy żołnierze. [73](https://neustettin.aicoo.de/kuedde/) W marcu do obu wsi wróciło około 1200 osób. Ich domy zajęli Rosjanie. [73](https://neustettin.aicoo.de/kuedde/) Wieś zajęto 27 albo 28 lutego. Źródła podają obie daty. [73](https://neustettin.aicoo.de/kuedde/) [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327) Radziecka kawaleria przebiła się wtedy koło Gwdy Wielkiej i obeszła jezioro Wielimie od północnego wschodu. 28 lutego uderzyła na Szczecinek od północy, a wieczorem miasto było zajęte. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327)
 
 ## Od 1945 · Granaty w jeziorze, szczupaki i strażaczki
 
@@ -346,7 +350,7 @@ W styczniu 1957 roku gazeta napisała, że w Gwdzie Wielkiej może stanąć f
 
 ### Strażacy w spódnicach
 
-28 kwietnia 1968 roku nad jeziorem odbyły się pierwsze wojewódzkie zawody kobiecych drużyn strażackich. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68769) Przyjechało jedenaście zespołów. Wygrało Zalesie i miało pojechać na następne zawody, do Wrocławia. Dziewczętom z Bruśna „pompa nie zassała”. Drużyna z Dębska przyjechała, ale z winy organizatorów mogła tylko patrzeć. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68776)
+W niedzielę 15 maja 1966 roku w Gwdzie Wielkiej rywalizowali strażacy z całego województwa. Wśród zawodowych wygrał Białogard, wśród ochotników Krajenka. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66220) Dwa lata później przyjechały kobiety. 28 kwietnia 1968 roku nad jeziorem odbyły się pierwsze wojewódzkie zawody kobiecych drużyn strażackich. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68769) Przyjechało jedenaście zespołów. Wygrało Zalesie i miało pojechać na następne zawody, do Wrocławia. Dziewczętom z Bruśna „pompa nie zassała”. Drużyna z Dębska przyjechała, ale z winy organizatorów mogła tylko patrzeć. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68776)
 
 Wieś miała wtedy silny klub sportowy LZS Wielim: piłkarzy, siatkarzy, lekkoatletów i pingpongistów. Stadion mieszkańcy zbudowali sami, w czynie społecznym. W 1967 roku klub dostał Odznakę Tysiąclecia, jako trzeci w województwie. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66405)
 
@@ -1117,6 +1121,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 133. [Wikipedia, Skarb sekretarza](https://pl.wikipedia.org/wiki/Skarb_sekretarza) · PL  
    Serial z 2000 roku; miejsca kręcenia: Gwda Wielka, Dobrogoszcz, Grąbczyn; mecz Znicza Piaski na dawnym stadionie nad Wielimiem. — Sprawdzono ze źródłem · XII 2026
+
+134. [„Głos Słupski”, nr 117, 17 V 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66220) · PL  
+   Wojewódzkie zawody strażaków zawodowych i ochotników w Gwdzie Wielkiej. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
