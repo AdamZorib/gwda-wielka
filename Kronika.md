@@ -48,13 +48,13 @@ Urzędowy spis zwierząt zabitych przez wilki i niedźwiedzie. Groß Küdde jes
 
 ### Kozacy
 
-Trwała wojna siedmioletnia. 6 kwietnia 1760 roku do wsi weszło dwustu kozaków. Chcieli uderzyć na mały pruski oddział w Szczecinku. Następnego dnia dołączyło do nich około trzech tysięcy Rosjan. Pruska relacja chwali się, że po pięciu godzinach walki ich przepędzono. Zginął jednak pruski dowódca, kapitan von Wussow. [9](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=201)
+Trwała wojna siedmioletnia. 6 kwietnia 1759 roku do wsi weszło dwustu kozaków. Chcieli uderzyć na mały pruski oddział w Szczecinku. Następnego dnia dołączyło do nich około trzech tysięcy Rosjan. Pruska relacja chwali się, że po pięciu godzinach walki ich przepędzono. Zginął jednak pruski dowódca, kapitan von Wussow. [9](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=201)
 
 „Wkrótce potem usłyszano”, pisze relacja, że nieprzyjaciel splądrował pomorską wieś Kudde i zarazem polską wieś Elsenow. [9](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=201) Ta druga to najpewniej [Olszanowo](https://adamzorib.github.io/olszanowo/). Autor nie pisze, czy chodzi o Gwdę Wielką, czy Małą.
 
 ![Kozacy we wsi Kudde](assets/kozacy1760.webp)
 
-Relacja z kwietnia 1760 roku. W szóstym wierszu nazwa wsi. [9](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=201)
+Relacja z kwietnia 1759 roku, druk z 1760 roku. W szóstym wierszu nazwa wsi. [9](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=201)
 
 ## 1772–1871 · Król obniża jezioro
 
@@ -330,7 +330,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1739–1745** — Urząd liczy zwierzęta zabite przez wilki i niedźwiedzie. [8](https://www.digitale-sammlungen.de/de/view/bsb10308803?page=111)
 
-**6 IV 1760** — Kozacy we wsi. [9](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=201)
+**6 IV 1759** — Kozacy we wsi. [9](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=201)
 
 **1778** — Rusza obniżanie jeziora Wielimie. [4](https://www.digitale-sammlungen.de/de/view/bsb10014449?page=209)
 
@@ -443,7 +443,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Simon i Georg Hintze** — chłopi, trzymali ziemię plebańską w 1570 roku
 
-**von Wussow** — pruski kapitan, zginął w 1760 roku
+**von Wussow** — pruski kapitan, zginął w 1759 roku
 
 **Carl Gottlieb Rehsener** — syn sołtysa, pastor i pamiętnikarz, 1790–1862
 
@@ -609,8 +609,8 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 8. [Jubelschrift (Pomorskie Towarzystwo Ekonomiczne), 1856](https://www.digitale-sammlungen.de/de/view/bsb10308803?page=111) · DE  
    s. 93–99: spis zwierząt domowych zabitych na Pomorzu przez wilki i niedźwiedzie w latach 1739–1745; s. 99 Groß Küdde i Klein Küdde — Odczyt ze skanu · XII 2026
 
-9. [Beyträge zur neuern Staats- und Krieges-Geschichte, Stück 8, 1760](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=201) · DE  
-   s. 190–192: kozacy w „Dorf Kudde” 6 IV 1760, bitwa pod Neustettin, splądrowanie wsi — Odczyt ze skanu · XII 2026
+9. [Beyträge zur neuern Staats- und Krieges-Geschichte, t. 8, Gdańsk 1760](https://www.digitale-sammlungen.de/de/view/bsb10404890?page=201) · DE  
+   s. 190–192: kozacy w „Dorf Kudde” 6 IV 1759 (roku strona nie podaje), bitwa pod Neustettin, splądrowanie wsi — Odczyt ze skanu · XII 2026
 
 10. [A. Treichel, Räthselhaftes Petschaft, Zeitschrift des Hist. Vereins f. d. Reg.-Bez. Marienwerder, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=93) · DE  
    s. 87–90: pieczęć znaleziona przy głębokiej orce pod Küdde, badania i próba odczytania z „celtyckiego” — Odczyt ze skanu · XII 2026
