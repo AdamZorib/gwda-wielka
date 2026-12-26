@@ -148,6 +148,10 @@ Ogłoszenie zakładu dla ubogich w Szczecinku. W trzecim wierszu: „in Gr. K�
 
 We wsi mieszkały też rodziny romskie. Znamy kilka osób, niestety głównie z dzienników policji: sześćdziesięciotrzyletniego muzykanta Caspera Großhansa z rodziną oraz Josepha Franza, który był handlarzem, muzykantem i akrobatą. [25](https://www.digitale-sammlungen.de/de/view/bsb10767135?page=368) W 1878 roku urzędnik pocztowy zanotował, że „kilka rodzin cygańskich osiedliło się w miejscowości”. [34](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=174)
 
+### Między dwiema karczmami
+
+14 lutego 1855 roku Stern, właściciel młyna, nosił w wewnętrznej kieszeni zapieczętowany list. W środku było sześć państwowych papierów wartościowych, każdy na sto talarów. Stern był w karczmie Otta i w karczmie Kluga. W jednej z nich albo na drodze między nimi list mu ukradziono. Dwa dni później prokurator ze Szczecinka spisał numery papierów i ostrzegł, żeby ich nie kupować. Berlińska gazeta wydrukowała to dopiero 20 marca. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DN5UHYHAQCN3HSQERVJEIPKHMD5FMTZM?issuepage=8) Czy złodzieja znaleziono, nie wiemy.
+
 ### Rozjemca Zell
 
 Na kłótnie we wsi był rozjemca Zell. W 1855 roku trafiło do niego 148 spraw i w 80 z nich ludzie się pogodzili. W czerwcu 1856 roku sąd w Koszalinie pochwalił go za to w urzędowej gazecie. [93](https://www.digitale-sammlungen.de/de/view/bsb10795765?page=776)
@@ -224,6 +228,22 @@ Po polsku: ekspedientka. Ogłoszenie L. Manassego z Gwdy Wielkiej. [107](https:
 
 Gazeta pisze „Gr. Küdde” i nie podaje powiatu. Innej wsi o tej nazwie nie znamy.
 
+Co znaczyła litera „L”, wyjaśnia rejestr firm. 5 stycznia 1893 roku wpisano do niego firmę „L. Manasse”. Należała do Liny, z domu Herzog, żony kupca Siegfrieda Manassego. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KW3LC6TFK3HRB3RSXENESQDLYNQK3ZRF?issuepage=16) Dwa lata wcześniej sąd ogłosił jego upadłość. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K3BDSMO5QCNZAPMUQGCMEQFYIM3GRZM4?issuepage=15) Najpewniej dlatego nowa firma była na nią. Rejestr prowadził sąd w Szczecinku, więc na pewno chodzi o tę Gwdę.
+
+Firmę wykreślono w listopadzie 1910 roku. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RCEEZ2GWSNDBA62UODINXNILZLULSWC5?issuepage=24) Niecały rok później do rejestru trafił kupiec Paul Woltersdorff. Miał firmę w Gwdzie Wielkiej i filię w [Gwdzie Małej](https://adamzorib.github.io/gwda-mala/). [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2QCUN6DFIXWRZ42FXSSF7CKDWKNBP5TW?issuepage=19)
+
+### Którędy chodzi grad
+
+28 maja 1896 roku nad Gwdą Wielką i [Gwdą Małą](https://adamzorib.github.io/gwda-mala/) przeszła burza z gradem. Żyto leżało potem na ziemi „jak zwałowane i stratowane”. Większość gospodarzy nie miała ubezpieczenia. Na części pól nikt nie pamiętał gradu. Wierzono, że trzyma się on stałych dróg, a inne miejsca omija. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKXZKTDIIO6IZR7BEZQXQKPUF2A5ROXG?issuepage=4)
+
+Inni się ubezpieczyli, ale źle trafili. Agent namówił ich na niepewne towarzystwo. Dopłacali do niego przez kilka lat, a kiedy zgłosili szkodę, dowiedzieli się, że zbankrutowało. O pomoc poprosili w gazecie między innymi pastor Rühle, sołtys Knuth i właściciel młyna. W druku młynarz nazywa się Braun. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKXZKTDIIO6IZR7BEZQXQKPUF2A5ROXG?issuepage=4) Może to pomyłka, bo trzy lata później młyn miał tu T. Kaun. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_220_259465/page/n10)
+
+![„Bitte”](assets/u_grad1896.webp)
+
+Po polsku: prośba. Początek ogłoszenia, w którym mieszkańcy obu Gwd proszą o pomoc po gradobiciu. 15 czerwca 1896 roku. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKXZKTDIIO6IZR7BEZQXQKPUF2A5ROXG?issuepage=4)
+
+W styczniu 1897 roku we wsi założono kasę oszczędnościowo-pożyczkową. W zarządzie byli Reinhold Knuth, pastor Rühle i Gottlieb Fürstenberg. Pożyczała członkom, a oszczędności przyjmowała od każdego. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6E6JY66VSUAI3FSISVWHFMQAGT352TW?issuepage=27) Czy powstała z powodu gradu, nie wiemy.
+
 ### Dom na wspólnym podwórku
 
 We wrześniu 1889 roku ktoś kupił na przymusowej licytacji małą zagrodę numer 94 w Gwdzie Wielkiej. Już w listopadzie sprzedał ją dalej za 3600 marek. Wtedy okazało się, że dom stoi w dużej części na podwórku, które należało po połowie do numeru 94 i do sąsiedniego numeru 95. Mapa mówiła jedno, a księgi podatkowe drugie. [94](https://www.digitale-sammlungen.de/de/view/bsb11866198?page=559)
@@ -250,6 +270,14 @@ W drugi dzień Zielonych Świąt 1900 roku rozszalała krowa wbiegła w tłum
 
 Ogień wracał. We wrześniu 1890 roku mały pastuch piekł w polu ziemniaki. Wiatr rzucił płomień na sukienkę bawiącej się obok pięciolatki. Dziewczynka zmarła tego samego dnia. [71](https://archive.org/details/jbc.bj.uj.edu.pl.0422_NDIGCZAS042923_110225954) W maju 1910 roku chłopiec bawił się zapałkami i uszkodził albo zniszczył sześć zagród. [60](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_117_165230)
 
+### Prąd na spółkę
+
+W styczniu 1912 roku w Gwdzie Wielkiej założono spółdzielnię do prądu i maszyn. Miała rozprowadzać elektryczność i utrzymywać wspólne maszyny rolnicze. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YVP5OQXGXOHOYMC7FZIC6NEINEYCWEJ2?issuepage=23) W kwietniu 1913 roku powstała druga, „Groß Küdde Land”. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UANW53B7CSUNNPWXS5M7D5FHJPZHLWVI?issuepage=23) Tak nazywały się najpewniej gospodarstwa poza wsią. W zarządzie byli gospodarz stamtąd, Hermann Engfer, i dwaj właściciele majątków: Max Wohlfromm z Eichfelde i Otto Wolfgramm z Lindenhöhe.
+
+W październiku 1914 roku w pobliskim majątku Lindenhöhe prąd już był. Wolfgramm chciał tam sprzedać słomę i szukał kupca z własną prasą. „Silnik elektryczny do dyspozycji”, dopisał w ogłoszeniu. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JX77RW7SH7G2H6YTJEHU7M6F4N6KWTUM?issuepage=10) Kiedy zaświeciły pierwsze lampy we wsi, nie wiemy.
+
+Pierwszą spółdzielnię rozwiązano w sierpniu 1921 roku. Zamykali ją dzierżawca połowów Ernst Stropahl i rzeźnik Johannes Senk. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FVL2SDOHTJXMOKTHMJWG3UQQOCT7SK2X?issuepage=31)
+
 ### Czy to była dżuma?
 
 W maju 1913 roku gazety podały, że lekarz ze Szczecinka rozpoznał dżumę u żony robotnika Kaczmarka, która przyjechała z Królestwa Polskiego. Wprowadzono środki ostrożności. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_108_168354) Potwierdzenia nie znaleźliśmy. W lipcu tego samego roku groziła zawaleniem wieża kościoła. Dzwony musiały milczeć. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_175_168421)
@@ -269,6 +297,10 @@ Karl Klagge był ranny na trzech listach: w sierpniu 1915, w sierpniu 1916 i 
 W 1925 roku Gwda Wielka miała 1259 mieszkańców. [74](https://web.archive.org/web/20190827172641/http://gemeinde.gross-kuedde.kreis-neustettin.de/) Pięć lat wcześniej kierownik szkoły Kruggel założył towarzystwo gimnastyczne. Ćwiczono w sali przy gospodzie Paula Fürstenberga. Należało do niego około stu pięćdziesięciu osób. Trzy razy zdobyli sztandar przechodni. Około 1935 roku działał też klub mandolinistów. [73](https://neustettin.aicoo.de/kuedde/)
 
 Wieś żyła z jeziora. Bracia Dorow mieli fabrykę sieci, a Ernst Stropahl dzierżawił połowy. Ryby trafiły nawet do herbu. [73](https://neustettin.aicoo.de/kuedde/) O tych latach wiemy głównie od dawnych mieszkańców, którzy prowadzą własną stronę.
+
+### Medal dla krawca
+
+W maju 1930 roku pruski rząd dał krawcowi Johannesowi Klappsteinowi medal za ratowanie z niebezpieczeństwa. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q2BS77QSBZT5PNRFOE5ES4OWEULLDBIK?issuepage=2) Kogo uratował i co się stało, w urzędowej gazecie nie napisano.
 
 ### Beton między jeziorami
 
@@ -382,6 +414,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **8 XII 1852** — Johann Mindach ucieka z Gwdy Wielkiej. [91](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1394)
 
+**14 II 1855** — Młynarz Stern traci list z papierami na 600 talarów. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DN5UHYHAQCN3HSQERVJEIPKHMD5FMTZM?issuepage=8)
+
 **23 VI 1856** — Sąd chwali rozjemcę Zella. [93](https://www.digitale-sammlungen.de/de/view/bsb10795765?page=776)
 
 **14 X 1860** — Pożar co najmniej 60 zagród i kościoła. [28](https://www.digitale-sammlungen.de/de/view/bsb10487697?page=251)
@@ -404,7 +438,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1892** — Powstaje osobna parafia. [55](https://archive.org/details/jbc.bj.uj.edu.pl.0250_NDIGCZAS042923_110229518)
 
+**5 I 1893** — Do rejestru trafia firma „L. Manasse”. Należy do Liny, żony kupca. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KW3LC6TFK3HRB3RSXENESQDLYNQK3ZRF?issuepage=16)
+
 **X 1893** — L. Manasse szuka ekspedientki do sklepu. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_232_246304/page/n6)
+
+**28 V 1896** — Grad niszczy żyto w obu Gwdach. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKXZKTDIIO6IZR7BEZQXQKPUF2A5ROXG?issuepage=4)
+
+**I 1897** — Powstaje wiejska kasa oszczędnościowo-pożyczkowa. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6E6JY66VSUAI3FSISVWHFMQAGT352TW?issuepage=27)
 
 **30 X 1897** — Sąd Rzeszy rozstrzyga spór o dom numer 94. [94](https://www.digitale-sammlungen.de/de/view/bsb11866198?page=559)
 
@@ -418,9 +458,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 V 1910** — Pożar sześciu zagród. [60](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_117_165230)
 
+**16 I 1912** — Statut spółdzielni do prądu i maszyn. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YVP5OQXGXOHOYMC7FZIC6NEINEYCWEJ2?issuepage=23)
+
 **V 1913** — Podejrzenie dżumy. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_108_168354)
 
 **1914–1919** — Listy strat z wojny. Przy 53 nazwiskach słowo „nie żyje”. [100](https://doi.org/10.5281/zenodo.18330751)
+
+**VIII 1921** — Koniec pierwszej spółdzielni do prądu. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FVL2SDOHTJXMOKTHMJWG3UQQOCT7SK2X?issuepage=31)
+
+**V 1930** — Krawiec Klappstein dostaje medal za ratowanie z niebezpieczeństwa. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q2BS77QSBZT5PNRFOE5ES4OWEULLDBIK?issuepage=2)
 
 **25 II 1945** — Ucieczka mieszkańców. [73](https://neustettin.aicoo.de/kuedde/)
 
@@ -956,6 +1002,42 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 112. [Głos Słupski, nr 166 z 15 VI 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72783) · PL  
    Rajd ZMS: grupy idą do Szczecinka od strony Gwdy Wielkiej — Tekst rozpoznany maszynowo · XII 2026
+
+113. [Berlinische Nachrichten, 20 III 1855](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DN5UHYHAQCN3HSQERVJEIPKHMD5FMTZM?issuepage=8) · DE  
+   S. 8: ogłoszenie o kradzieży listu młynarza Sterna — Odczyt ze skanu · XII 2026
+
+114. [Berliner Börsen-Zeitung, 14 III 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K3BDSMO5QCNZAPMUQGCMEQFYIM3GRZM4?issuepage=15) · DE  
+   S. 15: upadłość kupca Siegfrieda Manassego — Tekst rozpoznany maszynowo · XII 2026
+
+115. [Deutscher Reichsanzeiger, 10 I 1893](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KW3LC6TFK3HRB3RSXENESQDLYNQK3ZRF?issuepage=16) · DE  
+   S. 16: wpis firmy „L. Manasse” do rejestru w Szczecinku — Odczyt ze skanu · XII 2026
+
+116. [Deutsche Tageszeitung, 15 VI 1896](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKXZKTDIIO6IZR7BEZQXQKPUF2A5ROXG?issuepage=4) · DE  
+   S. 4: prośba o pomoc po gradobiciu w obu Gwdach — Odczyt ze skanu · XII 2026
+
+117. [Deutscher Reichsanzeiger, 29 V 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6E6JY66VSUAI3FSISVWHFMQAGT352TW?issuepage=27) · DE  
+   S. 27: wpis wiejskiej kasy oszczędnościowo-pożyczkowej do rejestru — Tekst rozpoznany maszynowo · XII 2026
+
+118. [Deutscher Reichsanzeiger, 29 XI 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RCEEZ2GWSNDBA62UODINXNILZLULSWC5?issuepage=24) · DE  
+   S. 24: wykreślenie firmy „L. Manasse” — Tekst rozpoznany maszynowo · XII 2026
+
+119. [Deutscher Reichsanzeiger, 16 IX 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2QCUN6DFIXWRZ42FXSSF7CKDWKNBP5TW?issuepage=19) · DE  
+   S. 19: wpis firmy Paul Woltersdorff z filią w Gwdzie Małej — Tekst rozpoznany maszynowo · XII 2026
+
+120. [Deutscher Reichsanzeiger, 7 IX 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YVP5OQXGXOHOYMC7FZIC6NEINEYCWEJ2?issuepage=23) · DE  
+   S. 23: wpis spółdzielni do prądu i maszyn — Odczyt ze skanu · XII 2026
+
+121. [Deutscher Reichsanzeiger, 27 V 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UANW53B7CSUNNPWXS5M7D5FHJPZHLWVI?issuepage=23) · DE  
+   S. 23: wpis drugiej spółdzielni, Groß Küdde Land — Odczyt ze skanu · XII 2026
+
+122. [Deutsche Tageszeitung, 16 X 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JX77RW7SH7G2H6YTJEHU7M6F4N6KWTUM?issuepage=10) · DE  
+   S. 10: Wolfgramm z majątku Lindenhöhe sprzedaje słomę — Odczyt ze skanu · XII 2026
+
+123. [Deutscher Reichsanzeiger, 26 IX 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FVL2SDOHTJXMOKTHMJWG3UQQOCT7SK2X?issuepage=31) · DE  
+   S. 31: rozwiązanie pierwszej spółdzielni — Odczyt ze skanu · XII 2026
+
+124. [Deutscher Reichsanzeiger, 17 VI 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q2BS77QSBZT5PNRFOE5ES4OWEULLDBIK?issuepage=2) · DE  
+   S. 2: lista nagrodzonych za ratowanie ludzi — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
