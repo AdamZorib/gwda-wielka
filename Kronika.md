@@ -266,6 +266,10 @@ Zapis pieśni z prządek. Pod tytułem jest przezwisko i nazwisko śpiewaczki.
 
 W drugi dzień Zielonych Świąt 1900 roku rozszalała krowa wbiegła w tłum wychodzący z kościoła. Ciężko zraniła starszą kobietę. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0135_NDIGCZAS042923_110231673) Rok później, w czerwcu, na polu pod wsią wylądował wojskowy balon z Berlina. Leciał osiem godzin. W koszu było czterech ludzi. [58](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_137_163709) [59](https://archive.org/details/jbc.bj.uj.edu.pl.0136_NDIGCZAS042923_110127180)
 
+### Szwaczka bez renty
+
+W lutym 1904 roku pastor Rühle poprosił czytelników berlińskiej gazety o pomoc dla kobiety ze swojej parafii. Była szwaczką, miała siedemdziesiąt lat i nikogo bliskiego. Chorowała i nie mogła już pracować. Kiedyś żyło jej się lepiej. Oszczędności się skończyły, renty nie dostawała żadnej i utrzymywała się z jałmużny. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PXG3JX2YZHOSHHCLWIR6VXHVEW6JPYWA?issuepage=4) Nazwiska pastor nie podał. Ile pieniędzy przysłano, nie wiemy.
+
 ### Dzieci i ogień
 
 Ogień wracał. We wrześniu 1890 roku mały pastuch piekł w polu ziemniaki. Wiatr rzucił płomień na sukienkę bawiącej się obok pięciolatki. Dziewczynka zmarła tego samego dnia. [71](https://archive.org/details/jbc.bj.uj.edu.pl.0422_NDIGCZAS042923_110225954) W maju 1910 roku chłopiec bawił się zapałkami i uszkodził albo zniszczył sześć zagród. [60](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_117_165230)
@@ -455,6 +459,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **4 VI 1900** — Krowa w tłumie pod kościołem. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0135_NDIGCZAS042923_110231673)
 
 **VI 1901** — Ląduje balon z Berlina. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0136_NDIGCZAS042923_110127180)
+
+**II 1904** — Pastor Rühle prosi o pomoc dla chorej szwaczki. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PXG3JX2YZHOSHHCLWIR6VXHVEW6JPYWA?issuepage=4)
 
 **14 V 1910** — Pożar sześciu zagród. [60](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_117_165230)
 
@@ -1038,6 +1044,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 124. [Deutscher Reichsanzeiger, 17 VI 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q2BS77QSBZT5PNRFOE5ES4OWEULLDBIK?issuepage=2) · DE  
    S. 2: lista nagrodzonych za ratowanie ludzi — Odczyt ze skanu · XII 2026
+
+125. [Der Reichsbote, 12 II 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PXG3JX2YZHOSHHCLWIR6VXHVEW6JPYWA?issuepage=4) · DE  
+   S. 4: prośba pastora Rühlego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
