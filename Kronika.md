@@ -172,6 +172,14 @@ Dół z polnych kamieni, góra z cegły. Fot. WieKo, 10 marca 2022, Wikimedia 
 
 Pod koniec października 1869 roku w nocy znowu się paliło. Na wybudowaniu gospodarz Kantz stracił wszystkie budynki i wszystkie zwierzęta. [96](https://archive.org/details/jbc.bj.uj.edu.pl.0344_NDIGCZAS042923_106545007)
 
+### Trzej chętni na kolej
+
+Zimą z 1869 na 1870 rok zbierano podpisy pod udziałami w kolei z Węgorzyna do Chojnic. Z Gwdy Wielkiej zapisali się trzej ludzie. Gospodarz C. Zell z wybudowania na 200 talarów, gospodarz M. Wenzel na 400, a C. Sabinski, porucznik w stanie spoczynku, na 600. [101](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=55) W [Gwdzie Małej](https://adamzorib.github.io/gwda-mala/#akcje1870) znalazł się jeden chętny.
+
+Zell nazywał się też wiejski rozjemca z 1856 roku. Czy to ten sam człowiek, nie wiemy. C. Sabinski to najpewniej Carl, dawny porucznik 21. pułku piechoty. Z wojska odszedł w 1829 roku i mieszkał w swoim majątku w Gwdzie Wielkiej. Zmarł 18 lipca 1872 roku. [102](https://www.digitale-sammlungen.de/de/view/bsb11532876?page=522) W 1883 roku posiadłość rodzeństwa Sabinskich nazwano Eichfelde. [39](https://www.digitale-sammlungen.de/de/view/bsb11481049?page=98)
+
+Nie wiemy też, czy zapłacili, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [101](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=55) Najbliższy dworzec otwarto w październiku 1878 roku, ale przy innej linii, ze Szczecinka w stronę Słupska. [103](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) Nazywał się Küdde i stał w [Gwdzie Małej](https://adamzorib.github.io/gwda-mala/#dworzec). [62](https://commons.wikimedia.org/wiki/File:(Composite_of)_Sheet_159._Neustettin._Karte_des_Deutschen_Reiches._(IA_dr_composite-of-sheet-159-neustettin-karte-des-deutschen-reiches-5820159c).jpg)
+
 ## 1871–1918 · Pieczęć, pieśń i noga od stołka
 
 ### Pieczęć, której nikt nie umiał przeczytać
@@ -353,6 +361,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **20 VIII–30 IX 1866** — Cholera, 16 zmarłych. [31](https://www.digitale-sammlungen.de/de/view/bsb11873940?page=83)
 
 **1 I 1867** — Poczta we wsi. [30](https://www.digitale-sammlungen.de/de/view/bsb10001672?page=446)
+
+**IV 1870** — Lista zapisów na udziały w kolei. Są na niej trzy osoby ze wsi. [101](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=55)
 
 **ok. 1876** — Pług wydobywa zagadkową pieczęć. [10](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=93)
 
@@ -874,6 +884,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 100. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 258 wpisów z miejscem Groß Küdde, Kreis Neustettin, 192 różne nazwiska z imieniem, 53 ze słowem „tot”. Także z przekręconą nazwą, na przykład Groß Kidde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+101. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=55) · DE  
+   S. 45, poz. 238: C. Zell, Bauerhofbesitzer, Gr. Küdde Abbau, 200 talarów. S. 48, poz. 333: M. Wenzel, Bauerhofbesitzer, Gr. Küdde, 400. S. 49, poz. 361: C. Sabinski, Lieutenant a. D., Gr. Küdde, 600. Podpisy zbierano po odezwie z listopada 1869 roku, listę poświadczono w Berlinie 14 kwietnia 1870 roku (s. 64) i w tym samym miesiącu oddano ministrowi (s. 26). Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+
+102. [Lista oficerów 21. pułku piechoty](https://www.digitale-sammlungen.de/de/view/bsb11532876?page=522) · DE  
+   Obraz 522, nr 116: Carl Sabinski odszedł 12 II 1829 jako porucznik, mieszkał w swoim majątku Gr. Küdde, zmarł 18 VII 1872. — Tekst rozpoznany maszynowo · XII 2026
+
+103. [Dziennik urzędowy kolei w Alzacji i Lotaryngii, Strasburg, X 1878](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) · DE  
+   S. 330 (obraz 372): 1 X 1878 otwarto linię Neustettin–Rügenwalde–Stolpmünde, druga stacja to Küdde. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
