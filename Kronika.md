@@ -144,13 +144,13 @@ Potem mieszkał u opiekunów w Gwdzie Wielkiej. 8 grudnia 1852 roku odszedł 
 
 Ogłoszenie zakładu dla ubogich w Szczecinku. W trzecim wierszu: „in Gr. Küdde”. [91](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1394)
 
-### Między dwiema karczmami
-
-14 lutego 1855 roku Stern, właściciel młyna, nosił w wewnętrznej kieszeni zapieczętowany list. W środku było sześć państwowych papierów wartościowych, każdy na sto talarów. Stern był w karczmie Otta i w karczmie Kluga. W jednej z nich albo na drodze między nimi list mu ukradziono. Dwa dni później prokurator ze Szczecinka spisał numery papierów i ostrzegł, żeby ich nie kupować. Berlińska gazeta wydrukowała to dopiero 20 marca. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DN5UHYHAQCN3HSQERVJEIPKHMD5FMTZM?issuepage=8) Czy złodzieja znaleziono, nie wiemy.
-
 ### Romowie
 
 We wsi mieszkały też rodziny romskie. Znamy kilka osób, niestety głównie z dzienników policji: sześćdziesięciotrzyletniego muzykanta Caspera Großhansa z rodziną oraz Josepha Franza, który był handlarzem, muzykantem i akrobatą. [25](https://www.digitale-sammlungen.de/de/view/bsb10767135?page=368) W 1878 roku urzędnik pocztowy zanotował, że „kilka rodzin cygańskich osiedliło się w miejscowości”. [34](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=174)
+
+### Między dwiema karczmami
+
+14 lutego 1855 roku Stern, właściciel młyna, nosił w wewnętrznej kieszeni zapieczętowany list. W środku było sześć państwowych papierów wartościowych, każdy na sto talarów. Stern był w karczmie Otta i w karczmie Kluga. W jednej z nich albo na drodze między nimi list mu ukradziono. Dwa dni później prokurator ze Szczecinka spisał numery papierów i ostrzegł, żeby ich nie kupować. Berlińska gazeta wydrukowała to dopiero 20 marca. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DN5UHYHAQCN3HSQERVJEIPKHMD5FMTZM?issuepage=8) Czy złodzieja znaleziono, nie wiemy.
 
 ### Rozjemca Zell
 
