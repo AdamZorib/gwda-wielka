@@ -10,7 +10,7 @@ Z jeziora Wielimie wypływa rzeka Gwda. Na jej zachodnim brzegu leży Gwda Wiel
 
 Ludzie mieszkali tu dużo wcześniej, niż ktokolwiek to zapisał. W 1846 roku opisano dawny gród zwany Schloßberg, na granicy pól Szczecinka, Żółtnicy i Gwdy. [6](https://www.digitale-sammlungen.de/de/view/bsb10014262?page=400) W 1881 roku major Kasiski zanotował dwa kurhany na wybudowaniu pod wsią. [7](https://www.digitale-sammlungen.de/de/view/bsb11551843?page=83)
 
-### Koniec jednego świata
+### Granica na rzece
 
 W średniowieczu kończyło się tu Pomorze, a zaczynał kraj krzyżacki. Historyk Quandt odtworzył granicę z dokumentu z 1350 roku. Według niego dochodziła do Gwdy między jeziorem a obiema wsiami. [5](https://www.digitale-sammlungen.de/de/view/bsb10001125?page=24) Sam dokument wsi nie wymienia. Nie wiemy więc, czy już wtedy istniały.
 
@@ -22,9 +22,9 @@ Tak czy inaczej, przez następnych czterysta lat Gwda Wielka była wsią przygra
 
 W lipcu 1972 roku gazeta opisała szlak kajakowy koło Szczecinka i dodała do niego starą historię. Kiedy Pomorze przeszło w XVI wieku na wiarę ewangelicką, pierwszym pastorem w Szczecinku miał być Joachim Born. Według gazety był chciwy, kłótliwy i zazdrosny. Miał się pobić z nauczycielem na cmentarzu i trafić przed sąd starosty. Podobno często mówił kazania w Gwdzie. Raz miał tak obrazić chłopów z ambony, że obili go sztachetami z płotu. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71952)
 
-Gazeta zapisała to około czterystu lat później. Skąd autor to wiedział, nie podał, a starszego dokumentu o tej bójce nie znamy. Pewne jest tylko tyle, że w 1570 roku pastor ze Szczecinka przyjeżdżał do tutejszego kościoła, na zmianę z nauczycielem. [1](https://www.digitale-sammlungen.de/de/view/bsb11382993?page=31)
+Gazeta zapisała to około czterystu lat później. Skąd autor to wiedział, nie podał, a starszego dokumentu o tej bójce nie znamy. Pewne jest tylko tyle, że w 1570 roku pastor ze Szczecinka naprawdę tu przyjeżdżał. [1](https://www.digitale-sammlungen.de/de/view/bsb11382993?page=31)
 
-### Czerwiec 1570 roku
+### Kręgle w czasie kazania
 
 11 czerwca 1570 roku do kościoła przyjechała komisja. Kaznodzieja z książęcego dworu wyjaśnił ludziom, po co. Sprawdzono dzwony, kielich i ziemię kościelną. Wpisano też skargę: chłopi i parobcy „w czasie kazania bębnią, grają w kręgle i robią wszelki nieporządek”. [1](https://www.digitale-sammlungen.de/de/view/bsb11382993?page=31)
 
@@ -34,7 +34,7 @@ Na przyszłość sołtysi mieli zamykać takich w dybach na dzień i noc. Gdyb
 
 Punkt dziewiąty protokołu z wizytacji kościoła, w druku z 1879 roku. Winny ma spędzić dobę w dybach. [1](https://www.digitale-sammlungen.de/de/view/bsb11382993?page=31)
 
-Protokół pokazuje też życie codzienne. Wieś miała dwóch sołtysów, 38 gospodarzy i 18 zagrodników. Do kościoła przyjeżdżali ze Szczecinka na zmianę pastor i nauczyciel, co dwa tygodnie. Dary ze wsi należały się pastorowi. Dostawał kiełbasę na Boże Narodzenie i chleb na Nowy Rok. Na Wielkanoc każdy gospodarz dawał mu dwadzieścia jaj, a zagrodnik dziesięć. Za przywiezienie pastorowi drewna chłopi dostawali beczkę piwa. [1](https://www.digitale-sammlungen.de/de/view/bsb11382993?page=31)
+Protokół pokazuje też życie codzienne. Wieś miała dwóch sołtysów, 38 gospodarzy i 18 zagrodników. Do kościoła przyjeżdżali ze Szczecinka na zmianę pastor i nauczyciel, co dwa tygodnie. Ziemię plebańską trzymali od dawna dwaj chłopi, Simon i Georg Hintze. Dary ze wsi należały się pastorowi. Dostawał kiełbasę na Boże Narodzenie i chleb na Nowy Rok. Na Wielkanoc każdy gospodarz dawał mu dwadzieścia jaj, a zagrodnik dziesięć. Za przywiezienie pastorowi drewna chłopi dostawali beczkę piwa. [1](https://www.digitale-sammlungen.de/de/view/bsb11382993?page=31)
 
 W latach 1594–1596 pastorem w Küdde był Jacob Matthaei. To pierwszy tutejszy duchowny, którego znamy z nazwiska. [3](https://www.digitale-sammlungen.de/de/view/bsb12075515?page=499)
 
@@ -70,7 +70,9 @@ Relacja z kwietnia 1759 roku, druk z 1760 roku. W szóstym wierszu nazwa ws
 
 Fryderyk Wielki chciał mieć więcej łąk. Kazał pogłębić koryto Gwdy i spuścić część wody z jeziora Wielimie. Prace miały ruszyć w 1778 roku. Młyn wodny we wsi stał na drodze, więc go rozebrano. Nowy zbudowano na dopływie, przy strumieniu z jeziora Dołgie. [16](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=278) [4](https://www.digitale-sammlungen.de/de/view/bsb10014449?page=209)
 
-Do 1782 roku woda opadła o sześć stóp, prawie dwa metry. Na suchym brzegu wysiano już zboże. [16](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=278) [4](https://www.digitale-sammlungen.de/de/view/bsb10014449?page=209) W 1851 roku ktoś wpadł na jeszcze śmielszy pomysł. Założono spółkę, która chciała wydobywać sól spod jeziora. [26](https://www.digitale-sammlungen.de/de/view/bsb10705297?page=188) O soli nikt więcej nie napisał. Został za to rybacki przesąd: jezioro co roku żąda ofiary, a w sieci złapała się raz wodna panna. Rybacy ją wypuścili. [36](https://www.digitale-sammlungen.de/de/view/bsb11670655?page=188) Ile ziemi zyskano, autorzy podają różnie. Prosty jak kreska przekop widać na każdej późniejszej mapie.
+Do 1782 roku woda opadła o sześć stóp, prawie dwa metry. Na suchym brzegu wysiano już zboże. [16](https://www.digitale-sammlungen.de/de/view/bsb10000743?page=278) [4](https://www.digitale-sammlungen.de/de/view/bsb10014449?page=209) Ile ziemi zyskano, autorzy podają różnie. Prosty jak kreska przekop widać na każdej późniejszej mapie.
+
+W 1851 roku założono spółkę, która chciała wydobywać sól spod jeziora. [26](https://www.digitale-sammlungen.de/de/view/bsb10705297?page=188) O soli nikt więcej nie napisał. Został za to rybacki przesąd: jezioro co roku żąda ofiary, a w sieci złapała się raz wodna panna. Rybacy ją wypuścili. [36](https://www.digitale-sammlungen.de/de/view/bsb11670655?page=188)
 
 ![Dwie wsie nad jedną rzeką](assets/mapa1888.webp)
 
@@ -90,7 +92,7 @@ Pod numerem 9 Groß Küdde, pod numerem 10 Klein Küdde. Autor wylicza sołtysó
 
 Ojciec zaprzągł konie i pojechali razem. W Elblągu zostawili wóz i popłynęli Zalewem Wiślanym w czasie sztormu. Rano pogoda się uspokoiła. Wieczorem nad wodą stanęła tęcza, a w niej wieże Królewca. Pieniądze szybko się skończyły i student głodował. Zaczął więc rysować portrety i dawać lekcje. Wkrótce sam posyłał pieniądze ojcu do Gwdy. [75](https://archive.org/details/1950052204) Rehsener został pastorem w Kłajpedzie. Spisał wspomnienia i narysował swoją wieś widzianą z ogrodu rodziców. Wydano je w 1977 roku. [19](https://www.digitale-sammlungen.de/de/view/bsb00054686?page=732) Książki jeszcze nie czytaliśmy.
 
-Do tej samej szkoły w Szczecinku chodzili dwaj synowie nauczyciela z Gwdy, Daniel i Karl Lorentz. Karl dwa razy przerywał naukę, bo nie miał pieniędzy. Zarabiał jako nauczyciel domowy i wracał. Maturę zdał w 1830 roku. [88](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n10) [89](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n13)
+Do szkoły w Szczecinku, tak jak Rehsener, chodzili dwaj synowie nauczyciela z Gwdy, Daniel i Karl Lorentz. Karl dwa razy przerywał naukę, bo nie miał pieniędzy. Zarabiał jako nauczyciel domowy i wracał. Maturę zdał w 1830 roku. [88](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n10) [89](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n13)
 
 ### Król przejazdem
 
@@ -134,7 +136,7 @@ Rejencja w Koszalinie chwali rybaka Engfera i robotnika Kubego. [23](https://w
 
 ### Żyto olbrzymie
 
-W 1846 roku dzierżawca Zimmermann ogłosił, że ma na sprzedaż „zamorskie żyto olbrzymie”. Z dziesięciu korców wysianych miało mu zostać na sprzedaż aż 150. Pod ogłoszeniem podpisał się właściciel ziemi. Zapewnił, że to wszystko prawda, i że potwierdza to „z przyjemnością”. [24](https://www.digitale-sammlungen.de/de/view/bsb10795756?page=494)
+W 1846 roku dzierżawca Zimmermann ogłosił, że ma na sprzedaż „zamorskie żyto olbrzymie”. Z dziesięciu korców wysianych miało mu zostać na sprzedaż aż 150. Pod ogłoszeniem podpisał się właściciel ziemi, porucznik Sabinski. Zapewnił, że to wszystko prawda, i że potwierdza to „z przyjemnością”. [24](https://www.digitale-sammlungen.de/de/view/bsb10795756?page=494)
 
 ![Żyto olbrzymie zza morza](assets/zyto1846.webp)
 
@@ -164,11 +166,15 @@ We wsi mieszkały też rodziny romskie. Znamy kilka osób, niestety głównie z�
 
 Na kłótnie we wsi był rozjemca Zell. W 1855 roku trafiło do niego 148 spraw i w 80 z nich ludzie się pogodzili. W czerwcu 1856 roku sąd w Koszalinie pochwalił go za to w urzędowej gazecie. [93](https://www.digitale-sammlungen.de/de/view/bsb10795765?page=776)
 
-W marcu tego samego roku na drodze we wsi znaleziono wieczorem martwego siedmioletniego syna krawca Klaggego. Przypuszczano, że zabiło go drewno budowlane, które spadło z przejeżdżającego wozu. [95](https://archive.org/details/jbc.bj.uj.edu.pl.0184_NDIGCZAS042923_102911888)
+### Śmierć na drodze
 
-### 14 października 1860 roku
+W marcu 1856 roku na drodze we wsi znaleziono wieczorem martwego siedmioletniego syna krawca Klaggego. Przypuszczano, że zabiło go drewno budowlane, które spadło z przejeżdżającego wozu. [95](https://archive.org/details/jbc.bj.uj.edu.pl.0184_NDIGCZAS042923_102911888)
 
-Wieczorem wybuchł pożar. Z około dziewięćdziesięciu zagród spłonęło co najmniej sześćdziesiąt, a z nimi kościół. Gazeta dodała, że ta „i tak biedna wieś” przez całą wiosnę i lato chorowała na tyfus. [28](https://www.digitale-sammlungen.de/de/view/bsb10487697?page=251) Dla pogorzelców zbierano pieniądze po domach. Zebrano 1568 talarów. [29](https://www.digitale-sammlungen.de/de/view/bsb10001667?page=186)
+### Wielki pożar
+
+14 października 1860 roku wieczorem wybuchł pożar. Z około dziewięćdziesięciu zagród spłonęło co najmniej sześćdziesiąt, a z nimi kościół. Gazeta dodała, że ta „i tak biedna wieś” przez całą wiosnę i lato chorowała na tyfus. [28](https://www.digitale-sammlungen.de/de/view/bsb10487697?page=251) Dla pogorzelców zbierano pieniądze po domach. Zebrano 1568 talarów. [29](https://www.digitale-sammlungen.de/de/view/bsb10001667?page=186)
+
+Pod koniec października 1869 roku w nocy znowu się paliło. Na wybudowaniu gospodarz Kantz stracił wszystkie budynki i wszystkie zwierzęta. [96](https://archive.org/details/jbc.bj.uj.edu.pl.0344_NDIGCZAS042923_106545007)
 
 ![Wiadomość z 15 października](assets/pozar1860.webp)
 
@@ -182,9 +188,11 @@ Nowy kościół budowano długo. 15 sierpnia 1866 roku robotnik Raffin nosił w
 
 Dół z polnych kamieni, góra z cegły. Fot. WieKo, 10 marca 2022, Wikimedia Commons, CC BY-SA 4.0. [69](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_parafialny_%C5%9Bw._Stanis%C5%82awa_Biskupa_M%C4%99czennika_w_Gwdzie_Wielkiej2.jpg)
 
-Pod koniec października 1869 roku w nocy znowu się paliło. Na wybudowaniu gospodarz Kantz stracił wszystkie budynki i wszystkie zwierzęta. [96](https://archive.org/details/jbc.bj.uj.edu.pl.0344_NDIGCZAS042923_106545007)
+W maju 1892 roku gazeta podała, że wikariusz Rühle został pastorem nowej parafii Küdde. [55](https://archive.org/details/jbc.bj.uj.edu.pl.0250_NDIGCZAS042923_110229518) W lipcu 1913 roku wieża kościoła groziła zawaleniem. Dzwony musiały milczeć. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_175_168421)
 
-Od 1 stycznia 1867 roku działała we wsi poczta. Roznosiła listy także w Gwdzie Małej. [30](https://www.digitale-sammlungen.de/de/view/bsb10001672?page=446) W październiku 1878 roku otwarto też urząd telegraficzny z telefonem. [33](https://www.digitale-sammlungen.de/de/view/bsb11364478?page=424) W maju 1892 roku gazeta podała, że wikariusz Rühle został pastorem nowej parafii Küdde. [55](https://archive.org/details/jbc.bj.uj.edu.pl.0250_NDIGCZAS042923_110229518)
+### Poczta i telefon
+
+Od 1 stycznia 1867 roku działała we wsi poczta. Roznosiła listy także w Gwdzie Małej. [30](https://www.digitale-sammlungen.de/de/view/bsb10001672?page=446) W październiku 1878 roku otwarto też urząd telegraficzny z telefonem. [33](https://www.digitale-sammlungen.de/de/view/bsb11364478?page=424)
 
 ### Trzej chętni na kolej
 
@@ -228,17 +236,15 @@ Po polsku: czeladnik młynarski. Ogłoszenie T. Kauna z Gwdy Wielkiej. [105](ht
 
 ### Sklep Manassego
 
-L. Manasse miał w Gwdzie Wielkiej sklep. Sprzedawał tkaniny, artykuły spożywcze i mąkę. W 1893 roku szukał przez gazetę ekspedientki. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_232_246304/page/n6) Potem takie ogłoszenia dawał prawie co rok.
+W Gwdzie Wielkiej był sklep firmy „L. Manasse”. Sprzedawano w nim tkaniny, artykuły spożywcze i mąkę. W październiku 1893 roku firma szukała przez gazetę ekspedientki. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_232_246304/page/n6) Potem takie ogłoszenia pojawiały się prawie co rok.
 
-Latem 1897 roku miał większe wymagania. Kandydatka miała umieć prowadzić listy i rachunki. Miała też być Żydówką. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_175_264660/page/n7) Tak samo było w kilku innych ogłoszeniach, więc Manasse był najpewniej Żydem. W 1900 roku obiecywał, że ekspedientka będzie żyła razem z jego rodziną, a praca będzie „przyjemna i stała”. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177/page/n11)
+Latem 1897 roku wymagania były większe. Kandydatka miała umieć prowadzić listy i rachunki. Miała też być Żydówką. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_175_264660/page/n7) Tak samo było w kilku innych ogłoszeniach, więc Manassowie byli najpewniej Żydami. W 1900 roku obiecywano, że ekspedientka będzie żyła razem z rodziną, a praca będzie „przyjemna i stała”. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177/page/n11)
 
 ![„Verkäuferin”](assets/u_sklep1897.webp)
 
 Po polsku: ekspedientka. Ogłoszenie L. Manassego z Gwdy Wielkiej. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_175_264660/page/n7)
 
-Gazeta pisze „Gr. Küdde” i nie podaje powiatu. Innej wsi o tej nazwie nie znamy.
-
-Co znaczyła litera „L”, wyjaśnia rejestr firm. 5 stycznia 1893 roku wpisano do niego firmę „L. Manasse”. Należała do Liny, z domu Herzog, żony kupca Siegfrieda Manassego. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KW3LC6TFK3HRB3RSXENESQDLYNQK3ZRF?issuepage=16) Dwa lata wcześniej sąd ogłosił jego upadłość. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K3BDSMO5QCNZAPMUQGCMEQFYIM3GRZM4?issuepage=15) Najpewniej dlatego nowa firma była na nią. Rejestr prowadził sąd w Szczecinku, więc na pewno chodzi o tę Gwdę.
+Co znaczyła litera „L”, wyjaśnia rejestr firm. 5 stycznia 1893 roku wpisano do niego firmę „L. Manasse”. Należała do Liny, z domu Herzog, żony kupca Siegfrieda Manassego. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KW3LC6TFK3HRB3RSXENESQDLYNQK3ZRF?issuepage=16) Dwa lata wcześniej sąd ogłosił jego upadłość. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K3BDSMO5QCNZAPMUQGCMEQFYIM3GRZM4?issuepage=15) Najpewniej dlatego nowa firma była na nią. Ogłoszenia nie podają powiatu, ale rejestr prowadził sąd w Szczecinku, więc na pewno chodzi o tę Gwdę.
 
 Firmę wykreślono w listopadzie 1910 roku. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RCEEZ2GWSNDBA62UODINXNILZLULSWC5?issuepage=24) Niecały rok później do rejestru trafił kupiec Paul Woltersdorff. Miał firmę w Gwdzie Wielkiej i filię w [Gwdzie Małej](https://adamzorib.github.io/gwda-mala/). [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2QCUN6DFIXWRZ42FXSSF7CKDWKNBP5TW?issuepage=19)
 
@@ -260,9 +266,9 @@ We wrześniu 1889 roku ktoś kupił na przymusowej licytacji małą zagrodę nu
 
 Kupujący chcieli się wycofać. Sprzedający żądali pieniędzy. Spór dwa razy doszedł aż do Sądu Rzeszy, najwyższego sądu w Niemczech. 30 października 1897 roku sąd zdecydował, że umowa obowiązuje obie strony. Jedni mają załatwić papiery i oddać cały dom, a drudzy za niego zapłacić. [94](https://www.digitale-sammlungen.de/de/view/bsb11866198?page=559) Od sprzedaży minęło osiem lat. Kto przez ten czas w domu mieszkał, wyrok nie mówi. Nazwiska zastąpiono w nim literami.
 
-### Styczeń 1899 roku
+### Bójka w karczmie
 
-Czasem kończyło się naprawdę źle. W styczniu 1899 roku w karczmie pokłócili się robotnicy Wachtmann, Krakow i Hübner. Wachtmann pierwszy wyjął nóż. Dostał w głowę nogą od stołka i wkrótce zmarł. [61](https://archive.org/details/jbc.bj.uj.edu.pl.0031_NDIGCZAS042923_110126281)
+W styczniu 1899 roku w karczmie pokłócili się robotnicy Wachtmann, Krakow i Hübner. Wachtmann pierwszy wyjął nóż. Dostał w głowę nogą od stołka i wkrótce zmarł. [61](https://archive.org/details/jbc.bj.uj.edu.pl.0031_NDIGCZAS042923_110126281)
 
 ### Plodder-Jett śpiewa
 
@@ -282,7 +288,7 @@ W lutym 1904 roku pastor Rühle poprosił czytelników berlińskiej gazety o 
 
 ### Dzieci i ogień
 
-Ogień wracał. We wrześniu 1890 roku mały pastuch piekł w polu ziemniaki. Wiatr rzucił płomień na sukienkę bawiącej się obok pięciolatki. Dziewczynka zmarła tego samego dnia. [71](https://archive.org/details/jbc.bj.uj.edu.pl.0422_NDIGCZAS042923_110225954) W maju 1910 roku chłopiec bawił się zapałkami i uszkodził albo zniszczył sześć zagród. [60](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_117_165230)
+We wrześniu 1890 roku mały pastuch piekł w polu ziemniaki. Wiatr rzucił płomień na sukienkę bawiącej się obok pięciolatki. Dziewczynka zmarła tego samego dnia. [71](https://archive.org/details/jbc.bj.uj.edu.pl.0422_NDIGCZAS042923_110225954) W maju 1910 roku chłopiec bawił się zapałkami i uszkodził albo zniszczył sześć zagród. [60](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_117_165230)
 
 ### Prąd na spółkę
 
@@ -294,7 +300,7 @@ Pierwszą spółdzielnię rozwiązano w sierpniu 1921 roku. Zamykali ją dzier
 
 ### Czy to była dżuma?
 
-W maju 1913 roku gazety podały, że lekarz ze Szczecinka rozpoznał dżumę u żony robotnika Kaczmarka, która przyjechała z Królestwa Polskiego. Wprowadzono środki ostrożności. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_108_168354) Potwierdzenia nie znaleźliśmy. W lipcu tego samego roku groziła zawaleniem wieża kościoła. Dzwony musiały milczeć. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_175_168421)
+W maju 1913 roku gazety podały, że lekarz ze Szczecinka rozpoznał dżumę u żony robotnika Kaczmarka, która przyjechała z Królestwa Polskiego. Wprowadzono środki ostrożności. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_108_168354) Potwierdzenia nie znaleźliśmy.
 
 ### Listy strat
 
@@ -308,7 +314,7 @@ Karl Klagge był ranny na trzech listach: w sierpniu 1915, w sierpniu 1916 i 
 
 ### Sala u Fürstenberga
 
-W 1925 roku Gwda Wielka miała 1259 mieszkańców. [74](https://web.archive.org/web/20190827172641/http://gemeinde.gross-kuedde.kreis-neustettin.de/) Pięć lat wcześniej kierownik szkoły Kruggel założył towarzystwo gimnastyczne. Ćwiczono w sali przy gospodzie Paula Fürstenberga. Należało do niego około stu pięćdziesięciu osób. Trzy razy zdobyli sztandar przechodni. Około 1935 roku działał też klub mandolinistów. [73](https://neustettin.aicoo.de/kuedde/)
+W 1920 roku kierownik szkoły Kruggel założył towarzystwo gimnastyczne. Ćwiczono w sali przy gospodzie Paula Fürstenberga. Należało do niego około stu pięćdziesięciu osób. Trzy razy zdobyli sztandar przechodni. Około 1935 roku działał też klub mandolinistów. [73](https://neustettin.aicoo.de/kuedde/)
 
 Wieś żyła z jeziora. Bracia Dorow mieli fabrykę sieci, a Ernst Stropahl dzierżawił połowy. Ryby trafiły nawet do herbu. [73](https://neustettin.aicoo.de/kuedde/) O tych latach wiemy głównie od dawnych mieszkańców, którzy prowadzą własną stronę.
 
@@ -322,11 +328,13 @@ W 1935 roku między jeziorami Dołgie i Wielimie powstał pas betonowych umoc
 
 Był to odcinek Wału Pomorskiego. Tak nazywano długą linię umocnień, którą Niemcy budowali od 1930 roku w pobliżu granicy z Polską. [84](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf) Czy ktoś się tu bronił w lutym 1945 roku, źródła, które mamy, nie mówią.
 
-### Niedziela, 25 lutego 1945 roku
+### Ucieczka
 
-W niedzielę wieczorem spadły pierwsze bomby. Burmistrz ogłosił ucieczkę i zabiły dzwony. Ruszyło osiemdziesiąt wozów. Pierwsza kolumna, Emila Schulza, zdążyła przejść przez most na Dziwnie w nocy z 4 na 5 marca. Potem prawie tydzień czekała na prom. Drugą, piekarza Barnikowa, dogonił front. [73](https://neustettin.aicoo.de/kuedde/)
+W niedzielę 25 lutego 1945 roku wieczorem spadły pierwsze bomby. Burmistrz ogłosił ucieczkę i zabiły dzwony. Ruszyło osiemdziesiąt wozów. Pierwsza kolumna, Emila Schulza, zdążyła przejść przez most na Dziwnie w nocy z 4 na 5 marca. Potem prawie tydzień czekała na prom. Drugą, piekarza Barnikowa, dogonił front. [73](https://neustettin.aicoo.de/kuedde/)
 
-Pastora Ericha Lübkego zastrzelili 4 marca radzieccy żołnierze. [73](https://neustettin.aicoo.de/kuedde/) W marcu do obu wsi wróciło około 1200 osób. Ich domy zajęli Rosjanie. [73](https://neustettin.aicoo.de/kuedde/) Wieś zajęto 27 albo 28 lutego. Źródła podają obie daty. [73](https://neustettin.aicoo.de/kuedde/) [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327) Radziecka kawaleria przebiła się wtedy koło Gwdy Wielkiej i obeszła jezioro Wielimie od północnego wschodu. 28 lutego uderzyła na Szczecinek od północy, a wieczorem miasto było zajęte. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327)
+Wieś zajęto 27 albo 28 lutego. Źródła podają obie daty. [73](https://neustettin.aicoo.de/kuedde/) [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327) Radziecka kawaleria przebiła się wtedy koło Gwdy Wielkiej i obeszła jezioro Wielimie od północnego wschodu. 28 lutego uderzyła na Szczecinek od północy, a wieczorem miasto było zajęte. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327)
+
+Pastora Ericha Lübkego zastrzelili 4 marca radzieccy żołnierze. [73](https://neustettin.aicoo.de/kuedde/) W marcu do obu wsi wróciło około 1200 osób. Ich domy zajęli Rosjanie. [73](https://neustettin.aicoo.de/kuedde/)
 
 ## Od 1945 · Granaty w jeziorze, szczupaki i strażaczki
 
@@ -334,17 +342,19 @@ Pastora Ericha Lübkego zastrzelili 4 marca radzieccy żołnierze. [73](https://
 
 18 czerwca 1945 roku polski rybak Sokowski złożył skargę. Łodzie na Wielimiu obrzucono granatami, trzy wybuchły tuż obok. [44](https://polona.pl/preview/27d3dc4b-9836-45e7-97d5-62b74b4dfc8b) Skargę znamy tylko z fragmentu, więc nie wiemy, kto rzucał.
 
-Przez pierwsze miesiące wsią rządziło radzieckie dowództwo. Na początku 1946 roku mieszkało tu, najpewniej w obu wsiach razem, 656 osób, w tym 352 Niemców. Obok siebie żyli więc ci, którzy przyjechali, i ci, którzy czekali na wyjazd. Do końca 1947 roku transportami wyjechały z obu wsi 194 osoby. W jednym z nich, 7 sierpnia 1947 roku, jechało 1467 ludzi z różnych miejsc. Zamiast czterdziestu dziewięciu wagonów podstawiono trzydzieści pięć. [73](https://neustettin.aicoo.de/kuedde/) Po 1947 roku osiedlono tu także Ukraińców. [45](https://polona.pl/preview/d7b03980-c3f0-4b55-855e-8209dd6a295f)
+### Jedni przyjeżdżają, drudzy wyjeżdżają
+
+Po wojnie przez pierwsze miesiące wsią rządziło radzieckie dowództwo. Na początku 1946 roku mieszkało tu, najpewniej w obu wsiach razem, 656 osób, w tym 352 Niemców. Obok siebie żyli więc ci, którzy przyjechali, i ci, którzy czekali na wyjazd. Do końca 1947 roku transportami wyjechały z obu wsi 194 osoby. W jednym z nich, 7 sierpnia 1947 roku, jechało 1467 ludzi z różnych miejsc. Zamiast czterdziestu dziewięciu wagonów podstawiono trzydzieści pięć. [73](https://neustettin.aicoo.de/kuedde/) Po 1947 roku osiedlono tu także Ukraińców. [45](https://polona.pl/preview/d7b03980-c3f0-4b55-855e-8209dd6a295f)
 
 ### Jak to odmienić?
 
 W 1947 roku urząd musiał ustalić, jak mówić o ludziach i rzeczach z Gwdy Wielkiej. Zdecydował: wielkogwdziański. [67](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038538_106406081) Rok później dziennikarz „Odry” narzekał, że na imieniu tej rzeki „potyka się i kołowacieje nasz język, a cóż dopiero cudzoziemca”. [64](https://archive.org/details/pbc.gda.pl.Nr_045_82423)
 
-### Czterdzieści pięć aparatów
+### Wylęgarnia szczupaków
 
-Zimą 1949 roku wyremontowano wylęgarnię ryb. Dostała 45 specjalnych aparatów. Zaczęto od szczupaka. [65](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS093431_1949_005) [66](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS093431_1949_002) W roku szkolnym 1949/50 czterech nauczycieli uczyło 211 dzieci. [73](https://neustettin.aicoo.de/kuedde/)
+Zimą 1949 roku wyremontowano wylęgarnię ryb. Dostała 45 specjalnych aparatów. Zaczęto od szczupaka. [65](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS093431_1949_005) [66](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS093431_1949_002)
 
-### Zadanie numer 87
+### Matematyk z Gwdy Wielkiej
 
 W 1953 roku urodził się w Gwdzie Wielkiej matematyk Lech Maligranda. Miejsce urodzenia znamy tylko z Wikipedii. Studiował w Poznaniu, a potem pracował między innymi na uczelniach w Wenezueli i w Szwecji. [128](https://pl.wikipedia.org/wiki/Lech_Maligranda)
 
@@ -358,13 +368,15 @@ W styczniu 1957 roku gazeta napisała, że w Gwdzie Wielkiej może stanąć f
 
 W niedzielę 15 maja 1966 roku w Gwdzie Wielkiej rywalizowali strażacy z całego województwa. Wśród zawodowych wygrał Białogard, wśród ochotników Krajenka. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66220) Dwa lata później przyjechały kobiety. 28 kwietnia 1968 roku nad jeziorem odbyły się pierwsze wojewódzkie zawody kobiecych drużyn strażackich. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68769) Przyjechało jedenaście zespołów. Wygrało Zalesie i miało pojechać na następne zawody, do Wrocławia. Dziewczętom z Bruśna „pompa nie zassała”. Drużyna z Dębska przyjechała, ale z winy organizatorów mogła tylko patrzeć. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68776)
 
-Wieś miała wtedy silny klub sportowy LZS Wielim: piłkarzy, siatkarzy, lekkoatletów i pingpongistów. Stadion mieszkańcy zbudowali sami, w czynie społecznym. W 1967 roku klub dostał Odznakę Tysiąclecia, jako trzeci w województwie. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66405)
+### Klub Wielim
 
-W 1971 roku piłkarze awansowali do klasy okręgowej i grali z drużynami z Koszalina, Słupska i Kołobrzegu. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71100) Pingpongiści najpóźniej w styczniu 1970 roku występowali już pod szyldem Szczecinka, bo klub połączono z tamtejszym. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70204)
+W latach sześćdziesiątych wieś miała silny klub sportowy LZS Wielim: piłkarzy, siatkarzy, lekkoatletów i pingpongistów. Stadion mieszkańcy zbudowali sami, w czynie społecznym. W 1967 roku klub dostał Odznakę Tysiąclecia, jako trzeci w województwie. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66405)
 
-### Pierwsza karteczka
+Pingpongiści najpóźniej w styczniu 1970 roku występowali już pod szyldem Szczecinka, bo klub połączono z tamtejszym. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70204) W 1971 roku piłkarze awansowali do klasy okręgowej i grali z drużynami z Koszalina, Słupska i Kołobrzegu. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71100)
 
-Latem 1968 roku Paweł, syn robotnika z Gwdy Wielkiej, zdawał na studia. Opisał to potem w liście do gazety. „Wszyscy czekamy w napięciu”. W sali leżały karteczki z pytaniami. „Powoli odchylam pierwszą z nich. Wielka ulga”. O jego sukcesie, dodał dziennikarz, „cała Gwda Wielka wie”. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686) O tym samym lecie w Gwdzie Małej piszemy w [jej kronice](https://adamzorib.github.io/gwda-mala/).
+### Syn robotnika zdaje na studia
+
+Latem 1968 roku Paweł, syn robotnika z Gwdy Wielkiej, zdawał na studia. Opisał to potem w liście do gazety. „Wszyscy czekamy w napięciu”. W sali leżały karteczki z pytaniami. „Powoli odchylam pierwszą z nich. Wielka ulga”. O jego sukcesie, dodał dziennikarz, „cała Gwda Wielka wie”. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686)
 
 ### Winne iskry
 
@@ -388,21 +400,25 @@ Na początku lipca dwadzieścia kilka pokoi stało pustych. Gazeta uznała, że 
 
 ### Cisza, woda i las
 
-W sierpniu 1972 roku ta sama gazeta polecała już Gwdę Wielką na wakacje: „cisza, woda i las”. Łóżko kosztowało 25–27 złotych za noc. We wsi były dwa dobrze zaopatrzone sklepy. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71966) Mniej przyjemnie miały dzieci. W 1985 roku szkoła miała najtrudniejsze warunki w całej gminie, a uczniów było ponad 170. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3418) Rok później przyznano dwa miliony złotych na remont. [68](https://archive.org/details/jbc.bj.uj.edu.pl.0019_NDIGCZAS038527_106176026)
+Gazeta, która w lipcu 1972 roku liczyła puste pokoje, w sierpniu polecała już Gwdę Wielką na wakacje: „cisza, woda i las”. Łóżko kosztowało 25–27 złotych za noc. We wsi były dwa dobrze zaopatrzone sklepy. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71966)
 
-### Trzej Ryszardowie
+### Mistrzostwa żeglarzy na Wielimiu
 
 W lipcu 1985 roku na Wielimiu odbyły się żeglarskie mistrzostwa Polski w klasie Omega. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3503) Wyścigi miały się zaczynać w Gwdzie Wielkiej. Zapowiedziano, że autobusy z plakatami będą cztery razy dziennie wozić widzów ze Szczecinka na tutejszy stadion. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3499)
 
 Popłynęło 37 załóg. Wygrała załoga z Bydgoszczy. Drugie miejsce zajęli trzej Ryszardowie z Grudziądza, a trzecie załoga ze Szczecinka. Zawody skończyły się 22 lipca, w ówczesne święto państwowe. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3503)
 
-### Zwierciadło i Przedłużacz
+### Szkoła przed remontem
+
+W roku szkolnym 1949/50 czterech nauczycieli uczyło 211 dzieci. [73](https://neustettin.aicoo.de/kuedde/) W 1985 roku szkoła miała najtrudniejsze warunki w całej gminie, a uczniów było ponad 170. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3418) Rok później przyznano dwa miliony złotych na remont. [68](https://archive.org/details/jbc.bj.uj.edu.pl.0019_NDIGCZAS038527_106176026)
+
+### Gimnazjum
 
 W 1999 roku powstało we wsi gimnazjum. We wrześniu 2014 roku chodziło do niego 79 uczniów. Szkoła miała jedenaście sal i dużą halę sportową. Działało kółko teatralne „Zwierciadło duszy”, a szkolna gazetka nazywała się „Przedłużacz”. [132](https://bip.kuratorium.szczecin.pl/attachments/download/1432)
 
 Kiedy zbudowano szkołę, nie jest pewne. Raport z 2014 roku w jednym miejscu mówi, że gimnazjum od początku miało nowy budynek. W innym przytacza przedstawiciela gminy. Według niego budynek oddano do użytku w 2002 roku, ale wykonano go słabo i ciągle trzeba coś remontować. [132](https://bip.kuratorium.szczecin.pl/attachments/download/1432)
 
-### Mecz Znicza Piaski
+### Serial kręcony we wsi
 
 W 2000 roku telewizja pokazała serial komediowy „Skarb sekretarza”. Opowiada o wymyślonej wsi Piaski, w której upadł pegeer. Kręcono go w Gwdzie Wielkiej i w dwóch innych wsiach gminy Szczecinek, w Dobrogoszczy i Grąbczynie. [127](https://pomorzezachodnie.travel/en/pomerania-on-film/) [133](https://pl.wikipedia.org/wiki/Skarb_sekretarza)
 
@@ -416,7 +432,7 @@ Mieszkańcy opowiedzieli badaczom, czego trzeba było pilnować. Chleb wkładał
 
 Jeszcze w latach sześćdziesiątych ciasto wyrabiano w drewnianej niecce, a piece opalano drewnem. [86](https://www.gov.pl/web/rolnictwo/chleb-gwdowski) Jeden stary piec chlebowy przy ulicy Szczecineckiej jest w spisie zabytków gminy. [85](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/GEZ-BIP-2020_02.pdf) 5 września 2013 roku chleb gwdowski trafił na polską listę produktów tradycyjnych. Trzy lata później dołączyły do niego paszteciki z kapustą i grzybami. [86](https://www.gov.pl/web/rolnictwo/chleb-gwdowski) [87](https://www.gov.pl/web/rolnictwo/paszteciki-gwdowskie)
 
-### Z piętnaście, jeden za drugim
+### Rząd świateł na niebie
 
 W środę 22 stycznia 2020 roku o siódmej wieczorem mieszkaniec Szczecinka łowił ze znajomymi ryby w Gwdzie Wielkiej. Opisał to potem gazecie. Od strony Szczecinka nadleciało „coś w rodzaju statków powietrznych”. Leciały jeden za drugim, w równych odstępach, dużo wyżej niż samoloty. Prawie nad głowami wędkarzy znikały. „Było tego z piętnaście”, napisał. Pytał, czy ktoś jeszcze to widział. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66600)
 
@@ -424,7 +440,7 @@ Odpowiedzieli mu inni czytelnicy. Były to najpewniej Starlinki, satelity ameryk
 
 ### Dziś
 
-W 2021 roku w Gwdzie Wielkiej mieszkały 702 osoby, połowa tego, co pod koniec dziewiętnastego wieku. [72](https://www.citypopulation.de/en/poland/localities/zachodniopomorskie/szczecinek_gm_w_/0312194__gwda_wielka/) Dawni mieszkańcy i ich dzieci przez lata spotykali się w Scharbeutz nad Bałtykiem. Od 2018 roku stoi tam model kościoła z Gwdy. [73](https://neustettin.aicoo.de/kuedde/) Prawdziwy stoi na miejscu.
+W 2021 roku w Gwdzie Wielkiej mieszkały 702 osoby, połowa tego, co pod koniec dziewiętnastego wieku. [72](https://www.citypopulation.de/en/poland/localities/zachodniopomorskie/szczecinek_gm_w_/0312194__gwda_wielka/) Dawni mieszkańcy i ich dzieci przez lata spotykali się w Scharbeutz nad Bałtykiem. Od 2018 roku stoi tam model kościoła z Gwdy. [73](https://neustettin.aicoo.de/kuedde/)
 
 ![Zakręt z bocianem](assets/bocian.webp)
 
@@ -470,8 +486,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **8 XII 1852** — Johann Mindach ucieka z Gwdy Wielkiej. [91](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1394)
 
-**14 II 1855** — Młynarz Stern traci list z papierami na 600 talarów. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DN5UHYHAQCN3HSQERVJEIPKHMD5FMTZM?issuepage=8)
-
 **23 VI 1856** — Sąd chwali rozjemcę Zella. [93](https://www.digitale-sammlungen.de/de/view/bsb10795765?page=776)
 
 **14 X 1860** — Pożar co najmniej 60 zagród i kościoła. [28](https://www.digitale-sammlungen.de/de/view/bsb10487697?page=251)
@@ -482,21 +496,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 I 1867** — Poczta we wsi. [30](https://www.digitale-sammlungen.de/de/view/bsb10001672?page=446)
 
-**IV 1870** — Lista zapisów na udziały w kolei. Są na niej trzy osoby ze wsi. [101](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=55)
-
 **ok. 1876** — Pług wydobywa zagadkową pieczęć. [10](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=93)
+
+**1 X 1878** — Rusza kolej ze Szczecinka. Dworzec Küdde stoi w Gwdzie Małej. [103](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372)
 
 **12 X 1878** — Telegraf z telefonem. [33](https://www.digitale-sammlungen.de/de/view/bsb11364478?page=424)
 
 **6 IX 1890** — Śmierć dziecka przy ognisku. [71](https://archive.org/details/jbc.bj.uj.edu.pl.0422_NDIGCZAS042923_110225954)
 
-**I 1891** — Młynarz szuka czeladnika. Młyn ma już metalowe walce. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_003_245414/page/n6)
-
 **1892** — Powstaje osobna parafia. [55](https://archive.org/details/jbc.bj.uj.edu.pl.0250_NDIGCZAS042923_110229518)
 
 **5 I 1893** — Do rejestru trafia firma „L. Manasse”. Należy do Liny, żony kupca. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KW3LC6TFK3HRB3RSXENESQDLYNQK3ZRF?issuepage=16)
-
-**X 1893** — L. Manasse szuka ekspedientki do sklepu. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_232_246304/page/n6)
 
 **28 V 1896** — Grad niszczy żyto w obu Gwdach. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKXZKTDIIO6IZR7BEZQXQKPUF2A5ROXG?issuepage=4)
 
@@ -520,19 +530,27 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1913** — Podejrzenie dżumy. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_108_168354)
 
+**VII 1913** — Wieża kościoła grozi zawaleniem. Dzwony milczą. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_175_168421)
+
 **1914–1919** — Listy strat z wojny. Przy 53 nazwiskach słowo „nie żyje”. [100](https://doi.org/10.5281/zenodo.18330751)
 
 **VIII 1921** — Koniec pierwszej spółdzielni do prądu. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FVL2SDOHTJXMOKTHMJWG3UQQOCT7SK2X?issuepage=31)
 
 **V 1930** — Krawiec Klappstein dostaje medal za ratowanie z niebezpieczeństwa. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q2BS77QSBZT5PNRFOE5ES4OWEULLDBIK?issuepage=2)
 
+**1935** — Między jeziorami Dołgie i Wielimie powstaje pas betonowych umocnień. [85](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/GEZ-BIP-2020_02.pdf)
+
 **25 II 1945** — Ucieczka mieszkańców. [73](https://neustettin.aicoo.de/kuedde/)
+
+**27 albo 28 II 1945** — Wojsko radzieckie zajmuje wieś. [73](https://neustettin.aicoo.de/kuedde/) [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327)
 
 **4 III 1945** — Śmierć pastora Lübkego. [73](https://neustettin.aicoo.de/kuedde/)
 
 **18 VI 1945** — Skarga rybaka Sokowskiego. [44](https://polona.pl/preview/27d3dc4b-9836-45e7-97d5-62b74b4dfc8b)
 
 **1947** — Urząd ustala przymiotnik „wielkogwdziański”. [67](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038538_106406081)
+
+**7 VIII 1947** — Transport z niemieckimi mieszkańcami okolicy: 1467 ludzi w trzydziestu pięciu wagonach. [73](https://neustettin.aicoo.de/kuedde/)
 
 **1949** — Wylęgarnia ryb. [65](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS093431_1949_005)
 
@@ -550,15 +568,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **16 VI 1972** — Finał konkursu na piosenkę rajdową nad jeziorem. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71829)
 
-**VII 1972** — Gazeta opisuje puste pokoje dla letników. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71938)
-
-**31 VII 1972** — Gazeta opowiada o pastorze Bornie z XVI wieku, którego chłopi mieli obić sztachetami. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71952)
-
 **VII 1985** — Mistrzostwa Polski w klasie Omega na Wielimiu. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3503)
 
 **1999** — Powstaje gimnazjum. [132](https://bip.kuratorium.szczecin.pl/attachments/download/1432)
 
 **2000** — Telewizja pokazuje serial „Skarb sekretarza”. [133](https://pl.wikipedia.org/wiki/Skarb_sekretarza)
+
+**2007** — Kościół trafia do rejestru zabytków. [84](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/z1u847n24.pdf) [85](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/GEZ-BIP-2020_02.pdf)
+
+**5 IX 2013** — Chleb gwdowski na polskiej liście produktów tradycyjnych. [86](https://www.gov.pl/web/rolnictwo/chleb-gwdowski)
 
 **10 V 2018** — Model kościoła staje w Scharbeutz. [73](https://neustettin.aicoo.de/kuedde/)
 
