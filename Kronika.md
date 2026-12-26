@@ -334,6 +334,16 @@ W 1947 roku urząd musiał ustalić, jak mówić o ludziach i rzeczach z Gw
 
 Zimą 1949 roku wyremontowano wylęgarnię ryb. Dostała 45 specjalnych aparatów. Zaczęto od szczupaka. [65](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS093431_1949_005) [66](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS093431_1949_002) W roku szkolnym 1949/50 czterech nauczycieli uczyło 211 dzieci. [73](https://neustettin.aicoo.de/kuedde/)
 
+### Zadanie numer 87
+
+W 1953 roku urodził się w Gwdzie Wielkiej matematyk Lech Maligranda. Miejsce urodzenia znamy tylko z Wikipedii. Studiował w Poznaniu, a potem pracował między innymi na uczelniach w Wenezueli i w Szwecji. [128](https://pl.wikipedia.org/wiki/Lech_Maligranda)
+
+W 1982 roku dostał Nagrodę imienia Stefana Banacha, między innymi za rozwiązanie zadania numer 87 z Księgi Szkockiej. [128](https://pl.wikipedia.org/wiki/Lech_Maligranda) Był to zeszyt, w którym matematycy ze Lwowa od 1935 do 1941 roku zapisywali zadania do rozwiązania. [129](https://pl.wikipedia.org/wiki/Księga_Szkocka) Jak długo Maligranda mieszkał we wsi, nie ustaliliśmy.
+
+### Fabryka na papierze
+
+W styczniu 1957 roku gazeta napisała, że w Gwdzie Wielkiej może stanąć fabryka płyt pilśniowych. Pracę miało w niej dostać ponad 350 osób. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71433) W kwietniu w planach była już [Gwda Mała](https://adamzorib.github.io/gwda-mala/#kolko). Śladu po fabryce nie znaleźliśmy ani tu, ani tam.
+
 ### Strażacy w spódnicach
 
 28 kwietnia 1968 roku nad jeziorem odbyły się pierwsze wojewódzkie zawody kobiecych drużyn strażackich. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68769) Przyjechało jedenaście zespołów. Wygrało Zalesie i miało pojechać na następne zawody, do Wrocławia. Dziewczętom z Bruśna „pompa nie zassała”. Drużyna z Dębska przyjechała, ale z winy organizatorów mogła tylko patrzeć. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68776)
@@ -358,9 +368,35 @@ Następnego dnia nad jeziorem był finał konkursu na najlepszą piosenkę rajdo
 
 Rok później rajdowe grupy znów szły do Szczecinka od strony Gwdy Wielkiej. [112](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72783)
 
+### Ani jednego letnika
+
+W lipcu 1972 roku gazeta sprawdzała, jak wyglądają wczasy na wsi. W Gwdzie Wielkiej reporterzy znaleźli sołtysa przy furze siana. Pytali go o wolne pokoje. „Listy mi nie dali. Skąd mam wiedzieć?”, odpowiedział. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71938)
+
+Jedna z gospodyń pierwszy raz wynajmowała letnikom dwa pokoje. Chciała im zostawić telewizor i gramofon z radiem. Gotować dla nich nie chciała. „Tyle roboty w gospodarstwie, a ja sama”, tłumaczyła. Mąż i córka pracowali w mieście. Gospody we wsi nie było. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71938)
+
+Na początku lipca dwadzieścia kilka pokoi stało pustych. Gazeta uznała, że zaczęto za późno. Rolnikom zaproponowano wynajem dopiero w czerwcu, a wsi nikt wcześniej nie reklamował. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71938)
+
 ### Cisza, woda i las
 
-W 1972 roku gazeta polecała Gwdę Wielką na wakacje: „cisza, woda i las”. Łóżko kosztowało 25–27 złotych za noc. We wsi były dwa dobrze zaopatrzone sklepy. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71966) Mniej przyjemnie miały dzieci. W 1985 roku szkoła miała najtrudniejsze warunki w całej gminie, a uczniów było ponad 170. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3418) Rok później przyznano dwa miliony złotych na remont. [68](https://archive.org/details/jbc.bj.uj.edu.pl.0019_NDIGCZAS038527_106176026)
+W sierpniu 1972 roku ta sama gazeta polecała już Gwdę Wielką na wakacje: „cisza, woda i las”. Łóżko kosztowało 25–27 złotych za noc. We wsi były dwa dobrze zaopatrzone sklepy. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71966) Mniej przyjemnie miały dzieci. W 1985 roku szkoła miała najtrudniejsze warunki w całej gminie, a uczniów było ponad 170. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3418) Rok później przyznano dwa miliony złotych na remont. [68](https://archive.org/details/jbc.bj.uj.edu.pl.0019_NDIGCZAS038527_106176026)
+
+### Trzej Ryszardowie
+
+W lipcu 1985 roku na Wielimiu odbyły się żeglarskie mistrzostwa Polski w klasie Omega. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3503) Wyścigi miały się zaczynać w Gwdzie Wielkiej. Zapowiedziano, że autobusy z plakatami będą cztery razy dziennie wozić widzów ze Szczecinka na tutejszy stadion. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3499)
+
+Popłynęło 37 załóg. Wygrała załoga z Bydgoszczy. Drugie miejsce zajęli trzej Ryszardowie z Grudziądza, a trzecie załoga ze Szczecinka. Zawody skończyły się 22 lipca, w ówczesne święto państwowe. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3503)
+
+### Zwierciadło i Przedłużacz
+
+W 1999 roku powstało we wsi gimnazjum. We wrześniu 2014 roku chodziło do niego 79 uczniów. Szkoła miała jedenaście sal i dużą halę sportową. Działało kółko teatralne „Zwierciadło duszy”, a szkolna gazetka nazywała się „Przedłużacz”. [132](https://bip.kuratorium.szczecin.pl/attachments/download/1432)
+
+Kiedy zbudowano szkołę, nie jest pewne. Raport z 2014 roku w jednym miejscu mówi, że gimnazjum od początku miało nowy budynek. W innym przytacza przedstawiciela gminy. Według niego budynek oddano do użytku w 2002 roku, ale wykonano go słabo i ciągle trzeba coś remontować. [132](https://bip.kuratorium.szczecin.pl/attachments/download/1432)
+
+### Mecz Znicza Piaski
+
+W 2000 roku telewizja pokazała serial komediowy „Skarb sekretarza”. Opowiada o wymyślonej wsi Piaski, w której upadł pegeer. Kręcono go w Gwdzie Wielkiej i w dwóch innych wsiach gminy Szczecinek, w Dobrogoszczy i Grąbczynie. [127](https://pomorzezachodnie.travel/en/pomerania-on-film/) [133](https://pl.wikipedia.org/wiki/Skarb_sekretarza)
+
+Mecz drużyny Znicz Piaski nagrano według Wikipedii na dawnym stadionie nad Wielimiem. Zagrali w nim byli piłkarze reprezentacji Polski, między innymi Grzegorz Lato i Andrzej Szarmach. [133](https://pl.wikipedia.org/wiki/Skarb_sekretarza)
 
 ### Nikogo obcego przy piecu
 
@@ -484,6 +520,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1949** — Wylęgarnia ryb. [65](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS093431_1949_005)
 
+**1953** — Rodzi się matematyk Lech Maligranda, jak podaje Wikipedia. [128](https://pl.wikipedia.org/wiki/Lech_Maligranda)
+
+**I 1957** — Gazeta o planie fabryki płyt pilśniowych. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71433)
+
 **I 1967** — Odznaka Tysiąclecia dla LZS Wielim. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66405)
 
 **28 IV 1968** — Zawody kobiecych drużyn strażackich. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68776)
@@ -494,7 +534,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **16 VI 1972** — Finał konkursu na piosenkę rajdową nad jeziorem. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71829)
 
-**VII 1985** — Regaty na jeziorze. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3499)
+**VII 1972** — Gazeta opisuje puste pokoje dla letników. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71938)
+
+**VII 1985** — Mistrzostwa Polski w klasie Omega na Wielimiu. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3503)
+
+**1999** — Powstaje gimnazjum. [132](https://bip.kuratorium.szczecin.pl/attachments/download/1432)
+
+**2000** — Telewizja pokazuje serial „Skarb sekretarza”. [133](https://pl.wikipedia.org/wiki/Skarb_sekretarza)
 
 **10 V 2018** — Model kościoła staje w Scharbeutz. [73](https://neustettin.aicoo.de/kuedde/)
 
@@ -1047,6 +1093,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [Der Reichsbote, 12 II 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PXG3JX2YZHOSHHCLWIR6VXHVEW6JPYWA?issuepage=4) · DE  
    S. 4: prośba pastora Rühlego. — Odczyt ze skanu · XII 2026
+
+126. [Głos Koszaliński / Głos Słupski, nr 22 z 22 I 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71433) · PL  
+   S. 8, rubryka wspomnień, wiadomość z 22 I 1957: rozważana fabryka płyt pilśniowych w Gwdzie Wielkiej, budowa od 1959 roku, ponad 350 osób, 85 mln zł. — Tekst rozpoznany maszynowo · XII 2026
+
+127. [Pomorze Zachodnie, strona turystyczna województwa: Pomerania on Film](https://pomorzezachodnie.travel/en/pomerania-on-film/) · PL  
+   Miejsca zdjęć do serialu „Skarb sekretarza”: Dobrogoszcz, Gwda Wielka, Grąbczyn i jezioro Wielimie. — Sprawdzono ze źródłem · XII 2026
+
+128. [Wikipedia, Lech Maligranda](https://pl.wikipedia.org/wiki/Lech_Maligranda) · PL  
+   Urodzony w 1953 roku w Gwdzie Wielkiej; studia w Poznaniu, praca w Wenezueli i Szwecji, Nagroda im. Stefana Banacha 1982, problem 87 z Księgi Szkockiej. — Sprawdzono ze źródłem · XII 2026
+
+129. [Wikipedia, Księga Szkocka](https://pl.wikipedia.org/wiki/Księga_Szkocka) · PL  
+   Zeszyt, w którym matematycy ze Lwowa zapisywali w latach 1935–1941 zadania do rozwiązania. — Sprawdzono ze źródłem · XII 2026
+
+130. [Głos Koszaliński / Głos Słupski, nr 199 z 17 VII 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71938) · PL  
+   S. 4: reporterzy sprawdzają wsie letniskowe; Gwda Wielka: sołtys przy furze siana, gospodyni z dwoma pokojami, brak gospody, puste kwatery. — Tekst rozpoznany maszynowo · XII 2026
+
+131. [Głos Pomorza, nr 169 z 23 VII 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3503) · PL  
+   S. 7: wyniki mistrzostw Polski w klasie Omega na Wielimiu: 37 załóg, wygrana Bydgoszczy, trzecie miejsce Szczecinka. — Tekst rozpoznany maszynowo · XII 2026
+
+132. [Kuratorium Oświaty w Szczecinie, raport z ewaluacji: Publiczne Gimnazjum w Gwdzie Wielkiej, IX 2014](https://bip.kuratorium.szczecin.pl/attachments/download/1432) · PL  
+   S. 3: gimnazjum od 1999 roku, nowy budynek, 79 uczniów, kółko teatralne i gazetka; s. 90: budynek oddany do użytku w 2002 roku, ciągłe remonty. — Sprawdzono ze źródłem · XII 2026
+
+133. [Wikipedia, Skarb sekretarza](https://pl.wikipedia.org/wiki/Skarb_sekretarza) · PL  
+   Serial z 2000 roku; miejsca kręcenia: Gwda Wielka, Dobrogoszcz, Grąbczyn; mecz Znicza Piaski na dawnym stadionie nad Wielimiem. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
