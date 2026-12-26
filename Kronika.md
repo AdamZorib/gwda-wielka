@@ -1068,13 +1068,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 4: prośba o pomoc po gradobiciu w obu Gwdach — Odczyt ze skanu · XII 2026
 
 117. [Deutscher Reichsanzeiger, 29 V 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6E6JY66VSUAI3FSISVWHFMQAGT352TW?issuepage=27) · DE  
-   S. 27: wpis wiejskiej kasy oszczędnościowo-pożyczkowej do rejestru — Tekst rozpoznany maszynowo · XII 2026
+   S. 27: wpis wiejskiej kasy oszczędnościowo-pożyczkowej do rejestru — Odczyt ze skanu · XII 2026
 
 118. [Deutscher Reichsanzeiger, 29 XI 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RCEEZ2GWSNDBA62UODINXNILZLULSWC5?issuepage=24) · DE  
-   S. 24: wykreślenie firmy „L. Manasse” — Tekst rozpoznany maszynowo · XII 2026
+   S. 24: wykreślenie firmy „L. Manasse” — Odczyt ze skanu · XII 2026
 
 119. [Deutscher Reichsanzeiger, 16 IX 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2QCUN6DFIXWRZ42FXSSF7CKDWKNBP5TW?issuepage=19) · DE  
-   S. 19: wpis firmy Paul Woltersdorff z filią w Gwdzie Małej — Tekst rozpoznany maszynowo · XII 2026
+   S. 19: wpis firmy Paul Woltersdorff z filią w Gwdzie Małej — Odczyt ze skanu · XII 2026
 
 120. [Deutscher Reichsanzeiger, 7 IX 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YVP5OQXGXOHOYMC7FZIC6NEINEYCWEJ2?issuepage=23) · DE  
    S. 23: wpis spółdzielni do prądu i maszyn — Odczyt ze skanu · XII 2026
