@@ -202,6 +202,28 @@ Mieszkańcy mówili po dolnoniemiecku i wtrącali wszędzie „sch”. Sąsiedz
 
 Opowiadano nawet, że prokurator poprosił sąd o uniewinnienie jednego z nich, oskarżonego o ciężkie pobicie. Powód? „Bo nie zatłukł przeciwnika od razu na śmierć”. [53](https://www.digitale-sammlungen.de/de/view/bsb11575566?page=25) To anegdota, nie akta sądowe.
 
+### Trzydzieści marek na miesiąc
+
+W styczniu 1891 roku właściciel młyna w Gwdzie Wielkiej szukał przez gazetę czeladnika. Młyn miał już walce, czyli metalowe wałki do rozcierania ziarna. Nowy człowiek miał być pierwszym czeladnikiem i pracować dość samodzielnie. W druku młynarz nazywa się Kann. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_003_245414/page/n6) To najpewniej pomyłka zamiast Kaun.
+
+We wrześniu 1899 roku T. Kaun z Gwdy Wielkiej szukał czeladnika, który sam poprowadzi mały młyn. Płacił 30 marek na miesiąc, a do tego dawał mieszkanie i jedzenie. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_220_259465/page/n10)
+
+![„Ein Müllergeselle”](assets/u_mlynkaun1899.webp)
+
+Po polsku: czeladnik młynarski. Ogłoszenie T. Kauna z Gwdy Wielkiej. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_220_259465/page/n10)
+
+### Sklep Manassego
+
+L. Manasse miał w Gwdzie Wielkiej sklep. Sprzedawał tkaniny, artykuły spożywcze i mąkę. W 1893 roku szukał przez gazetę ekspedientki. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_232_246304/page/n6) Potem takie ogłoszenia dawał prawie co rok.
+
+Latem 1897 roku miał większe wymagania. Kandydatka miała umieć prowadzić listy i rachunki. Miała też być Żydówką. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_175_264660/page/n7) Tak samo było w kilku innych ogłoszeniach, więc Manasse był najpewniej Żydem. W 1900 roku obiecywał, że ekspedientka będzie żyła razem z jego rodziną, a praca będzie „przyjemna i stała”. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177/page/n11)
+
+![„Verkäuferin”](assets/u_sklep1897.webp)
+
+Po polsku: ekspedientka. Ogłoszenie L. Manassego z Gwdy Wielkiej. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_175_264660/page/n7)
+
+Gazeta pisze „Gr. Küdde” i nie podaje powiatu. Innej wsi o tej nazwie nie znamy.
+
 ### Dom na wspólnym podwórku
 
 We wrześniu 1889 roku ktoś kupił na przymusowej licytacji małą zagrodę numer 94 w Gwdzie Wielkiej. Już w listopadzie sprzedał ją dalej za 3600 marek. Wtedy okazało się, że dom stoi w dużej części na podwórku, które należało po połowie do numeru 94 i do sąsiedniego numeru 95. Mapa mówiła jedno, a księgi podatkowe drugie. [94](https://www.digitale-sammlungen.de/de/view/bsb11866198?page=559)
@@ -292,6 +314,14 @@ Latem 1968 roku Paweł, syn robotnika z Gwdy Wielkiej, zdawał na studia. Opis
 
 1 sierpnia 1969 roku wzdłuż torów między [Drzonowem](https://adamzorib.github.io/drzonowo/) a Gwdą Wielką wybuchło 18 pożarów, a następnego dnia 23. „Winowajcy? Iskry”, napisała gazeta. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69985) W tym samym artykule spierano się o siatki, które miały zatrzymywać iskry w kominach parowozów.
 
+### Piosenka na poczekaniu
+
+W czerwcu 1972 roku kilkanaście tysięcy młodych ludzi z całej Polski ruszyło do Szczecinka: pieszo, na rowerach i kajakami. Był to piąty Rajd Związku Młodzieży Socjalistycznej. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71829) W Gwdzie Wielkiej grupa z Łodzi i okolic miała 15 czerwca swój dzień. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71827)
+
+Następnego dnia nad jeziorem był finał konkursu na najlepszą piosenkę rajdową. Zgłoszono ponad czterdzieści. Niektóre powstały kilka godzin wcześniej, w marszu. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71829) Sędziowie mieli kłopot z wyborem. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71828) Kto wygrał, nie wiemy.
+
+Rok później rajdowe grupy znów szły do Szczecinka od strony Gwdy Wielkiej. [112](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72783)
+
 ### Cisza, woda i las
 
 W 1972 roku gazeta polecała Gwdę Wielką na wakacje: „cisza, woda i las”. Łóżko kosztowało 25–27 złotych za noc. We wsi były dwa dobrze zaopatrzone sklepy. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71966) Mniej przyjemnie miały dzieci. W 1985 roku szkoła miała najtrudniejsze warunki w całej gminie, a uczniów było ponad 170. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3418) Rok później przyznano dwa miliony złotych na remont. [68](https://archive.org/details/jbc.bj.uj.edu.pl.0019_NDIGCZAS038527_106176026)
@@ -370,7 +400,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **6 IX 1890** — Śmierć dziecka przy ognisku. [71](https://archive.org/details/jbc.bj.uj.edu.pl.0422_NDIGCZAS042923_110225954)
 
+**I 1891** — Młynarz szuka czeladnika. Młyn ma już metalowe walce. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_003_245414/page/n6)
+
 **1892** — Powstaje osobna parafia. [55](https://archive.org/details/jbc.bj.uj.edu.pl.0250_NDIGCZAS042923_110229518)
+
+**X 1893** — L. Manasse szuka ekspedientki do sklepu. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_232_246304/page/n6)
 
 **30 X 1897** — Sąd Rzeszy rozstrzyga spór o dom numer 94. [94](https://www.digitale-sammlungen.de/de/view/bsb11866198?page=559)
 
@@ -405,6 +439,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1968** — Syn robotnika z Gwdy Wielkiej dostaje się na studia. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68686)
 
 **1–2 VIII 1969** — 41 pożarów wzdłuż torów w dwa dni. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69985)
+
+**16 VI 1972** — Finał konkursu na piosenkę rajdową nad jeziorem. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71829)
 
 **VII 1985** — Regaty na jeziorze. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3499)
 
@@ -893,6 +929,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [Dziennik urzędowy kolei w Alzacji i Lotaryngii, Strasburg, X 1878](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) · DE  
    S. 330 (obraz 372): 1 X 1878 otwarto linię Neustettin–Rügenwalde–Stolpmünde, druga stacja to Küdde. — Odczyt ze skanu · XII 2026
+
+104. [„Der Gesellige”, Grudziądz, nr 3, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_003_245414/page/n6) · DE  
+   Ogłoszenie: Kann albo Kaun z „Gr. Küdde, Kr. Neustettin” szuka czeladnika młynarskiego — Odczyt ze skanu · XII 2026
+
+105. [„Der Gesellige”, Grudziądz, nr 220, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_220_259465/page/n10) · DE  
+   Ogłoszenie: T. Kaun z „Gr.-Küdde p. Neustettin” szuka czeladnika młynarskiego — Odczyt ze skanu · XII 2026
+
+106. [„Der Gesellige”, Grudziądz, nr 232, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_232_246304/page/n6) · DE  
+   Ogłoszenie: L. Manasse z „Gr.-Küdde” szuka ekspedientki. Powiatu nie ma w druku. Podobne ogłoszenia są też w numerach z lat 1894–1897 i 1900, te znamy głównie z tekstu maszynowego — Odczyt ze skanu · XII 2026
+
+107. [„Der Gesellige”, Grudziądz, nr 175, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_175_264660/page/n7) · DE  
+   Ogłoszenie: L. Manasse z „Gr. Küdde” szuka ekspedientki, która umie prowadzić listy i rachunki. Powiatu nie ma w druku — Odczyt ze skanu · XII 2026
+
+108. [„Der Gesellige”, Grudziądz, nr 78, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177/page/n11) · DE  
+   Ogłoszenie: L. Manasse z „Gr.-Küdde” szuka ekspedientki. Powiatu nie ma w druku — Odczyt ze skanu · XII 2026
+
+109. [Głos Słupski, nr 168 z 16 VI 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71827) · PL  
+   Rajd ZMS: Dzień Ziemi Łódzkiej w Gwdzie Wielkiej — Tekst rozpoznany maszynowo · XII 2026
+
+110. [Głos Słupski albo Głos Koszaliński (dwie odmiany tej samej gazety), nr 169 z 17 VI 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71828) · PL  
+   Rajd ZMS: konkurs na piosenkę rajdową w Gwdzie Wielkiej — Tekst rozpoznany maszynowo · XII 2026
+
+111. [Głos Słupski, nr 170 z 18 VI 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71829) · PL  
+   Rajd ZMS: finał konkursu na piosenkę nad jeziorem w Gwdzie Wielkiej — Tekst rozpoznany maszynowo · XII 2026
+
+112. [Głos Słupski, nr 166 z 15 VI 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72783) · PL  
+   Rajd ZMS: grupy idą do Szczecinka od strony Gwdy Wielkiej — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
