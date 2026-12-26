@@ -18,6 +18,12 @@ Tak czy inaczej, przez następnych czterysta lat Gwda Wielka była wsią przygra
 
 ## 1500–1772 · Wieś gra w kręgle, a pastor mówi
 
+### Opowieść o sztachetach
+
+W lipcu 1972 roku gazeta opisała szlak kajakowy koło Szczecinka i dodała do niego starą historię. Kiedy Pomorze przeszło w XVI wieku na wiarę ewangelicką, pierwszym pastorem w Szczecinku miał być Joachim Born. Według gazety był chciwy, kłótliwy i zazdrosny. Miał się pobić z nauczycielem na cmentarzu i trafić przed sąd starosty. Podobno często mówił kazania w Gwdzie. Raz miał tak obrazić chłopów z ambony, że obili go sztachetami z płotu. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71952)
+
+Gazeta zapisała to około czterystu lat później. Skąd autor to wiedział, nie podał, a starszego dokumentu o tej bójce nie znamy. Pewne jest tylko tyle, że w 1570 roku pastor ze Szczecinka przyjeżdżał do tutejszego kościoła, na zmianę z nauczycielem. [1](https://www.digitale-sammlungen.de/de/view/bsb11382993?page=31)
+
 ### Czerwiec 1570 roku
 
 11 czerwca 1570 roku do kościoła przyjechała komisja. Kaznodzieja z książęcego dworu wyjaśnił ludziom, po co. Sprawdzono dzwony, kielich i ziemię kościelną. Wpisano też skargę: chłopi i parobcy „w czasie kazania bębnią, grają w kręgle i robią wszelki nieporządek”. [1](https://www.digitale-sammlungen.de/de/view/bsb11382993?page=31)
@@ -410,6 +416,12 @@ Mieszkańcy opowiedzieli badaczom, czego trzeba było pilnować. Chleb wkładał
 
 Jeszcze w latach sześćdziesiątych ciasto wyrabiano w drewnianej niecce, a piece opalano drewnem. [86](https://www.gov.pl/web/rolnictwo/chleb-gwdowski) Jeden stary piec chlebowy przy ulicy Szczecineckiej jest w spisie zabytków gminy. [85](https://bip.gminaszczecinek.pl/fileadmin/bip_files/ugszczecinek/GEZ-BIP-2020_02.pdf) 5 września 2013 roku chleb gwdowski trafił na polską listę produktów tradycyjnych. Trzy lata później dołączyły do niego paszteciki z kapustą i grzybami. [86](https://www.gov.pl/web/rolnictwo/chleb-gwdowski) [87](https://www.gov.pl/web/rolnictwo/paszteciki-gwdowskie)
 
+### Z piętnaście, jeden za drugim
+
+W środę 22 stycznia 2020 roku o siódmej wieczorem mieszkaniec Szczecinka łowił ze znajomymi ryby w Gwdzie Wielkiej. Opisał to potem gazecie. Od strony Szczecinka nadleciało „coś w rodzaju statków powietrznych”. Leciały jeden za drugim, w równych odstępach, dużo wyżej niż samoloty. Prawie nad głowami wędkarzy znikały. „Było tego z piętnaście”, napisał. Pytał, czy ktoś jeszcze to widział. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66600)
+
+Odpowiedzieli mu inni czytelnicy. Były to najpewniej Starlinki, satelity amerykańskiej firmy SpaceX, które mają dawać internet tam, gdzie go brakuje. Tego samego dnia ktoś sfotografował je między Koszalinem a Białogardem. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66600)
+
 ### Dziś
 
 W 2021 roku w Gwdzie Wielkiej mieszkały 702 osoby, połowa tego, co pod koniec dziewiętnastego wieku. [72](https://www.citypopulation.de/en/poland/localities/zachodniopomorskie/szczecinek_gm_w_/0312194__gwda_wielka/) Dawni mieszkańcy i ich dzieci przez lata spotykali się w Scharbeutz nad Bałtykiem. Od 2018 roku stoi tam model kościoła z Gwdy. [73](https://neustettin.aicoo.de/kuedde/) Prawdziwy stoi na miejscu.
@@ -540,6 +552,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1972** — Gazeta opisuje puste pokoje dla letników. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71938)
 
+**31 VII 1972** — Gazeta opowiada o pastorze Bornie z XVI wieku, którego chłopi mieli obić sztachetami. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71952)
+
 **VII 1985** — Mistrzostwa Polski w klasie Omega na Wielimiu. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3503)
 
 **1999** — Powstaje gimnazjum. [132](https://bip.kuratorium.szczecin.pl/attachments/download/1432)
@@ -547,6 +561,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2000** — Telewizja pokazuje serial „Skarb sekretarza”. [133](https://pl.wikipedia.org/wiki/Skarb_sekretarza)
 
 **10 V 2018** — Model kościoła staje w Scharbeutz. [73](https://neustettin.aicoo.de/kuedde/)
+
+**22 I 2020** — Wędkarze widzą na niebie rząd świateł, najpewniej satelity. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66600)
 
 ## Liczby, nazwy, osoby
 
@@ -1124,6 +1140,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 134. [„Głos Słupski”, nr 117, 17 V 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66220) · PL  
    Wojewódzkie zawody strażaków zawodowych i ochotników w Gwdzie Wielkiej. — Tekst rozpoznany maszynowo · XII 2026
+
+135. [Głos Koszaliński / Głos Słupski, nr 213 (6334), 31 VII 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71952) · PL  
+   S. 5: opis szlaku kajakowego ze Szczecinka przez Wielimie i Gwdę Wielką, z opowieścią o pastorze Joachimie Bornie. Autor nie podaje, skąd ją zna. — Tekst rozpoznany maszynowo · XII 2026
+
+136. [Głos Dziennik Pomorza, 25–26 I 2020](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66600) · PL  
+   S. 3: „Kosmiczny pociąg na naszym niebie”, relacja czytelnika ze Szczecinka, który łowił ryby w Gwdzie Wielkiej. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
