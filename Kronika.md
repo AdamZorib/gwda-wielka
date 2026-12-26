@@ -224,6 +224,14 @@ Ogień wracał. We wrześniu 1890 roku mały pastuch piekł w polu ziemniaki. 
 
 W maju 1913 roku gazety podały, że lekarz ze Szczecinka rozpoznał dżumę u żony robotnika Kaczmarka, która przyjechała z Królestwa Polskiego. Wprowadzono środki ostrożności. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_108_168354) Potwierdzenia nie znaleźliśmy. W lipcu tego samego roku groziła zawaleniem wieża kościoła. Dzwony musiały milczeć. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_175_168421)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 247 wpisów z miejscem Groß Küdde w powiecie szczecineckim. Nazwa bywa przekręcona, na przykład Groß Kidde. To 189 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 51 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [100](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Franz Kaun, Paul Hinz, Franz Hinz. Z 1915 roku: Karl Engfer, Herm. Blankenburg, Paul Wenzel, Max Patzwald, Reinhold Peck, Otto Leber, Ewald Naffin, Erwin Pirsich, Wilhelm Wenzel, Karl Koglin, Franz Darkow, Hermann Galow, Gustav Timm, Friedrich Engfer, Friedrich Krey, August Hübner. Z 1916 roku: Arnold Lubnow, Franz Rüthing, Max Hinz, Bernhard Klabunde, Karl Zech, Eduard Buchholz, Albert Becker, Walter Dorow, Hermann Kuchenbecker, Wilhelm Wehnert, Leonhard Darkow, Friedrich Nitz, August Janke. Z 1917 roku: Johann Kant, Reinhold Knuth, Karl Naffin, Karl Hübner. Z 1918 roku: Karl Klagge, Hermann Priebe, Hermann Gehrke, Wilhelm Rehbein, Theodor Schulz, Friedrich Tesch, Fritz Becker, Karl Gumz, Emil Pieper, August Wolff, Willi Lublow, Robert Schulz, Wilhelm Otto. Z 1919 roku: Richard Krakow, August Schulz. [100](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Karl Klagge był ranny na trzech listach: w sierpniu 1915, w sierpniu 1916 i w marcu 1917 roku. We wrześniu 1918 roku podano, że nie żyje. [100](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Gimnastycy, sieci i ostatnia niedziela
 
 ### Sala u Fürstenberga
@@ -367,6 +375,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **14 V 1910** — Pożar sześciu zagród. [60](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_117_165230)
 
 **V 1913** — Podejrzenie dżumy. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_108_168354)
+
+**1914–1919** — Listy strat z wojny. Przy 51 nazwiskach słowo „nie żyje”. [100](https://doi.org/10.5281/zenodo.18330751)
 
 **25 II 1945** — Ucieczka mieszkańców. [73](https://neustettin.aicoo.de/kuedde/)
 
@@ -731,7 +741,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    wikariusz Rühle mianowany pastorem nowo założonej parafii Küdde — Tekst rozpoznany maszynowo · XII 2026
 
 56. [Stettiner Zeitung, 8 VIII 1890](https://archive.org/details/jbc.bj.uj.edu.pl.0365_NDIGCZAS042923_110225784) · DE  
-   ogłoszenie rodzeństwa Sabinskich: dobra Eichfelde, 817 mórg, cegielnia, torfowisko, żwir, 45 000 talarów — Tekst rozpoznany maszynowo · XII 2026
+   ogłoszenie rodzeństwa Sabinskich: dobra Eichfelde, 817 mórg, cegielnia, torfowisko, żwir, 45 000 talarów — Tekst rozpoznany maszynowo · XII 2026
 
 57. [Stettiner Zeitung, nr 131, 8 VI 1900](https://archive.org/details/jbc.bj.uj.edu.pl.0135_NDIGCZAS042923_110231673) · DE  
    w drugie święto Zielonych Świąt rozjuszona krowa wpadła w tłum wychodzący z kościoła w Groß Küdde — Tekst rozpoznany maszynowo · XII 2026
@@ -767,7 +777,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    urzędowa odmiana nazw: Gwda Wielka, przymiotnik „wielkogwdziański” — Tekst rozpoznany maszynowo · XII 2026
 
 68. [Dziennik Urzędowy Województwa Koszalińskiego, nr 18, 31 XII 1986](https://archive.org/details/jbc.bj.uj.edu.pl.0019_NDIGCZAS038527_106176026) · PL  
-   2 000 000 zł na remont kapitalny szkoły w Gwdzie Wielkiej — Tekst rozpoznany maszynowo · XII 2026
+   2 000 000 zł na remont kapitalny szkoły w Gwdzie Wielkiej — Tekst rozpoznany maszynowo · XII 2026
 
 69. [Kościół parafialny św. Stanisława w Gwdzie Wielkiej, fot. WieKo, 10 III 2022, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_parafialny_%C5%9Bw._Stanis%C5%82awa_Biskupa_M%C4%99czennika_w_Gwdzie_Wielkiej2.jpg) · PL  
    fasada: dół z kamienia polnego, ceglany szczyt i wieża — Sprawdzono ze źródłem · XII 2026
@@ -861,6 +871,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [Głos Słupski, nr 224 (5980), VIII 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71100) · PL  
    Skład klasy okręgowej: Wielim Gwda Wielka obok klubów z Koszalina, Słupska i Kołobrzegu. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+100. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 247 wpisów z miejscem Groß Küdde, Kreis Neustettin, 189 różnych nazwisk z imieniem, 51 ze słowem „tot”. Także z przekręconą nazwą, na przykład Groß Kidde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
