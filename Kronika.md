@@ -118,7 +118,7 @@ Urząd w Koszalinie ogłosił nazwiska tych, o których powrocie już wiedzia�
 
 ### Łódź w lodzie
 
-2 stycznia 1840 roku Carl Fuhlbrügge i pani Wachtmann płynęli łodzią przez jezioro. Woda zaczęła zamarzać i łódź utknęła. Uratowali ich rybak Engfer i robotnik Kube ze Szczecinka. W lutym urząd w Koszalinie pochwalił obu w gazecie. [23](https://www.digitale-sammlungen.de/de/view/bsb10795750?page=121)
+2 stycznia 1840 roku Carl Fuhlbrügge i pani Wachtmann płynęli łodzią przez jezioro. Woda zaczęła zamarzać i łódź utknęła. Uratowali ich rybak Engfer i robotnik Kube ze Szczecinka. W lutym urząd w Koszalinie pochwalił obu w gazecie. [23](https://www.digitale-sammlungen.de/de/view/bsb10795750?page=121) Dziewiętnaście lat później medal za ratowanie życia dostał robotnik Wachtmann ze wsi. [27](https://www.digitale-sammlungen.de/de/view/bsb10486476?page=451)
 
 ![Pochwała za ratunek](assets/ratunek1840.webp)
 
@@ -262,7 +262,7 @@ Zimą 1949 roku wyremontowano wylęgarnię ryb. Dostała 45 specjalnych aparat�
 
 ### Strażacy w spódnicach
 
-28 kwietnia 1968 roku nad jeziorem odbyły się pierwsze wojewódzkie zawody kobiecych drużyn strażackich. Przyjechało jedenaście zespołów. Wygrało Zalesie i miało pojechać na następne zawody, do Wrocławia. Dziewczętom z Bruśna „pompa nie zassała”. Drużyna z Dębska przyjechała, ale z winy organizatorów mogła tylko patrzeć. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68776)
+28 kwietnia 1968 roku nad jeziorem odbyły się pierwsze wojewódzkie zawody kobiecych drużyn strażackich. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68769) Przyjechało jedenaście zespołów. Wygrało Zalesie i miało pojechać na następne zawody, do Wrocławia. Dziewczętom z Bruśna „pompa nie zassała”. Drużyna z Dębska przyjechała, ale z winy organizatorów mogła tylko patrzeć. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68776)
 
 Wieś miała wtedy silny klub sportowy LZS Wielim: piłkarzy, siatkarzy, lekkoatletów i pingpongistów. Stadion mieszkańcy zbudowali sami, w czynie społecznym. W 1967 roku klub dostał Odznakę Tysiąclecia, jako trzeci w województwie. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66405)
 
