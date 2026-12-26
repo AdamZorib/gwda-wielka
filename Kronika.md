@@ -226,9 +226,9 @@ W maju 1913 roku gazety podały, że lekarz ze Szczecinka rozpoznał dżumę u
 
 ### Listy strat
 
-W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 247 wpisów z miejscem Groß Küdde w powiecie szczecineckim. Nazwa bywa przekręcona, na przykład Groß Kidde. To 189 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 51 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [100](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 258 wpisów z miejscem Groß Küdde w powiecie szczecineckim. Nazwa bywa przekręcona, na przykład Groß Kidde. To 192 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 53 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [100](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Franz Kaun, Paul Hinz, Franz Hinz. Z 1915 roku: Karl Engfer, Herm. Blankenburg, Paul Wenzel, Max Patzwald, Reinhold Peck, Otto Leber, Ewald Naffin, Erwin Pirsich, Wilhelm Wenzel, Karl Koglin, Franz Darkow, Hermann Galow, Gustav Timm, Friedrich Engfer, Friedrich Krey, August Hübner. Z 1916 roku: Arnold Lubnow, Franz Rüthing, Max Hinz, Bernhard Klabunde, Karl Zech, Eduard Buchholz, Albert Becker, Walter Dorow, Hermann Kuchenbecker, Wilhelm Wehnert, Leonhard Darkow, Friedrich Nitz, August Janke. Z 1917 roku: Johann Kant, Reinhold Knuth, Karl Naffin, Karl Hübner. Z 1918 roku: Karl Klagge, Hermann Priebe, Hermann Gehrke, Wilhelm Rehbein, Theodor Schulz, Friedrich Tesch, Fritz Becker, Karl Gumz, Emil Pieper, August Wolff, Willi Lublow, Robert Schulz, Wilhelm Otto. Z 1919 roku: Richard Krakow, August Schulz. [100](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Na listach z 1914 roku: Franz Kaun, Paul Hinz, Franz Hinz. Z 1915 roku: Karl Engfer, Herm. Blankenburg, Paul Wenzel, Max Patzwald, Reinhold Peck, Willy Röger, Otto Leber, Ewald Naffin, Erwin Pirsich, Wilhelm Wenzel, Karl Koglin, Franz Darkow, Hermann Galow, Gustav Timm, Friedrich Engfer, Friedrich Krey, August Hübner. Z 1916 roku: Arnold Lubnow, Franz Rüthing, Max Hinz, Bernhard Klabunde, Karl Zech, Eduard Buchholz, Albert Becker, Walter Dorow, Hermann Kuchenbecker, Wilhelm Wehnert, Leonhard Darkow, Friedrich Nitz, August Janke. Z 1917 roku: Johann Kant, Reinhold Knuth, Karl Naffin, Karl Hübner. Z 1918 roku: Karl Klagge, Hermann Priebe, Richard Pieper, Hermann Gehrke, Wilhelm Rehbein, Theodor Schulz, Friedrich Tesch, Fritz Becker, Karl Gumz, Emil Pieper, August Wolff, Willi Lublow, Robert Schulz, Wilhelm Otto. Z 1919 roku: Richard Krakow, August Schulz. Przy nazwisku Wilhelm Wenzel „tot” stoi w 1915 i w 1919 roku, z różnymi pułkami. To najpewniej dwóch ludzi. Nazwisko August Wolff też jest na dwóch listach, z 1918 i z 1919 roku. To powtórzenie albo dwóch ludzi. [100](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Karl Klagge był ranny na trzech listach: w sierpniu 1915, w sierpniu 1916 i w marcu 1917 roku. We wrześniu 1918 roku podano, że nie żyje. [100](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -376,7 +376,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1913** — Podejrzenie dżumy. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_108_168354)
 
-**1914–1919** — Listy strat z wojny. Przy 51 nazwiskach słowo „nie żyje”. [100](https://doi.org/10.5281/zenodo.18330751)
+**1914–1919** — Listy strat z wojny. Przy 53 nazwiskach słowo „nie żyje”. [100](https://doi.org/10.5281/zenodo.18330751)
 
 **25 II 1945** — Ucieczka mieszkańców. [73](https://neustettin.aicoo.de/kuedde/)
 
@@ -873,7 +873,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Skład klasy okręgowej: Wielim Gwda Wielka obok klubów z Koszalina, Słupska i Kołobrzegu. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
 
 100. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks niemieckich list strat: 247 wpisów z miejscem Groß Küdde, Kreis Neustettin, 189 różnych nazwisk z imieniem, 51 ze słowem „tot”. Także z przekręconą nazwą, na przykład Groß Kidde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 258 wpisów z miejscem Groß Küdde, Kreis Neustettin, 192 różne nazwiska z imieniem, 53 ze słowem „tot”. Także z przekręconą nazwą, na przykład Groß Kidde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
