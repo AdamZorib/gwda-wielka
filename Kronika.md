@@ -362,7 +362,7 @@ W 1982 roku dostał Nagrodę imienia Stefana Banacha, między innymi za rozwi�
 
 ### Fabryka na papierze
 
-W styczniu 1957 roku gazeta napisała, że w Gwdzie Wielkiej może stanąć fabryka płyt pilśniowych. Pracę miało w niej dostać ponad 350 osób. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71433) W kwietniu w planach była już [Gwda Mała](https://adamzorib.github.io/gwda-mala/#kolko). Śladu po fabryce nie znaleźliśmy ani tu, ani tam.
+W styczniu 1957 roku gazeta napisała, że w Gwdzie Wielkiej może stanąć fabryka płyt pilśniowych. Pracę miało w niej dostać ponad 350 osób. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71433) W kwietniu tego samego roku gazeta pisała już, że fabryka powstanie w [Gwdzie Małej](https://adamzorib.github.io/gwda-mala/#kolko). [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71669) Śladu po fabryce nie znaleźliśmy ani tu, ani tam.
 
 ### Strażacy w spódnicach
 
@@ -557,6 +557,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1953** — Rodzi się matematyk Lech Maligranda, jak podaje Wikipedia. [128](https://pl.wikipedia.org/wiki/Lech_Maligranda)
 
 **I 1957** — Gazeta o planie fabryki płyt pilśniowych. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71433)
+
+**8 IV 1957** — Gazeta pisze już o fabryce w Gwdzie Małej. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71669)
 
 **I 1967** — Odznaka Tysiąclecia dla LZS Wielim. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66405)
 
@@ -1164,6 +1166,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 136. [Głos Dziennik Pomorza, 25–26 I 2020](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66600) · PL  
    S. 3: „Kosmiczny pociąg na naszym niebie”, relacja czytelnika ze Szczecinka, który łowił ryby w Gwdzie Wielkiej. — Tekst rozpoznany maszynowo · XII 2026
+
+137. [„Głos Koszaliński”, nr 99, 8 IV 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71669) · PL  
+   S. 8, rubryka wspomnień, wiadomość z 8 IV 1957: zatwierdzony plan rozwoju przemysłu i fabryka płyt pilśniowych w Gwdzie Małej. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
