@@ -44,7 +44,7 @@ W 1628 roku urzędnicy księcia pomorskiego policzyli ziemię. Gwda Wielka mia
 
 ![82 włóki](assets/matrykula1628.webp)
 
-Spis wsi książęcych. „Grofsen Kuddou” ma ich najwięcej. [2](https://www.digitale-sammlungen.de/de/view/bsb10013369?page=302)
+Spis wsi książęcych. „Grossen Kuddou” ma ich najwięcej. [2](https://www.digitale-sammlungen.de/de/view/bsb10013369?page=302)
 
 ### Wilki i niedźwiedzie
 
@@ -212,7 +212,7 @@ Około 1876 roku pług wyciągnął z ziemi żelazny tłok z miedzianą płyt
 
 Początek artykułu Alexandra Treichla o żelaznym tłoku znalezionym koło wsi. [10](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=93)
 
-Te same słowa wyrył Rembrandt. Na rycinie „Faust” z około 1652 roku uczony patrzy na świetlisty krąg z napisami ALGAR, ALGASTNA i AMRTET. [63](https://commons.wikimedia.org/wiki/File:A_Scholar_in_His_Study_('Faust')_MET_DP814791.jpg) [12](https://www.digitale-sammlungen.de/de/view/bsb11875215?page=279) Trzy pieczęcie z takim napisem opisano też w kolekcji z 1846 roku. [13](https://www.digitale-sammlungen.de/de/view/bsb11254394?page=7) Było to więc popularne zaklęcie ochronne, a tłokiem odciskano pewnie amulety. Kto je zgubił pod Gwdą i kiedy, nie wiadomo.
+Te same słowa wyrył Rembrandt. Na rycinie „Faust” z około 1652 roku uczony patrzy na świetlisty krąg z napisami ALGAR, ALGASTNA i AMRTET. [63](https://commons.wikimedia.org/wiki/File:A_Scholar_in_His_Study_('Faust')_MET_DP814791.jpg) [12](https://www.digitale-sammlungen.de/de/view/bsb11875215?page=279) Trzy pieczęcie z takim napisem opisano też w kolekcji z 1846 roku. [13](https://www.digitale-sammlungen.de/de/view/bsb11254394?page=7) Było to więc popularne zaklęcie ochronne, a tłokiem odciskano pewnie amulety. Kto go zgubił pod Gwdą i kiedy, nie wiadomo. Dyrektor gimnazjum zmarł, a w 1886 roku pieczęć miał jego syn, doktor praw R. Lehmann z Lipska. [10](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=93) Co się z nią stało potem, nie wiemy.
 
 ![Świetlisty krąg Rembrandta](assets/faust1652.webp)
 
@@ -763,7 +763,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 30–32, przypisy: wyciąg z protokołu wizytacji kościoła w Küdde z 11 VI 1570 (kościół filialny, dwór po dworze powinności, kręgle podczas kazania) — Odczyt ze skanu · XII 2026
 
 2. [Klempin, Kratz, Matrikeln und Verzeichnisse der Pommerschen Ritterschaft, 1863](https://www.digitale-sammlungen.de/de/view/bsb10013369?page=302) · DE  
-   s. 288, matrykuła łanowa Księstwa Szczecińskiego 1628, nr 300: domena Neustettin, „Grofsen Kuddou” i „Lutken Kuddou” — Odczyt ze skanu · XII 2026
+   s. 288, matrykuła łanowa Księstwa Szczecińskiego 1628, nr 300: domena Neustettin, „Grossen Kuddou” i „Lutken Kuddou” — Odczyt ze skanu · XII 2026
 
 3. [Genealogisches Handbuch bürgerlicher Familien, 1900](https://www.digitale-sammlungen.de/de/view/bsb12075515?page=499) · DE  
    s. 499 skanu: Jacob Matthaei, 1594–1596 pastor w Küdde — Tekst rozpoznany maszynowo · XII 2026
@@ -1172,4 +1172,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Wiele starych źródeł pisze po prostu „Küdde” i nie mówi, o którą wieś chodzi. Tam, gdzie to ważne, zaznaczamy to w tekście. O latach 1918–1947 wiemy głównie ze strony dawnych mieszkańców. Związek pieczęci z ryciną Rembrandta zauważyliśmy sami, porównując napisy. Okładka to fragment zdjęcia rzeki, autor podpisuje się geo573, Wikimedia Commons, licencja CC BY 3.0. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Wiele starych źródeł pisze po prostu „Küdde” i nie mówi, o którą wieś chodzi. Tam, gdzie to ważne, zaznaczamy to w tekście. O latach 1918–1947 wiemy głównie ze strony dawnych mieszkańców. Związek pieczęci z ryciną Rembrandta zauważyliśmy sami, porównując napisy. Okładka to fragment zdjęcia rzeki, autor podpisuje się geo573, Wikimedia Commons, licencja CC BY 3.0. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Gwdy Wielkiej, w: Ziemia Czarne, https://adamzorib.github.io/gwda-wielka/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
